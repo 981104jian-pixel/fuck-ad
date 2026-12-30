@@ -1,0 +1,28 @@
+# Copy to terraform.tfvars (gitignored) and fill in. Never commit secrets.
+# terraform apply is owner-only — this repo's CI does not apply.
+
+aws_region   = "ap-northeast-2"
+name_prefix  = "fuckad"
+
+# Cost: leave these at defaults for the $0–1 [추정] start.
+enable_waf          = false
+budget_alert_email  = ""          # set e.g. "you@example.com" to create a $5 budget alarm
+budget_limit_usd    = "5"
+
+# Custom domain — leave empty until a domain is purchased.
+domain_name    = ""
+hosted_zone_id = ""
+
+# GitHub OIDC (no long-lived AWS keys).
+github_org_repo              = "981104jian-pixel/fuck-ad"
+github_oidc_branch           = "main"
+create_github_oidc_provider  = true
+
+# Telegram realtime notify — default off, zero secrets required.
+enable_telegram      = false
+telegram_secret_arn  = ""   # Secrets Manager ARN only when enable_telegram=true
+tip_auto_create_issue = false
+
+# CloudFront logs v2: parquet matches official Athena DDL (small conversion charge).
+# Switch to "json" if you want to skip Parquet conversion cost.
+log_output_format = "parquet"
