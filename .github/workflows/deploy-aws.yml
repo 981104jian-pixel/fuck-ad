@@ -1,0 +1,122 @@
+# AWS static deploy. Manual only (workflow_dispatch + production environment).
+# No long-lived AWS keys — GitHub OIDC role (vars.AWS_DEPLOY_ROLE_ARN).
+# Does not run terraform apply. Does not push to GitHub Pages.
+
+name: deploy-aws
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: "Type deploy to confirm. GitHub Pages is not modified."
+        required: true
+        default: ""
+
+permissions:
+  id-token: write
+  contents: read
+
+concurrency:
+  group: deploy-aws
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: allowlist-sync to S3 + CloudFront invalidation
+    runs-on: ubuntu-latest
+    environment: production
+    if: github.event.inputs.confirm == 'deploy'
+    env:
+      AWS_REGION: ${{ vars.AWS_REGION }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Fail if private DB files leaked into deploy source
+        run: |
+          set -euo pipefail
+          if [ -e reviews.json ] || [ -d scripts ] || [ -e scripts/build_pages.py ]; then
+            echo "::error::reviews.json or scripts/ present in public deploy source — abort"
+            ls -la
+            exit 1
+          fi
+          echo "ok: no reviews.json / scripts/"
+
+      - name: Require OIDC role + CloudFront vars
+        run: |
+          set -euo pipefail
+          test -n "${{ vars.AWS_DEPLOY_ROLE_ARN }}"
+          test -n "${{ vars.AWS_S3_SITE_BUCKET }}"
+          test -n "${{ vars.AWS_CLOUDFRONT_DISTRIBUTION_ID }}"
+          echo "role and bucket vars present"
+
+      - name: Configure AWS credentials (OIDC)
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION || 'ap-northeast-2' }}
+
+      - name: Write beacon/tip endpoints (from vars, never from repo secrets in HTML)
+        run: |
+          set -euo pipefail
+          API="${{ vars.FUCKAD_API_BASE_URL }}"
+          if [ -n "$API" ]; then
+            API="${API%/}"
+            printf 'window.FUCKAD_BEACON_ENDPOINT = "%s/e";\nwindow.FUCKAD_TIP_ENDPOINT = "%s/tip";\n' "$API" "$API" > analytics/endpoints.js
+          fi
+          cat analytics/endpoints.js
+
+      - name: Allowlist sync to private S3
+        run: |
+          set -euo pipefail
+          BUCKET="${{ vars.AWS_S3_SITE_BUCKET }}"
+          # Never include reviews.json, scripts/, .github/, infra/, .git/
+          aws s3 sync . "s3://${BUCKET}/" \
+            --delete \
+            --exclude "*" \
+            --include "index.html" \
+            --include "agent.html" \
+            --include "llms.txt" \
+            --include "sitemap.xml" \
+            --include "robots.txt" \
+            --include "SCHEMA.md" \
+            --include "AGENTS.md" \
+            --include "LICENSE" \
+            --include ".nojekyll" \
+            --include "404.html" \
+            --include "p/*.html" \
+            --include "analytics/*" \
+            --exclude "reviews.json" \
+            --exclude "scripts/*" \
+            --exclude ".github/*" \
+            --exclude "infra/*" \
+            --exclude ".git/*" \
+            --cache-control "public, max-age=60"
+
+      - name: Invalidate CloudFront
+        run: |
+          aws cloudfront create-invalidation \
+            --distribution-id "${{ vars.AWS_CLOUDFRONT_DISTRIBUTION_ID }}" \
+            --paths "/*"
+
+      - name: Smoke — /reviews.json must 404
+        run: |
+          set -euo pipefail
+          HOST="${{ vars.FUCKAD_CLOUDFRONT_DOMAIN }}"
+          if [ -z "$HOST" ]; then
+            echo "FUCKAD_CLOUDFRONT_DOMAIN not set; skip live smoke (set after first apply)"
+            exit 0
+          fi
+          HOST="${HOST#https://}"
+          HOST="${HOST%/}"
+          # Wait briefly for invalidation / TLS
+          sleep 5
+          CODE=$(curl -sS -o /dev/null -w "%{http_code}" "https://${HOST}/reviews.json" || true)
+          echo "GET /reviews.json -> ${CODE}"
+          if [ "$CODE" != "404" ]; then
+            echo "::error::expected 404 for /reviews.json, got ${CODE}"
+            exit 1
+          fi
+          HOME_CODE=$(curl -sS -o /dev/null -w "%{http_code}" "https://${HOST}/")
+          echo "GET / -> ${HOME_CODE}"
+          test "$HOME_CODE" = "200"

@@ -40,6 +40,9 @@
 | `README.md` | 이 문서 |
 | `.github/ISSUE_TEMPLATE/review-tip.yml` | GitHub Issue Form — Grok Bot·사람이 단점/장난질/해외 리콜 제보를 표준 형식으로 접수 (제보 창구는 계속 공개 저장소) |
 | `.nojekyll` | GitHub Pages가 Jekyll 처리 없이 정적 파일을 그대로 서빙하도록 하는 빈 파일 |
+| `infra/` | AWS 온리 호스팅 IaC (Terraform: S3+CloudFront+Athena+HTTP API). **apply는 위푸님만.** 절차는 [infra/README.md](infra/README.md) |
+| `analytics/` | `beacon.js`·`tip.js`(인페이지 제보 모달) · Athena DDL/SQL. GitHub Pages에서는 엔드포인트가 비어 no-op |
+| `404.html` | CloudFront가 S3 403을 404로 바꿀 때 쓰는 페이지 (`/reviews.json` 스모크 테스트용) |
 
 ### 비공개 DB 저장소 `fuck-ad-db` 구성
 
@@ -138,6 +141,14 @@ git clone https://github.com/981104jian-pixel/fuck-ad.git
 git add . && git commit -m "docs: update fuckad"
 git push -u origin main
 ```
+
+## AWS 호스팅 (Issue #9, GitHub Pages와 병행)
+
+Cloudflare는 쓰지 않는다. Terraform 코드는 [`infra/`](infra/)에 있고, **실제 `terraform apply` / `aws s3 sync`는 위푸님이 승인한 뒤에만** 한다. GitHub Pages는 롤백용으로 그대로 둔다.
+
+- 워크플로: [`.github/workflows/deploy-aws.yml`](.github/workflows/deploy-aws.yml) — `workflow_dispatch` + `production` 환경 승인, OIDC Role만 (장기 AWS 키 0개).
+- 절차·롤백·비용 가드레일: [infra/README.md](infra/README.md)
+- 인페이지 제보 모달은 `analytics/tip.js`. API 엔드포인트가 비어 있으면 모달만 열고 GitHub Issues로 폴백한다.
 
 ## 쿠팡 파트너스 채널 등록
 
