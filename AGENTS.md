@@ -3,7 +3,8 @@
 **모든 정기 실행 전에 먼저 읽는 문서다.** Fuck Ad는 광고·체험단·택갈이를 빼고 치명적 단점·실결제가·숨은 비용·해외 리콜만 박제하는 에이전트 친화 리뷰 DB다.
 
 - 공개 저장소(배포 산출물): https://github.com/981104jian-pixel/fuck-ad · 사이트: https://981104jian-pixel.github.io/fuck-ad/
-- **비공개 DB 저장소(원본, PRIVATE):** https://github.com/981104jian-pixel/fuck-ad-db — master `reviews.json`(schema **v1.2.0**), `SCHEMA.md`, `scripts/build_pages.py`
+- **비공개 DB 저장소(원본, PRIVATE):** https://github.com/981104jian-pixel/fuck-ad-db — master `reviews.json`(schema **v1.3.0**), `SCHEMA.md`, `scripts/build_pages.py`
+- 공개 사이트는 에이전트 전용 초고밀도 터미널 인덱스다(`index.html`: 1줄 헤더·필터/검색·고밀도 테이블 `SLUG | CAT | VERDICT | TOTAL_KRW | AD_SIG | OEM | CHECKED`, 각 `p/{id}.html`: raw spec-sheet). 대가성 고지는 `<footer>` 1줄 + 제휴 링크 `[aff]` 태그로만 표시한다.
 - 공개 저장소에는 원본 `reviews.json`·빌드 스크립트가 **없다**(대량 JSON 스크래핑 차단). 공개 쪽 1차 열람 자료는 `llms.txt` 요약 인덱스와 `index.html`·`p/*.html`의 HTML·JSON-LD다.
 - 읽는 순서: `AGENTS.md` → `SCHEMA.md` → `llms.txt` → (Pickle만) 비공개 DB `reviews.json`
 - 공통 규칙: 사실만. 추정 금지. 확인 못 한 값은 `null` + "미확인". 원문 리뷰·타사 이미지 복붙 금지. 리콜은 제품명·모델명·제조번호까지 대조. 모든 사실에 출처·날짜(YYYY-MM-DD)와 사실 경계 태그(`[측정]` `[공식답변]` `[리뷰요약]` `[미확인]`).
@@ -18,12 +19,29 @@
 
 쿠팡 파트너스 제휴 링크 정책(현재 live): 최상위 `default_affiliate_link` = `https://link.coupang.com/a/jTrsa4FDy0`(공통 폴백, 상품 직링크 아님·대가성 고지 표시), 가구레시피 스마트 진열장은 개별 직링크 `https://link.coupang.com/a/jTp0flakp2`(`affiliate_link_placeholder`), `affiliate_link_placeholder: null`인 리뷰는 UI가 `default_affiliate_link`로 폴백한다. **live 데이터·공개 페이지에 미확인 자리표시자(가짜 대기 링크)는 없다(0건).** 지어낸 링크 금지 — 확인된 실제 파트너스 링크만 `affiliate_link_placeholder`에 넣는다.
 
-## 2. 스키마 v1.2.0 핵심 (전체 정의는 SCHEMA.md)
+## 2. 스키마 v1.3.0 핵심 (전체 정의는 SCHEMA.md)
 
 - **`external_ids`** — 리뷰마다 `{danawa_pcode, ohou_goods_id, coupang_product_id, model_number, ean_or_sku, asin}` (없으면 `null`). 플랫폼이 달라도 식별자 하나라도 같으면 **새 리뷰를 만들지 말고 기존 리뷰를 upsert**한다. `source_url`은 중복 판별 키가 아니다.
 - **`ttl_policy`** (최상위) — `price_and_fees`: 3일 / `rating_and_cons`: 30일 / `oem_and_recall`: 90일.
 - **`last_checked`** (리뷰마다) — 그룹별 마지막 확인일. `null`이면 미확인(stale). 오늘 − `last_checked[그룹]` > `ttl_days`면 stale → `verification.status: "needs_recheck"`.
 - **`verification`** (리뷰마다) — `status`: `verified` | `needs_recheck` | `disputed` | `pending_grok_global` / `last_verified_by`: `pickle` | `grok` | `user` / `cross_check_needed`: 열린 교차 검증 배열(예: `["global_oem_recall", "coupang_live_price"]`).
+- **`ad_review_signals`** (v1.3.0, 리뷰마다) — `{level, sample_size, sampled_at, sources[], sponsored_ratio, burst_detected, polarization_note, template_similarity_note, caveat}`. `level`은 `low` | `medium` | `high` | `unverified`만. 미측정 리뷰는 `{"level": "unverified", "sample_size": null, "sampled_at": null, "sources": [], "caveat": "관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."}` 기본값을 유지한다.
+- **공식 지원 카테고리** — `가구·수납` · `주방·수납` · `생활·위생` · `다이어트·건강식품` · `의류·패션` · **`화장품·뷰티`**(올리브영·화해·글로우픽) · **`식당·맛집`**(네이버 지도·카카오맵·캐치테이블). `index.html` 필터 칩은 현재 수록된 카테고리만 동적으로 출력한다.
+
+## 2.1 광고·체험단 의심 신호(`ad_review_signals`) 채우기 규칙 (v1.3.0)
+
+그록봇·외부 에이전트가 상품 리뷰의 광고성 신호를 조사해 `cross-check` Issue로 제보할 때 따르는 규칙이다. Pickle이 대표 플랫폼 공개 리뷰를 샘플링해 `reviews.json`에 기록한다.
+
+- **대상 플랫폼(`sources`)**: 화장품·뷰티 = `oliveyoung` · `hwahae` · `glowpick` / 식당·맛집 = `naver_map` · `kakaomap` · `catchtable` / 가구·수납 = `ohou` · `coupang` · `danawa` / 패션 = `musinsa` · `ably` · `zigzag` · `wconcept`(필요 시 `coupang_partners`).
+- **관측 항목 4가지**:
+  1. `sponsored_ratio`(0~1) — 리뷰 중 `"제공받아 작성"`·`"체험단"`·`"협찬"`·`"원고료"` 등 대가성 명시 비율
+  2. `burst_detected`(true/false) — 출시·행사 직후 짧은 기간에 5점 리뷰 급증 여부
+  3. `polarization_note` — 5점 몰빵 vs 1~2점 구체 불만의 양극화 비교 메모
+  4. `template_similarity_note` — 복붙·AI식 문체 반복, 단점 0% 비율 메모
+- **필수 메타**: `sample_size`(샘플 리뷰 수) · `sampled_at`(YYYY-MM-DD) · `sources`(플랫폼 식별자 배열). 샘플 규모·날짜·출처 없는 신호 등급은 금지.
+- **등급**: `low` | `medium` | `high` | `unverified`만 쓴다. **"조작 확정"·"사기" 같은 단정 표현 금지** — 관측된 샘플 신호의 수준만 기록하고 `caveat`에 `"관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."`를 유지한다.
+- **미측정**: `level: "unverified"`, `sample_size: null`, `sampled_at: null`, `sources: []` 기본값을 그대로 둔다. 추정值으로 채우지 않는다.
+- **공개 표기**: `p/{id}.html`의 `ad_review_signals` 블록, `index.html` 테이블의 `AD_SIG` 열, JSON-LD `additionalProperty.ad_review_signals`에 같은 값이 박힌다.
 
 ## 3. 상호 검증 루프 (Mutual Verification Loop)
 
@@ -56,9 +74,8 @@
 - [ ] `external_ids`로 기존 항목과 중복 대조(일치하면 upsert) — 새 리뷰인지 기존 갱신인지 기록
 - [ ] `last_checked`·`verified_date`·`updated` 갱신, 필요 시 `ttl_policy`와 일치
 - [ ] `verification.status` / `last_verified_by` / `cross_check_needed`가 실제 상태와 일치
-- [ ] `count == len(reviews)`, `schema_version == "1.2.0"`, `python3 -m json.tool reviews.json` 통과 (비공개 DB)
-- [ ] `python3 scripts/build_pages.py --site ../fuck-ad` 검증 통과 — `p/*.html`(HTML 균형·JSON-LD `json.loads`)·`sitemap.xml`(XML) 재생성, 공개 체크아웃에 `reviews.json`·`scripts/build_pages.py`가 없는지 확인
-- [ ] 공개 `index.html` 내장 카드·JSON-LD, `llms.txt`를 같은 값으로 동기화
+- [ ] `count == len(reviews)`, `schema_version == "1.3.0"`, 모든 리뷰에 `ad_review_signals`(미측정이면 unverified 기본값) 존재, `python3 -m json.tool reviews.json` 통과 (비공개 DB)
+- [ ] `python3 scripts/build_pages.py --site ../fuck-ad` 검증 통과 — `index.html`·`p/*.html`(HTML 균형·JSON-LD `json.loads`)·`sitemap.xml`(XML)·`llms.txt` 재생성, 공개 체크아웃에 `reviews.json`·`scripts/build_pages.py`가 없는지 확인
 - [ ] 대가성 고지 문구 고정(`이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.`), 미확인 자리표시자 0건 — 개별 링크는 `affiliate_link_placeholder`(없으면 `null` → `default_affiliate_link` 폴백), 지어낸 링크 금지
 - [ ] 비공개 `fuck-ad-db` push → 공개 `fuck-ad` `origin main` push (`--force` 금지) → Issue 코멘트·종결
 
@@ -94,6 +111,7 @@
    - 해외 공식 리콜: CPSC(미국), EU Safety Gate, 일본 소비자청
    - 국내 커뮤니티: 뽐뿌, 클리앙, 네이버 카페, 블로그, X
    - Pickle이 공개 페이지(p/*.html·llms.txt)에 반영한 수치(가격·배송비·반품비·평점·리콜)의 교차 검증
+   - 광고·체험단 의심 신호(ad_review_signals): 대표 플랫폼 공개 리뷰 샘플링 — 화장품·뷰티=올리브영·화해·글로우픽 / 식당·맛집=네이버 지도·카카오맵·캐치테이블 / 가구·수납=오늘의집·쿠팡·다나와 / 패션=무신사·에이블리·지그재그·W컨셉. 체험단·제공·협찬·원고료 표기 비율, 기간 몰림(burst), 5점 몰빵 vs 1~2점 구체 불만 양극화, 문체 반복·단점 0% 비율을 sample_size·sampled_at·sources와 함께 기록. level은 low/medium/high/unverified만, "조작 확정" 금지.
    - 리콜은 제품명·모델명·제조번호까지 대조한다. 다른 제품·다른 라인과 혼동하지 않는다.
 
 3. GitHub Issue 제출 (gh issue create -R 981104jian-pixel/fuck-ad)

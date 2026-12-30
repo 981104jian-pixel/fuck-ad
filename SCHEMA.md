@@ -2,13 +2,13 @@
 
 **Fuck Ad** — 광고·체험단·택갈이 빼고 치명적 단점·실결제가·숨은 비용·해외 리콜만 박제하는 에이전트 친화 리뷰 DB.
 
-Fuck Ad의 1차 데이터 소스는 비공개 DB 저장소 `981104jian-pixel/fuck-ad-db`(PRIVATE)의 `reviews.json`(schema v1.2.0, UTF-8, 통화 KRW)이다. 원본 `reviews.json`과 빌드 스크립트 `scripts/build_pages.py`는 비공개 저장소에만 두고, 공개 저장소 `981104jian-pixel/fuck-ad`에는 배포 산출물(`index.html`·`p/*.html`·`sitemap.xml`·`llms.txt`)만 커밋한다(대량 JSON 스크래핑 차단). 이 문서는 필드 의미, 사실 경계 태그, upsert 키(`external_ids`)·신선도 정책(`ttl_policy`/`last_checked`)·상호 검증 상태(`verification`)·휴먼 승인 경계(위푸님 확인 규칙)를 정의한다. `index.html`의 카드·JSON-LD는 같은 값을 정적으로 내장한다. 운용 절차(역할 분담·상호 검증 루프)는 [AGENTS.md](AGENTS.md)에 있다.
+Fuck Ad의 1차 데이터 소스는 비공개 DB 저장소 `981104jian-pixel/fuck-ad-db`(PRIVATE)의 `reviews.json`(schema v1.3.0, UTF-8, 통화 KRW)이다. 원본 `reviews.json`과 빌드 스크립트 `scripts/build_pages.py`는 비공개 저장소에만 두고, 공개 저장소 `981104jian-pixel/fuck-ad`에는 배포 산출물(`index.html`·`p/*.html`·`sitemap.xml`·`llms.txt`)만 커밋한다(대량 JSON 스크래핑 차단). 이 문서는 필드 의미, 사실 경계 태그, upsert 키(`external_ids`)·신선도 정책(`ttl_policy`/`last_checked`)·상호 검증 상태(`verification`)·광고·체험단 의심 신호(`ad_review_signals`)·공식 지원 카테고리·휴먼 승인 경계(위푸님 확인 규칙)를 정의한다. 공개 `index.html`은 에이전트 전용 초고밀도 터미널 인덱스(고밀도 테이블·JSON-LD `ItemList`)이고, 각 `p/{id}.html`은 raw spec-sheet이며, 둘 다 같은 값을 정적으로 내장한다. 운용 절차(역할 분담·상호 검증 루프)는 [AGENTS.md](AGENTS.md)에 있다.
 
 ## 최상위 구조
 
 | 필드 | 타입 | 설명 |
 |---|---|---|
-| `schema_version` | string | 스키마 버전 (현재 `1.2.0`) |
+| `schema_version` | string | 스키마 버전 (현재 `1.3.0`) |
 | `site` | string | 사이트 이름 (`Fuck Ad`) |
 | `tagline` | string | 사이트 부제 (한 줄 소개) |
 | `language` | string | `ko` |
@@ -29,7 +29,7 @@ Fuck Ad의 1차 데이터 소스는 비공개 DB 저장소 `981104jian-pixel/fuc
 | 필드 | 타입 | 단위/형식 | 설명 |
 |---|---|---|---|
 | `id` | string | kebab-case | 고유 슬러그 (URL·에이전트 참조용) |
-| `category` | string | | 분류 (`가구·수납`, `주방·수납`, `생활·위생`, `다이어트·건강식품`) |
+| `category` | string | | 분류 (공식 지원: `가구·수납`, `주방·수납`, `생활·위생`, `다이어트·건강식품`, `의류·패션`, `화장품·뷰티`, `식당·맛집` — 아래 '공식 지원 카테고리' 참조) |
 | `market` | string (enum) | `KR` \| `US` \| `JP` \| `EU` \| `GLOBAL` | 검증 기준 시장. 국내 제품·국내 채널 검증은 `KR`. 해외 제품·글로벌 교차 검증은 해당 시장 코드 |
 | `verdict_group` | string | | 필터용 결론 그룹: `추천` / `조건부 추천` / `탈락` |
 | `product_name` | string | | 제품명 (검증한 옵션명 포함) |
@@ -69,6 +69,7 @@ Fuck Ad의 1차 데이터 소스는 비공개 DB 저장소 `981104jian-pixel/fuc
 | `evidence_basis` | string | | 검증 근거 출처 요약 |
 | `unverified_fields` | string[] | | 검증하지 못한 항목 (추정 금지) |
 | `fact_tags` | object | 필드 그룹 → 태그 | 사실 경계 태그 매핑 (예: `"price_and_fees": "[측정]"`) |
+| `ad_review_signals` | object | `{level, sample_size, sampled_at, sources, sponsored_ratio, burst_detected, polarization_note, template_similarity_note, caveat}` | (v1.3.0) 광고·체험단 의심 신호. 관측된 샘플 신호 수준만 기록하며 "조작 확정" 같은 단정은 금지. 미측정 시 `{level: "unverified", sample_size: null, sampled_at: null, sources: [], caveat: "관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."}` 기본값 (아래 `ad_review_signals` 규칙 참조) |
 | `affiliate_link_placeholder` | string \| null | | 제휴 링크. 확인된 실제 쿠팡 파트너스 상품 링크가 있으면 그 URL, 확인된 개별 상품 링크가 없으면 `null`. `null`이라도 `external_ids.coupang_product_id`가 있는 리뷰는 UI에서 최상위 `default_affiliate_link`로 폴백하고 폴백 링크임을 표시한다. 파트너스 대상이 아닌 리뷰도 `null`(UI: 제휴 링크 없음) |
 
 ### `market` 허용 값
@@ -85,6 +86,41 @@ Fuck Ad의 1차 데이터 소스는 비공개 DB 저장소 `981104jian-pixel/fuc
 - 아직 해외 교차 검증을 하지 않았으면 `null`로 두고, UI에서는 `미확인`으로 표시한다. (`fact_tags.oem_or_recall_match`는 `[미확인]`)
 - 부분 확인(예: 국내 식약처 회수 공시만 확인)이면 확인된 사실과 `해외 리콜/OEM 교차 검증은 미확인` 문구를 함께 적고, `fact_tags.oem_or_recall_match`는 `[공식답변]`으로 둔다.
 - 해외 리콜은 반드시 제품명·모델명·제조번호까지 대조한다. 다른 제품·다른 라인의 리콜을 혼동하지 않는다.
+
+### 공식 지원 카테고리 (`category`)
+| 카테고리 | 대표 리뷰 소스 | 비고 |
+|---|---|---|
+| `가구·수납` | 오늘의집·쿠팡·다나와 | 기존 |
+| `주방·수납` | 오늘의집·쿠팡·다나와 | 기존 |
+| `생활·위생` | CU 매대·글로우픽·식약처 공시 | 기존 |
+| `다이어트·건강식품` | 쿠팡·lowchart·올리브영 | 기존 |
+| `의류·패션` | 소비자원·공정위 적발 건, 패션 플랫폼(더블유컨셉·무신사·에이블리·지그재그) | v1.2.0~1.3.0 추가 |
+| `화장품·뷰티` | **올리브영 · 화해 · 글로우픽** | v1.3.0 확장 |
+| `식당·맛집` | **네이버 지도 · 카카오맵 · 캐치테이블** | v1.3.0 확장 |
+
+- `index.html`의 분류 필터 칩은 현재 수록된 카테고리만 동적으로 출력한다. 수록이 없어도 위 공식 지원 카테고리는 새 리뷰 추가 시 그대로 쓸 수 있다.
+- `ad_review_signals.sources`에 쓰는 알려진 출처 식별자: `oliveyoung`, `hwahae`, `glowpick`, `naver_map`, `kakaomap`, `catchtable`, `ohou`, `coupang`, `danawa`, `musinsa`, `ably`, `zigzag`, `wconcept`, `coupang_partners`.
+
+### `ad_review_signals` 규칙 (v1.3.0 — 광고·체험단 의심 신호)
+대표 플랫폼 공개 리뷰를 샘플링해 **관측된 신호의 수준**만 기록한다. 리뷰 조작·대가성 여부를 단정하지 않는다.
+
+| 키 | 타입 | 설명 |
+|---|---|---|
+| `level` | enum: `low` \| `medium` \| `high` \| `unverified` | 관측된 의심 신호 수준. **`"조작 확정"`·`"사기"` 같은 단정 표현 금지** |
+| `sample_size` | integer \| null | 샘플한 리뷰 건수 |
+| `sampled_at` | string(YYYY-MM-DD) \| null | 샘플링한 날짜 |
+| `sources` | string[] | 샘플 출처 식별자 (예: `["oliveyoung", "hwahae", "glowpick", "naver_map", "kakaomap", "catchtable", "ohou", "coupang"]`) |
+| `sponsored_ratio` | number(0~1) \| null | `"제공받아 작성"`, `"체험단"`, `"협찬"`, `"원고료"` 등 대가성 명시 리뷰 비율 |
+| `burst_detected` | boolean \| null | 출시·행사 직후 짧은 기간에 5점 리뷰가 급증했는지 |
+| `polarization_note` | string \| null | 5점 몰빵 vs 1~2점 구체 불만의 양극화 비교 메모 |
+| `template_similarity_note` | string \| null | 복붙·AI식 문체 반복, 단점 0% 비율 등 반복 패턴 메모 |
+| `caveat` | string | 기본값 `"관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."` |
+
+- **미측정 기본값**: `{"level": "unverified", "sample_size": null, "sampled_at": null, "sources": [], "sponsored_ratio": null, "burst_detected": null, "polarization_note": null, "template_similarity_note": null, "caveat": "관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."}` — 기존 4건과 신규 구스다운 7종은 미측정 상태이므로 이 기본값을 채운다. **추측 값으로 채우지 않는다.**
+- `level`이 `unverified`가 아니면 `sample_size`·`sampled_at`·`sources`를 반드시 함께 기록한다(샘플 없는 신호 등급 금지).
+- 5가지 관측 신호: ① 대가성 표기 비율(`sponsored_ratio`) ② 짧은 기간 몰림(`burst_detected`) ③ 5점 몰빵 vs 1~2점 구체 불만 양극화(`polarization_note`) ④ 문체 반복·단점 0% 비율(`template_similarity_note`) ⑤ 샘플 규모·출처(`sample_size`·`sampled_at`·`sources`).
+- 법적 안전선: `"조작 확정"`, `"사기"` 등 명예훼손 위험 단정 표현은 쓰지 않는다. 공개 리뷰 원문을 그대로 복사하지 않고 집계·요약만 적는다.
+- 공개 페이지 표기: `p/{id}.html`의 `ad_review_signals` 키-값 블록과 `index.html` 테이블의 `AD_SIG` 열(`low`·`medium`·`high`·`unverified`), JSON-LD `additionalProperty.ad_review_signals`에 같은 값이 들어간다.
 
 ### `external_ids` 규칙 (upsert·중복 병합 키)
 - 같은 상품이 오늘의집·다나와·쿠팡·아마존 등 여러 URL로 제보되어도 `external_ids`의 식별자(또는 `id`)가 하나라도 일치하면 **새 리뷰를 만들지 말고 기존 리뷰를 갱신(upsert)**한다. `source_url`은 중복 판별 기준이 아니다.
@@ -172,3 +208,4 @@ Fuck Ad의 1차 데이터 소스는 비공개 DB 저장소 `981104jian-pixel/fuc
 15. TTL이 지난 그룹은 `needs_recheck`로 내리고, 라이브 재확인 후 `last_checked`·`verified_date`를 갱신한다.
 16. 모든 갱신은 위푸님 확인 규칙(3단계)을 따른다. 사전 확인 필수 항목은 확인 전 실행하지 않는다.
 17. 운용 절차·역할 분담·Grok Bot 루틴 프롬프트는 [AGENTS.md](AGENTS.md)를 따른다.
+18. 광고·체험단 의심 신호(`ad_review_signals`)는 관측 샘플의 `sample_size`·`sampled_at`·`sources`와 함께만 기록하고, `level`은 `low`/`medium`/`high`/`unverified`만 쓴다. 미측정이면 기본값(`unverified`)을 그대로 두며 추정으로 채우지 않는다. "조작 확정"·"사기" 같은 단정 표현은 금지한다.
