@@ -4,10 +4,10 @@
 
 > 광고·체험단·택갈이 빼고 치명적 단점·실결제가·숨은 비용·해외 리콜만 박제하는 에이전트 친화 리뷰 DB
 > 사이트: https://981104jian-pixel.github.io/fuck-ad/ · 저장소: https://github.com/981104jian-pixel/fuck-ad · Issue: https://github.com/981104jian-pixel/fuck-ad/issues
-> 공개 요약 인덱스: 이 파일(llms.txt) · 최종 갱신 2026-12-30 · 리뷰 18건 · schema v1.3.0
+> 공개 요약 인덱스: 이 파일(llms.txt) · 최종 갱신 2026-12-30 · 리뷰 29건 · schema v1.3.0
 > 인간용 메인 페이지: [index.html](index.html) (움직이는 에이전트 샘플 액션 + 원클릭 연결) · 에이전트용 초고밀도 터미널 인덱스: [agent.html](agent.html) (전체 표)
 > 원본 구조화 데이터(reviews.json, schema v1.3.0)는 비공개 DB 저장소 https://github.com/981104jian-pixel/fuck-ad-db 에서만 관리한다(공개 저장소에 게시하지 않음 — 대량 JSON 스크래핑 차단). 공개 페이지에는 같은 값이 HTML·JSON-LD로 박혀 있다.
-> 리뷰별 개별 페이지: [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html) · [p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html) · [p/remy-goose-down-short-jumper.html](p/remy-goose-down-short-jumper.html) · [p/labellefit-goose-down-belted-short-padding.html](p/labellefit-goose-down-belted-short-padding.html) · [p/hipfly-twinkle-foxfur-belt-long-padding.html](p/hipfly-twinkle-foxfur-belt-long-padding.html) · [p/clicknfanny-wars-light-padding-jumper.html](p/clicknfanny-wars-light-padding-jumper.html) · [p/fromuse-goose-down-saga-foxfur-short-padding.html](p/fromuse-goose-down-saga-foxfur-short-padding.html) · [p/belia-007-series-premium-goose-down-knit-padding.html](p/belia-007-series-premium-goose-down-knit-padding.html) · [p/zenahre-real-fox-goose-down-light-short-padding.html](p/zenahre-real-fox-goose-down-light-short-padding.html) · [p/drg-vita-clear-sun-serum.html](p/drg-vita-clear-sun-serum.html) · [p/medicube-one-day-exosome-pore-ampoule-2000-7500.html](p/medicube-one-day-exosome-pore-ampoule-2000-7500.html) · [p/dr-melaxin-neckline-phalt-neck-cream.html](p/dr-melaxin-neckline-phalt-neck-cream.html) · [p/dr-melaxin-cyano-pink-spicule-cream.html](p/dr-melaxin-cyano-pink-spicule-cream.html) · [p/whoau-goose-down-jumper.html](p/whoau-goose-down-jumper.html) · [p/nicknnicole-minimal-down-overshort-padding.html](p/nicknnicole-minimal-down-overshort-padding.html) · [p/hatchingroom-heavy-web-goose-down-puffer.html](p/hatchingroom-heavy-web-goose-down-puffer.html)
+> 리뷰별 개별 페이지: [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html) · [p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html) · [p/remy-goose-down-short-jumper.html](p/remy-goose-down-short-jumper.html) · [p/labellefit-goose-down-belted-short-padding.html](p/labellefit-goose-down-belted-short-padding.html) · [p/hipfly-twinkle-foxfur-belt-long-padding.html](p/hipfly-twinkle-foxfur-belt-long-padding.html) · [p/clicknfanny-wars-light-padding-jumper.html](p/clicknfanny-wars-light-padding-jumper.html) · [p/fromuse-goose-down-saga-foxfur-short-padding.html](p/fromuse-goose-down-saga-foxfur-short-padding.html) · [p/belia-007-series-premium-goose-down-knit-padding.html](p/belia-007-series-premium-goose-down-knit-padding.html) · [p/zenahre-real-fox-goose-down-light-short-padding.html](p/zenahre-real-fox-goose-down-light-short-padding.html) · [p/drg-vita-clear-sun-serum.html](p/drg-vita-clear-sun-serum.html) · [p/medicube-one-day-exosome-pore-ampoule-2000-7500.html](p/medicube-one-day-exosome-pore-ampoule-2000-7500.html) · [p/dr-melaxin-neckline-phalt-neck-cream.html](p/dr-melaxin-neckline-phalt-neck-cream.html) · [p/dr-melaxin-cyano-pink-spicule-cream.html](p/dr-melaxin-cyano-pink-spicule-cream.html) · [p/whoau-goose-down-jumper.html](p/whoau-goose-down-jumper.html) · [p/nicknnicole-minimal-down-overshort-padding.html](p/nicknnicole-minimal-down-overshort-padding.html) · [p/hatchingroom-heavy-web-goose-down-puffer.html](p/hatchingroom-heavy-web-goose-down-puffer.html) · [p/volante-premium-goose-knit-padded-jk.html](p/volante-premium-goose-knit-padded-jk.html) · [p/offroad-nylon-layer-down-grey.html](p/offroad-nylon-layer-down-grey.html) · [p/attentionrow-aw-logo-duck-down-short-padding.html](p/attentionrow-aw-logo-duck-down-short-padding.html) · [p/fdr-alpine-xray-ultra-light-down-padding.html](p/fdr-alpine-xray-ultra-light-down-padding.html) · [p/marieclaire-strap-embroidery-down-jumper.html](p/marieclaire-strap-embroidery-down-jumper.html) · [p/intempomood-curve-panel-down-jacket.html](p/intempomood-curve-panel-down-jacket.html) · [p/newnube-lipstop-down-hood-padding-black.html](p/newnube-lipstop-down-hood-padding-black.html) · [p/airwalkjunior-ak-varsity-duck-down-baseball-jumper.html](p/airwalkjunior-ak-varsity-duck-down-baseball-jumper.html) · [p/goodlifeworks-oversized-duck-down-jacket-layered-padding-black.html](p/goodlifeworks-oversized-duck-down-jacket-layered-padding-black.html) · [p/playable-plabel-sleeve-knit-patch-light-padding-jumper.html](p/playable-plabel-sleeve-knit-patch-light-padding-jumper.html) · [p/tradeclub-cashmere-muffler.html](p/tradeclub-cashmere-muffler.html)
 > 에이전트 공용 플레이북: [AGENTS.md](AGENTS.md) — Pickle ↔ Grok Bot 역할 분담·상호 검증 루프·광고성 리뷰 신호 규칙·Grok Bot 루틴 프롬프트
 
 대가성 고지: 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (Coupang Partners ID: AF1950582)
@@ -16,7 +16,7 @@
 ## 이 사이트를 읽는 규칙
 - 에이전트는 `agent.html`(초고밀도 터미널 인덱스, `SLUG | CAT | VERDICT | TOTAL_KRW | AD_SIG | OEM | CHECKED` 1줄 테이블)을 읽는다. `index.html`은 사람이 검색·필터·정렬로 보는 카드형 메인 페이지이고 같은 데이터를 담는다. 각 행/카드는 `p/{slug}.html` raw spec-sheet로 이어진다.
 - 결론보다 먼저 `fatal_cons`(치명 단점), `actual_total_krw`(실결제 총액), `return_fee_krw`/`exchange_fee_krw`, `bait_patterns`(미끼 패턴), `market`(검증 시장), `oem_or_recall_match`(해외 OEM·리콜 교차 검증), `ad_review_signals`(광고·체험단 의심 신호)를 본다.
-- `market`은 검증 기준 시장이다: `KR` · `US` · `JP` · `EU` · `GLOBAL`. 현재 18건 모두 `KR`.
+- `market`은 검증 기준 시장이다: `KR` · `US` · `JP` · `EU` · `GLOBAL`. 현재 29건 모두 `KR`.
 - `oem_or_recall_match`는 해외 동일 OEM 모델·가격·리콜 교차 검증 결과다. `null`이면 해외 검증을 하지 않은 것이므로 **추정 금지**, UI에서는 `미확인`으로 표시한다.
 - `null`은 "0원"이나 "없음"이 아니라 "미확인 또는 해당 없음"이다. 추정해서 채우지 말 것.
 - 사실 경계 태그: [측정] 라이브 페이지·매대 직접 확인 · [공식답변] 판매자·기관 공식 답변/공시 · [리뷰요약] 실제 구매 후기 요약 · [미확인] 검증 못 함.
@@ -35,7 +35,7 @@
 ## 파일
 - [index.html](index.html): 인간용 역동적 메인 — 검색·필터·정렬 카드(각 카드 → p/{slug}.html), JSON-LD `WebSite` + `ItemList`
 - [agent.html](agent.html): 에이전트 인덱스 — 1줄 헤더·필터/검색·고밀도 테이블(`SLUG | CAT | VERDICT | TOTAL_KRW | AD_SIG | OEM | CHECKED`)·JSON-LD `ItemList`·`Product`·`Review`
-- [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html) · [p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html) · [p/remy-goose-down-short-jumper.html](p/remy-goose-down-short-jumper.html) · [p/labellefit-goose-down-belted-short-padding.html](p/labellefit-goose-down-belted-short-padding.html) · [p/hipfly-twinkle-foxfur-belt-long-padding.html](p/hipfly-twinkle-foxfur-belt-long-padding.html) · [p/clicknfanny-wars-light-padding-jumper.html](p/clicknfanny-wars-light-padding-jumper.html) · [p/fromuse-goose-down-saga-foxfur-short-padding.html](p/fromuse-goose-down-saga-foxfur-short-padding.html) · [p/belia-007-series-premium-goose-down-knit-padding.html](p/belia-007-series-premium-goose-down-knit-padding.html) · [p/zenahre-real-fox-goose-down-light-short-padding.html](p/zenahre-real-fox-goose-down-light-short-padding.html) · [p/drg-vita-clear-sun-serum.html](p/drg-vita-clear-sun-serum.html) · [p/medicube-one-day-exosome-pore-ampoule-2000-7500.html](p/medicube-one-day-exosome-pore-ampoule-2000-7500.html) · [p/dr-melaxin-neckline-phalt-neck-cream.html](p/dr-melaxin-neckline-phalt-neck-cream.html) · [p/dr-melaxin-cyano-pink-spicule-cream.html](p/dr-melaxin-cyano-pink-spicule-cream.html) · [p/whoau-goose-down-jumper.html](p/whoau-goose-down-jumper.html) · [p/nicknnicole-minimal-down-overshort-padding.html](p/nicknnicole-minimal-down-overshort-padding.html) · [p/hatchingroom-heavy-web-goose-down-puffer.html](p/hatchingroom-heavy-web-goose-down-puffer.html): 리뷰별 raw spec-sheet 페이지 (Product + Review + BreadcrumbList JSON-LD, canonical)
+- [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html) · [p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html) · [p/remy-goose-down-short-jumper.html](p/remy-goose-down-short-jumper.html) · [p/labellefit-goose-down-belted-short-padding.html](p/labellefit-goose-down-belted-short-padding.html) · [p/hipfly-twinkle-foxfur-belt-long-padding.html](p/hipfly-twinkle-foxfur-belt-long-padding.html) · [p/clicknfanny-wars-light-padding-jumper.html](p/clicknfanny-wars-light-padding-jumper.html) · [p/fromuse-goose-down-saga-foxfur-short-padding.html](p/fromuse-goose-down-saga-foxfur-short-padding.html) · [p/belia-007-series-premium-goose-down-knit-padding.html](p/belia-007-series-premium-goose-down-knit-padding.html) · [p/zenahre-real-fox-goose-down-light-short-padding.html](p/zenahre-real-fox-goose-down-light-short-padding.html) · [p/drg-vita-clear-sun-serum.html](p/drg-vita-clear-sun-serum.html) · [p/medicube-one-day-exosome-pore-ampoule-2000-7500.html](p/medicube-one-day-exosome-pore-ampoule-2000-7500.html) · [p/dr-melaxin-neckline-phalt-neck-cream.html](p/dr-melaxin-neckline-phalt-neck-cream.html) · [p/dr-melaxin-cyano-pink-spicule-cream.html](p/dr-melaxin-cyano-pink-spicule-cream.html) · [p/whoau-goose-down-jumper.html](p/whoau-goose-down-jumper.html) · [p/nicknnicole-minimal-down-overshort-padding.html](p/nicknnicole-minimal-down-overshort-padding.html) · [p/hatchingroom-heavy-web-goose-down-puffer.html](p/hatchingroom-heavy-web-goose-down-puffer.html) · [p/volante-premium-goose-knit-padded-jk.html](p/volante-premium-goose-knit-padded-jk.html) · [p/offroad-nylon-layer-down-grey.html](p/offroad-nylon-layer-down-grey.html) · [p/attentionrow-aw-logo-duck-down-short-padding.html](p/attentionrow-aw-logo-duck-down-short-padding.html) · [p/fdr-alpine-xray-ultra-light-down-padding.html](p/fdr-alpine-xray-ultra-light-down-padding.html) · [p/marieclaire-strap-embroidery-down-jumper.html](p/marieclaire-strap-embroidery-down-jumper.html) · [p/intempomood-curve-panel-down-jacket.html](p/intempomood-curve-panel-down-jacket.html) · [p/newnube-lipstop-down-hood-padding-black.html](p/newnube-lipstop-down-hood-padding-black.html) · [p/airwalkjunior-ak-varsity-duck-down-baseball-jumper.html](p/airwalkjunior-ak-varsity-duck-down-baseball-jumper.html) · [p/goodlifeworks-oversized-duck-down-jacket-layered-padding-black.html](p/goodlifeworks-oversized-duck-down-jacket-layered-padding-black.html) · [p/playable-plabel-sleeve-knit-patch-light-padding-jumper.html](p/playable-plabel-sleeve-knit-patch-light-padding-jumper.html) · [p/tradeclub-cashmere-muffler.html](p/tradeclub-cashmere-muffler.html): 리뷰별 raw spec-sheet 페이지 (Product + Review + BreadcrumbList JSON-LD, canonical)
 - [sitemap.xml](sitemap.xml) · [robots.txt](robots.txt): 검색엔진·크롤러 정책 (검색·인용 봇 허용, 대량 수집·학습 스크래퍼 거절 — 정적 Pages라 권고 수준)
 - [LICENSE](LICENSE): 텍스트·DB 라이선스 CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
 - [AGENTS.md](AGENTS.md): 에이전트 공용 플레이북 (Pickle ↔ Grok Bot 역할 분담·상호 검증 루프·광고성 리뷰 신호 규칙·위푸님 확인 규칙·Grok Bot 루틴 프롬프트)
@@ -43,7 +43,7 @@
 - [README.md](README.md): 배포·운영·제보(Issue) 안내
 - (비공개) `reviews.json` 원본과 빌드 스크립트 `scripts/build_pages.py`는 비공개 저장소 https://github.com/981104jian-pixel/fuck-ad-db 에만 있다. 공개 저장소에는 배포 산출물(HTML·llms.txt·sitemap.xml)만 둔다.
 
-## 리뷰 18건 (갱신 2026-12-30)
+## 리뷰 29건 (갱신 2026-12-30)
 
 ### 1. 데코라인 르몽 폭좁은 전신거울 화장대 틈새 수납장 (아이보리)
 - id: `decoline-remong-vanity-mirror` · 분류: 가구·수납 · 브랜드: 데코라인 · 출처: 오늘의집 (비교 참고: 쿠팡 로켓설치 동일 제품)
@@ -512,6 +512,292 @@
 - 미확인: 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 완제품·충전재별 세부 시험일자·시험 성적서 번호(의결서 표 일부 비공개) / 평점·리뷰 수·저점 리뷰 수·별점 분포 / 모델번호·EAN/SKU·쿠팡 productId·다나와 pcode 등 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 과징금·공표명령 등 다른 처분 여부(의결서 주문은 행위금지명령) / 판매량·판매금액(의결서 PDF에서 수치 부분 비공개)
 - 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[공식답변] · cons=[공식답변] · safety_note=[공식답변] · oem_or_recall_match=[미확인]
 - 근거: 공정거래위원회 보도자료 '17개 온라인 의류판매업체의 거짓·과장 광고 제재'(등록 2026-01-15, https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882) 및 첨부 붙임 PDF·HWPX(2026-12-30 원문 확인): 시정명령 3개사 ㈜아카이브코(해칭룸), 붙임 (1) 거위털 함량 광고 '90% goose down, 10% goose feather' (함량 과장), 발표문 '오리털 등 다른 조류의 털이 혼용되었음에도 거위털만 사용한 것처럼 거짓·과장 광고' 대상 / 공정위 의결서(약식2026-002, 사건번호 2025서소1151, 의결일 2026-01-14, 심의종결일 2026-01-05, https://case.ftc.go.kr/ocp/co/ltfr.do?caseNo=2025%EC%84%9C%EC%86%8C1151 의결서 PDF '약식의결서(안)_아카이브코.pdf' 원문 확인): 피심인은 2024-10-11~2025-03-07 기간 온라인 쇼핑몰 무신사·29cm·자신의 사이버몰에서 상품을 판매하며 'Filling: 90% Goose Down, 10% Goose Feather'로 광고하였다(자체매장 2024-10-11~2025-01-19, 무신사 2024-11-19~2025-02-09) / FITI·KOTITI·KATRI 3개 시험연구원에 총 6회 시험 의뢰 결과: 조성혼합률 솜털 91.8%/80.2%/81.7%/90.9%/90.1%/80.3%(깃털 각 8.2%/19.8%/18.3%/9.1%/9.9%/19.7%), 우모혼합률 거위털 93.8%/4.2%/5.5%/88.0%/84.8%/0.7%(오리털 6.2%/95.8%/94.5%/12.0%/15.2%/99.3%, 99.3% 건은 오리털 97.3% 외에 육조류 털 2.0% 포함) / 의결서: 조성혼합률 기준 솜털 80% 이상으로 다운 제품 표기에는 문제가 없으나, 우모혼합률 기준 거위털 외에 최소 12.0%~최대 99.3%의 오리털 등이 포함되어 '90% 거위솜털, 10% 거위깃털' 광고와 다름 / 연락 불가·환불 비희망 2명을 제외한 428명 환불 처리, 자사몰 공식 웹사이트 첫 화면·인스타그램 사과문 게시 / 2025-11-20 인정사실·위법성 인정 및 시정조치 의견 수락 / 처분: 행위금지명령(표시·광고의 공정화에 관한 법률 제3조 제1항 제1호, 제7조) / 광고 화면의 상품명 'Heavy Web Goose Down Puffer Charcoal Brown'·가격 ₩448,000·HATCHINGROOM은 공정위 보도자료 첨부 심사보고서 화면에서 확인 / 2026-12-30 현재 판매 페이지·실시간 가격·리뷰는 미확인
+
+### 19. VOLANTE PREMIUM GOOSE KNIT PADDED JK
+- id: `volante-premium-goose-knit-padded-jk` · 분류: 의류·패션 · 브랜드: 볼란테(볼란테제이) · 출처: 공정거래위원회 심사관전결경고(사건번호 2025전자1123, 조치일 2025-11-24) · 공정위 보도자료 2026-01-15
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 주의 (공정위 경고 — 'Goose 100%' 광고 vs 거위털 함유율 사실과 다른 광고·함량 과장) · 결론 그룹: 주의 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 광고: FILLING Goose 100% / 공정위 판정(붙임 (1) 거위털 함량 광고): 'Goose 100%' — 함량 과장. 발표문: 오리털 등 다른 조류의 털이 혼용되었음에도 거위털만 사용한 것처럼 거짓·과장 광고. 경고서: 거위털 충전재 의류의 충전재 거위털 함유율을 사실과 달리 광고. 정확한 시험 실측 수치·우모혼합률은 공개 원문에 미공개 · 광고 화면: OUTER1 Acryl 60%, Polyester 28%, Nylon 12% / OUTER2 Polyester 100% / FILLING Goose 100%
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 상세페이지 'FILLING Goose 100%' 표기 — 공정위 판정: 거위털 함량 과장(오리털 등 다른 조류의 털이 혼용됐음에도 거위털만 사용한 것처럼 광고) / 상품명 'VOLANTE PREMIUM GOOSE KNIT PADDED JK'에 'GOOSE' 강조
+- 치명 단점: 광고 'Goose 100%' vs 공정위 판정: 거위털 함유율을 사실과 다르게 광고(함량 과장) — 공정위 경고(사건번호 2025전자1123, 조치일 2025-11-24) / 공정위 발표문: 오리털 등 다른 조류의 털이 혼용되었음에도 거위털만 사용한 것처럼 거짓·과장 광고한 업체로 분류 / 정확한 시험 실측 수치·우모혼합률(거위털/오리털 비율)은 공정위 공개 원문에 미공개 [미확인]
+- 사소한 단점: 광고 기간 2024-11 ~ 2025-02 (자사몰·의류플랫폼) / 공정위 첨부 검토보고서 화면 기재: '4910' 9개·자사몰 56개 합산 61개·22,726,950원 판매 / 2025-11-24 심사관전결 경고(등록 2026-01-06) — 현재(2026-12-30) 판매 여부·가격·표시 수정 여부는 [미확인]
+- 비추천 대상: 거위털(구스) 100% 충전재를 기대하는 사람(공정위 판정: 거위털 함량 과장·다른 조류 털 혼용) / 'GOOSE 100%' 표기를 그대로 믿고 구매하려는 사람
+- 추천 대상: 해당 없음 — 공정위 경고 처분 이력이 있는 거위털 함량 과장 광고 제품. 이미 구매했다면 볼란테제이·구매처의 시정·환불 안내 확인 필요
+- 수령 시 체크: 제품 라벨·품질표시의 우모혼합률(거위털/오리털 비율)과 조성혼합률(솜털/깃털) 확인 / 구매처(자사몰·의류플랫폼)의 시정·환불 안내 확인
+- 대안: 없음
+- 비교 메모: 공정위 '17개 온라인 의류판매업체 거짓·과장 광고 제재'(2026-01-15) 경고 14개사 중 거위털 함량 '함량 과장' 유형. 발표문은 볼란테제이·독립문(및 시정명령 아카이브코)을 '오리털 등 다른 조류의 털이 혼용되었음에도 거위털만 사용한 것처럼 거짓·과장 광고'한 업체로 분류. 광고 문구 'Goose 100%'(FILLING Goose 100%), 광고 기간 2024.11~2025.2. 공정위 첨부 검토보고서 화면 기재 판매 61개·22,726,950원.
+- 안전 메모: 공정위는 표시·광고의 공정화에 관한 법률 제3조 제1항 제1호(거짓·과장 광고) 위반으로 경고 조치. 제품 안전성 결함 처분이 아닌 충전재 함량 등 표시·광고 위반. 공정위 보도자료는 조사과정에서 모든 업체가 법 위반 광고를 자진시정(광고 삭제·수정, 판매 중지 등)하고 환불 등 소비자 피해구제 조치를 하였다고 밝힘. 이 사건 처분은 심사관전결경고(조치일 2025-11-24).
+- 원문: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882
+- external_ids: 모두 null
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "live_status_check", "price_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 정확한 시험 실측 수치(공정위 심사관전결경고서·보도자료 원문에 시험성적서 수치 미공개) / 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / EAN/SKU·쿠팡 productId·다나와 pcode 등 나머지 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 과징금·공표명령 등 다른 처분 여부(처분은 경고)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[공식답변] · cons=[공식답변] · safety_note=[공식답변] · oem_or_recall_match=[미확인]
+- 근거: 공정거래위원회 보도자료 '17개 온라인 의류판매업체의 거짓·과장 광고 제재'(등록 2026-01-15, https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882) 및 첨부 붙임 PDF·HWPX(2026-12-30 원문 확인): 경고 14개사 중 ㈜볼란테제이(볼란테) / 붙임 (1) 거위털 함량 광고 'Goose 100%'(함량 과장) / 발표문: 오리털 등 다른 조류의 털이 혼용되었음에도 거위털만 사용한 것처럼 거짓·과장 광고 대상 / 사업자별 조치 내역: ㈜볼란테제이(볼란테), 광고기간 24.11월~25.2월, 자사몰·의류플랫폼, 경고 / 공정위 사건처리시스템 심사관전결경고서(사건번호 2025전자1123, 조치일 2025-11-24, 등록 2026-01-06, 피조사인 (주)볼란테제이, 조치유형 경고, https://case.ftc.go.kr/ocp/co/openDocView.do?docTy=WARN&docId=20260106151220481458&id=OCPWARN20251689): '인터넷 쇼핑몰에서 거위털 충전재가 사용된 의류를 판매하면서 충전재의 거위털 함유율을 사실과 달리 광고' — 표시광고법 제3조 제1항 제1호 위반 / 공정위 보도자료 첨부 HWP의 심사보고서 화면에서 상품명 VOLANTE PREMIUM GOOSE KNIT PADDED JK, 광고 화면(FILLING Goose 100%), 판매 내역(합산 61개·22,726,950원) 확인 / 2026-12-30 현재 판매 페이지·실시간 가격·리뷰는 미확인
+
+### 20. 나일론 층방 안감배색 다운(그레이)
+- id: `offroad-nylon-layer-down-grey` · 분류: 의류·패션 · 브랜드: 오프로드(독립문) · 출처: 공정거래위원회 경고(공정위 보도자료 2026-01-15) · 사건처리시스템 미공개(2026-12-30 조회 기준)
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 주의 (공정위 경고 — '구스(솜털 80%/깃털 20%)' 광고 vs 오리털 등 다른 조류의 털 혼용·함량 과장) · 결론 그룹: 주의 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 광고: 충전재 구스(솜털 80% / 깃털 20%) · 상품명 '나일론 층방 안감배색 다운(그레이)' / 공정위 판정(붙임 (1) 거위털 함량 광고): '구스(솜털 80%/깃털 20%)' — 함량 과장. 발표문: 오리털 등 다른 조류의 털이 혼용되었음에도 거위털만 사용한 것처럼 거짓·과장 광고. 정확한 시험 실측 수치·우모혼합률은 공개 원문에 미공개
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 상품명·상세페이지에 '구스(솜털 80%/깃털 20%)' 표기 — 공정위 판정: 함량 과장(오리털 등 다른 조류의 털 혼용) / 상품명 '나일론 층방 안감배색 다운'에 '다운' 기재
+- 치명 단점: 광고 '구스(솜털 80%/깃털 20%)' vs 공정위 판정: 오리털 등 다른 조류의 털이 혼용된 거위털 함량 과장 광고 — 공정위 경고(표시광고법 제3조 제1항 제1호) / 거위털 제품 표시 기준(거위털 80% 이상, KS K 2620)과 별개로 다른 조류의 털 혼용이 확인됨 / 정확한 시험 실측 수치·우모혼합률은 공정위 공개 원문에 미공개 [미확인]
+- 사소한 단점: 광고 기간 2022-11 ~ 2025-03 (자사몰·의류플랫폼) — 공정위 첨부 검토보고서 각주: 자사몰 온라인 최초 주문일 2022-11-17을 근거로 광고 시작일을 2022-11월로 제출 / 공정위 첨부 검토보고서 화면 기재: 외부몰 28개(5,846,000원)·자사몰 4개(741,000원) 합산 32개·6,587,000원 판매 / 공정위 사건처리시스템(의결서·심사관전결경고서)에서 해당 처분 미공개(2026-12-30 조회 기준) — 사건번호·조치일 [미확인]
+- 비추천 대상: 거위털(구스) 제품을 기대하는 사람(공정위 판정: 오리털 등 다른 조류의 털 혼용) / '구스(솜털 80%/깃털 20%)' 표기를 그대로 믿고 구매하려는 사람
+- 추천 대상: 해당 없음 — 공정위 경고 처분 이력이 있는 거위털 함량 과장 광고 제품
+- 수령 시 체크: 제품 라벨·품질표시의 우모혼합률(거위털/오리털 비율)과 조성혼합률(솜털/깃털) 확인 / 구매처(자사몰·의류플랫폼)의 시정·환불 안내 확인
+- 대안: 없음
+- 비교 메모: 공정위 '17개 온라인 의류판매업체 거짓·과장 광고 제재'(2026-01-15) 경고 14개사 중 거위털 함량 '함량 과장' 유형. 발표문은 볼란테제이·독립문을 '오리털 등 다른 조류의 털이 혼용되었음에도 거위털만 사용한 것처럼 거짓·과장 광고'한 업체로 분류. 브랜드 오프로드, 광고 문구 '구스(솜털 80%/깃털 20%)', 광고 기간 22.11~25.3. 공정위 첨부 검토보고서 화면 기재 판매 32개·6,587,000원.
+- 안전 메모: 공정위는 표시·광고의 공정화에 관한 법률 제3조 제1항 제1호(거짓·과장 광고) 위반으로 경고 조치. 제품 안전성 결함 처분이 아닌 충전재 함량 등 표시·광고 위반. 공정위 보도자료는 조사과정에서 모든 업체가 법 위반 광고를 자진시정(광고 삭제·수정, 판매 중지 등)하고 환불 등 소비자 피해구제 조치를 하였다고 밝힘.
+- 원문: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882
+- external_ids: 모두 null
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "live_status_check", "price_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 사건번호·조치일(공정위 사건처리시스템 미공개) / 정확한 시험 실측 수치(공정위 심사관전결경고서·보도자료 원문에 시험성적서 수치 미공개) / 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / EAN/SKU·쿠팡 productId·다나와 pcode 등 나머지 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 과징금·공표명령 등 다른 처분 여부(처분은 경고)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[공식답변] · cons=[공식답변] · safety_note=[공식답변] · oem_or_recall_match=[미확인]
+- 근거: 공정거래위원회 보도자료 '17개 온라인 의류판매업체의 거짓·과장 광고 제재'(등록 2026-01-15, https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882) 및 첨부 붙임 PDF·HWPX(2026-12-30 원문 확인): 경고 14개사 중 ㈜독립문(오프로드) / 붙임 (1) 거위털 함량 광고 '구스(솜털 80%/깃털 20%)'(함량 과장) / 발표문: 오리털 등 다른 조류의 털이 혼용되었음에도 거위털만 사용한 것처럼 거짓·과장 광고 대상 / 사업자별 조치 내역: ㈜독립문(오프로드), 광고기간 22.11월~25.3월, 자사몰·의류플랫폼, 경고 / 공정위 사건처리시스템(의결서·심사관전결경고서) 2026-12-30 조회 기준 해당 사건 미공개 / 공정위 보도자료 첨부 HWP의 심사보고서 화면에서 상품명 '나일론 층방 안감배색 다운(그레이)', 광고 화면(충전재: 구스(솜털 80% / 깃털 20%)), 판매 내역(외부몰 28개 5,846,000원·자사몰 4개 741,000원, 합계 32개 6,587,000원), 각주(온라인 최초 주문일 2022-11-17) 확인 / 2026-12-30 현재 판매 페이지·실시간 가격·리뷰는 미확인
+
+### 21. AW 로고 덕다운 숏 패딩 (AW LOGO DUCK DOWN SHORT PADDING)
+- id: `attentionrow-aw-logo-duck-down-short-padding` · 분류: 의류·패션 · 브랜드: 어텐션로우포우먼(어텐션로우) · 출처: 공정거래위원회 경고(공정위 보도자료 2026-01-15) · 사건처리시스템 미공개(2026-12-30 조회 기준)
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 주의 (공정위 경고 — '덕다운', 'DOWN70%' 광고 vs 다운 표시 기준(솜털 75% 이상) 미충족) · 결론 그룹: 주의 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 광고: 상품명 'AW 로고 덕다운 숏 패딩'·표기 '덕다운', 'DOWN70%' / 충전재 FILL: DOWN 70% + Feather 30% / 공정위 판정(붙임 (2) 오리털 함량 광고): '덕다운', 'DOWN70%' — 기준 미충족(솜털 75% 이상 다운 표시 기준 미달). 광고 표기 자체가 솜털 70%로 기준 미달. 정확한 시험 실측 수치 미공개 · 광고 화면: 겉감 Nylon 100%, 안감 Poly 100%(FILL: DOWN 70% + Feather 30%), COLOR 블랙(OTHER COLOR 아이보리·그린·코발트블루·버건디), 상세에 '덕다운 500g 충전' 문구
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 상품명 'AW 로고 덕다운 숏 패딩'·표기 '덕다운', 'DOWN70%' — 솜털 70% 표기는 다운 제품 표시 기준(솜털 75% 이상) 미달 / 상세페이지 'FILL: DOWN 70% + Feather 30%' — '다운' 명칭을 붙일 수 없는 기준 미달 제품
+- 치명 단점: 광고 '덕다운', 'DOWN70%' vs 공정위 판정: 다운 제품 표시 기준(솜털 75% 이상, KS K 2620) 미충족 — 공정위 경고(표시광고법 제3조 제1항 제1호) / 광고 표기상 솜털이 70%로 기준(75% 이상)에 미달하는데도 상품명·상세에 '덕다운' 기재 / 정확한 시험 실측 수치는 공정위 공개 원문에 미공개 [미확인]
+- 사소한 단점: 광고 기간 2022-10 ~ 2025-01 (자사몰·의류플랫폼) / 공정위 첨부 검토보고서 화면: 입점 플랫폼 무신사에서 자체 진상 조사에 돌입한 이후 광고 중단(2025-01-05 한국경제 기사 '고객 기만 암초 만난 무신사 패딩 충전재 등 전수조사') / 공정위 사건처리시스템(의결서·심사관전결경고서)에서 해당 처분 미공개(2026-12-30 조회 기준) — 사건번호·조치일 [미확인]
+- 비추천 대상: 솜털 75% 이상 '다운' 패딩을 기대하는 사람(광고상 솜털 70%, 공정위 판정 기준 미충족) / 상품명의 '덕다운'·'DOWN70%' 표기를 그대로 믿고 구매하려는 사람
+- 추천 대상: 해당 없음 — 공정위 경고 처분 이력이 있는 다운 표시 기준 미달 제품
+- 수령 시 체크: 제품 라벨·품질표시의 조성혼합률(솜털/깃털)과 우모혼합률(오리털 여부) 확인 / 구매처(무신사·자사몰)의 시정·환불 안내 확인
+- 대안: 없음
+- 비교 메모: 공정위 '17개 온라인 의류판매업체 거짓·과장 광고 제재'(2026-01-15) 경고 14개사 중 오리털 함량 '기준 미충족' 유형(어텐션로우·폴라리스유니버셜·퍼스트에프엔씨·슬램·티그린·티클라우드·제이씨물산·패션링크). 광고 문구 '덕다운', 'DOWN70%'(FILL: DOWN 70% + Feather 30%), 광고 기간 22.10~25.1.
+- 안전 메모: 공정위는 표시·광고의 공정화에 관한 법률 제3조 제1항 제1호(거짓·과장 광고) 위반으로 경고 조치. 제품 안전성 결함 처분이 아닌 충전재 함량 등 표시·광고 위반. 공정위 보도자료는 조사과정에서 모든 업체가 법 위반 광고를 자진시정(광고 삭제·수정, 판매 중지 등)하고 환불 등 소비자 피해구제 조치를 하였다고 밝힘.
+- 원문: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882
+- external_ids: 모두 null
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "live_status_check", "price_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 사건번호·조치일(공정위 사건처리시스템 미공개) / 정확한 시험 실측 수치(공정위 심사관전결경고서·보도자료 원문에 시험성적서 수치 미공개) / 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / EAN/SKU·쿠팡 productId·다나와 pcode 등 나머지 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 과징금·공표명령 등 다른 처분 여부(처분은 경고)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[공식답변] · cons=[공식답변] · safety_note=[공식답변] · oem_or_recall_match=[미확인]
+- 근거: 공정거래위원회 보도자료 '17개 온라인 의류판매업체의 거짓·과장 광고 제재'(등록 2026-01-15, https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882) 및 첨부 붙임 PDF·HWPX(2026-12-30 원문 확인): 경고 14개사 중 ㈜어텐션로우(어텐션로우포우먼) / 붙임 (2) 오리털 함량 광고 '덕다운', 'DOWN70%'(기준 미충족) / 사업자별 조치 내역: ㈜어텐션로우(어텐션로우포우먼), 광고기간 22.10월~25.1월, 자사몰·의류플랫폼, 경고 / 공정위 사건처리시스템(의결서·심사관전결경고서) 2026-12-30 조회 기준 해당 사건 미공개 / 공정위 보도자료 첨부 HWP의 심사보고서 화면에서 상품명 'AW LOGO DUCK DOWN SHORT PADDING / AW 로고 덕다운 숏 패딩', 광고 화면(FABRIC 겉감 Nylon 100%·안감 Poly 100%, FILL: DOWN 70% + Feather 30%, COLOR 블랙·아이보리·그린·코발트블루·버건디), 무신사 자체 진상조사 이후 광고 중단(2025-01-05 한국경제 기사) 확인 / 2026-12-30 현재 판매 페이지·실시간 가격·리뷰는 미확인
+
+### 22. Alpine X-Ray D.D Shell Ultra Light Down Peding · Micro Alphine X-Ray Ultra Light Down Hood Jacket
+- id: `fdr-alpine-xray-ultra-light-down-padding` · 분류: 의류·패션 · 브랜드: 에프디알(폴라리스유니버셜) · 출처: 공정거래위원회 경고(공정위 보도자료 2026-01-15) · 사건처리시스템 미공개(2026-12-30 조회 기준)
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 주의 (공정위 경고 — '다운 패딩', '솜털 80%' 광고 vs 다운 표시 기준(솜털 75% 이상) 미충족) · 결론 그룹: 주의 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 광고: '다운 패딩(Down Peding)', '다운 후드 자켓(Down Hood Jacket)' 표기·상세설명 '충전재 중 솜털 함량 80%' / FILL: 100% DUCK DOWN [DOWN 80: FEATHER 20] 50G(패딩)·200G(후드 자켓) / 공정위 판정(붙임 (2) 오리털 함량 광고): '다운 패딩', '솜털80%' — 기준 미충족(솜털 75% 이상 다운 표시 기준 미달). 정확한 시험 실측 수치 미공개 · 광고 화면: SHELL 1 100% NYLON LIFE WATER REPELLENT RIPSTOP FABRIC, SHELL 2 100% HEAT CURE POLYESTER FABRIC
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 상세설명 '충전재 중 솜털 함량 80%' 표기 — 공정위 판정: 다운 표시 기준(솜털 75% 이상) 미충족 / 상품명 'Alpine X-Ray D.D Shell Ultra Light Down Peding'·'Micro Alphine X-Ray Ultra Light Down Hood Jacket'에 'Down' 기재
+- 치명 단점: 광고 '솜털 80%' vs 공정위 판정: 다운 표시 기준(솜털 75% 이상) 미충족 — 공정위 경고(표시광고법 제3조 제1항 제1호) / 표기 'FILL: 100% DUCK DOWN [DOWN 80: FEATHER 20]' 그대로 다운 표시 기준 미달 / 정확한 시험 실측 수치 공개 원문 미공개 [미확인]
+- 사소한 단점: 광고 기간 2024-10 ~ 2025-02 (자사몰·의류플랫폼) / 판매 채널(검토보고서): 무신사, 29cm, 8Division 및 자체몰 — '에프디알(FDR)'은 Floppy Disk Research의 약자로 피조사인이 상표권을 보유한 브랜드 / 공정위 사건처리시스템(의결서·심사관전결경고서)에서 해당 처분 미공개(2026-12-30 조회 기준) — 사건번호·조치일 [미확인]
+- 비추천 대상: 솜털 75% 이상 다운 충전재를 기대하는 사람(공정위 판정 기준 미충족) / '솜털 80%'·'Down' 표기를 그대로 믿고 구매하려는 사람
+- 추천 대상: 해당 없음 — 공정위 경고 처분 이력이 있는 다운 표시 기준 미달 제품
+- 수령 시 체크: 제품 라벨·품질표시의 조성혼합률(솜털/깃털)·우모혼합률 확인 / 구매처(무신사·29cm·8Division·자사몰)의 시정·환불 안내 확인
+- 대안: 없음
+- 비교 메모: 공정위 '17개 온라인 의류판매업체 거짓·과장 광고 제재'(2026-01-15) 경고 14개사 중 오리털 함량 '기준 미충족' 유형. 패딩·후드 자켓 두 상품을 '이 사건 상품'으로 묶어 광고. 광고 문구 '다운 패딩', '솜털 80%', 광고 기간 24.10~25.2, 판매 채널 무신사·29cm·8Division·자체몰.
+- 안전 메모: 공정위는 표시·광고의 공정화에 관한 법률 제3조 제1항 제1호(거짓·과장 광고) 위반으로 경고 조치. 제품 안전성 결함 처분이 아닌 충전재 함량 등 표시·광고 위반. 공정위 보도자료는 조사과정에서 모든 업체가 법 위반 광고를 자진시정(광고 삭제·수정, 판매 중지 등)하고 환불 등 소비자 피해구제 조치를 하였다고 밝힘.
+- 원문: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882
+- external_ids: 모두 null
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "live_status_check", "price_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 사건번호·조치일(공정위 사건처리시스템 미공개) / 정확한 시험 실측 수치(공정위 심사관전결경고서·보도자료 원문에 시험성적서 수치 미공개) / 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / EAN/SKU·쿠팡 productId·다나와 pcode 등 나머지 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 과징금·공표명령 등 다른 처분 여부(처분은 경고)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[공식답변] · cons=[공식답변] · safety_note=[공식답변] · oem_or_recall_match=[미확인]
+- 근거: 공정거래위원회 보도자료 '17개 온라인 의류판매업체의 거짓·과장 광고 제재'(등록 2026-01-15, https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882) 및 첨부 붙임 PDF·HWPX(2026-12-30 원문 확인): 경고 14개사 중 ㈜폴라리스유니버셜(에프디알) / 붙임 (2) 오리털 함량 광고 '다운 패딩', '솜털80%'(기준 미충족) / 사업자별 조치 내역: ㈜폴라리스유니버셜(에프디알), 광고기간 24.10월~25.2월, 자사몰·의류플랫폼, 경고 / 공정위 사건처리시스템(의결서·심사관전결경고서) 2026-12-30 조회 기준 해당 사건 미공개 / 공정위 보도자료 첨부 HWP의 심사보고서 화면에서 상품명 'Alpine X-Ray D.D Shell Ultra Light Down Peding'·'Micro Alphine X-Ray Ultra Light Down Hood Jacket', 광고 화면(FILL: 100% DUCK DOWN [DOWN 80: FEATHER 20] 50G·200G), 판매 채널(무신사·29cm·8Division·자체몰), 각주('에프디알'은 Floppy Disk Research 약자, 피조사인 보유 상표) 확인 / 2026-12-30 현재 판매 페이지·실시간 가격·리뷰는 미확인
+
+### 23. 스트랩 자수 다운 점퍼 (MOEDDW38MIV)
+- id: `marieclaire-strap-embroidery-down-jumper` · 분류: 의류·패션 · 브랜드: 마리끌레르(퍼스트에프엔씨) · 출처: 공정거래위원회 심사관전결경고(사건번호 2025전자1122, 조치일 2025-11-24) · 공정위 보도자료 2026-01-15
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 주의 (공정위 경고 — '다운 점퍼', '오리솜털 90%' 광고 vs 다운 표시 기준(솜털 75% 이상) 미충족) · 결론 그룹: 주의 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 광고: 상품명 '스트랩 자수 다운 점퍼', 충전재 '오리솜털 90%, 깃털 10%' / 공정위 판정(붙임 (2) 오리털 함량 광고): '다운 점퍼', '오리솜털 90%' — 기준 미충족(솜털 75% 이상 다운 표시 기준 미달). 경고서: 오리털 충전재 의류의 충전재 솜털 함유율을 사실과 다르게 광고. 정확한 시험 실측 수치 미공개 · 광고 화면: 겉감 나일론 100%, 안감 폴리에스테르 100%, 충전재 오리솜털 90%·깃털 10%, COLOR IV(아이보리), 정상가 179,000원·쿠폰적용가 85,600원(52%)
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 충전재 '오리솜털 90%, 깃털 10%' 표기 — 공정위 판정: 다운 표시 기준(솜털 75% 이상) 미충족 / 상품명 '스트랩 자수 다운 점퍼'에 '다운' 기재
+- 치명 단점: 광고 '오리솜털 90%' vs 공정위 판정: 다운 제품 표시 기준(솜털 75% 이상) 미충족 — 공정위 경고(사건번호 2025전자1122, 조치일 2025-11-24) / 경고서: 오리털 충전재 의류를 판매하면서 충전재의 솜털 함유율을 사실과 달리 광고(표시광고법 제3조 제1항 제1호) / 정확한 시험 실측 수치 공개 원문 미공개 [미확인]
+- 사소한 단점: 광고 기간 2024-10 ~ 2025-02 (자사몰·의류플랫폼) / 광고 화면 표시 정상가 179,000원, 쿠폰적용가 85,600원(52%) — 2024~2025년 광고 화면 기준이며 현재 가격이 아님 / 2025-11-24 심사관전결 경고(등록 2026-01-06) — 현재(2026-12-30) 판매 여부·가격·표시 수정 여부는 [미확인]
+- 비추천 대상: 오리 솜털 90% 다운 점퍼를 기대하는 사람(공정위 판정 기준 미충족) / '오리솜털 90%' 표기를 그대로 믿고 구매하려는 사람
+- 추천 대상: 해당 없음 — 공정위 경고 처분 이력이 있는 다운 표시 기준 미달 제품
+- 수령 시 체크: 제품 라벨·품질표시의 조성혼합률(솜털/깃털)과 우모혼합률(오리털 여부) 확인 / 구매처(자사몰·의류플랫폼)의 시정·환불 안내 확인
+- 대안: 없음
+- 비교 메모: 공정위 '17개 온라인 의류판매업체 거짓·과장 광고 제재'(2026-01-15) 경고 14개사 중 오리털 함량 '기준 미충족' 유형. 브랜드 마리끌레르(퍼스트에프엔씨), 모델 코드 MOEDDW38MIV(상세 표기 MOEDDW38M), 광고 문구 '다운 점퍼', '오리솜털 90%', 광고 기간 24.10~25.2.
+- 안전 메모: 공정위는 표시·광고의 공정화에 관한 법률 제3조 제1항 제1호(거짓·과장 광고) 위반으로 경고 조치. 제품 안전성 결함 처분이 아닌 충전재 함량 등 표시·광고 위반. 공정위 보도자료는 조사과정에서 모든 업체가 법 위반 광고를 자진시정(광고 삭제·수정, 판매 중지 등)하고 환불 등 소비자 피해구제 조치를 하였다고 밝힘. 이 사건 처분은 심사관전결경고(조치일 2025-11-24).
+- 원문: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882
+- external_ids: model_number=MOEDDW38MIV
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "live_status_check", "price_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 정확한 시험 실측 수치(공정위 심사관전결경고서·보도자료 원문에 시험성적서 수치 미공개) / 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / EAN/SKU·쿠팡 productId·다나와 pcode 등 나머지 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 과징금·공표명령 등 다른 처분 여부(처분은 경고)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[공식답변] · cons=[공식답변] · safety_note=[공식답변] · oem_or_recall_match=[미확인]
+- 근거: 공정거래위원회 보도자료 '17개 온라인 의류판매업체의 거짓·과장 광고 제재'(등록 2026-01-15, https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882) 및 첨부 붙임 PDF·HWPX(2026-12-30 원문 확인): 경고 14개사 중 ㈜퍼스트에프엔씨(마리끌레르) / 붙임 (2) 오리털 함량 광고 '다운 점퍼', '오리솜털 90%'(기준 미충족) / 사업자별 조치 내역: ㈜퍼스트에프엔씨(마리끌레르), 광고기간 24.10월~25.2월, 자사몰·의류플랫폼, 경고 / 공정위 사건처리시스템 심사관전결경고서(사건번호 2025전자1122, 조치일 2025-11-24, 등록 2026-01-06, 피조사인 (주)퍼스트에프엔씨, 조치유형 경고, https://case.ftc.go.kr/ocp/co/openDocView.do?docTy=WARN&docId=20260106151519705933&id=OCPWARN20251688): '인터넷쇼핑몰을 통해 오리털 충전재가 사용된 의류를 판매하면서 충전재의 솜털 함유율을 사실과 달리 광고' — 표시광고법 제3조 제1항 제1호 위반 / 공정위 보도자료 첨부 HWP의 심사보고서 화면에서 상품명 '스트랩 자수 다운 점퍼(MOEDDW38MIV)', 브랜드 marieclaire, FABRIC 겉감 나일론 100%·안감 폴리에스테르 100%·충전재 오리솜털 90%·깃털 10%, 정상가 179,000원·쿠폰적용가 85,600원(52%) 확인 / 2026-12-30 현재 판매 페이지·실시간 가격·리뷰는 미확인
+
+### 24. Curve Panel Down Jacket (커브 패널 다운 재킷, Black·Gray)
+- id: `intempomood-curve-panel-down-jacket` · 분류: 의류·패션 · 브랜드: 인템포무드(슬램) · 출처: 공정거래위원회 심사관전결경고(사건번호 2025전자1120, 조치일 2025-11-25) · 공정위 보도자료 2026-01-15
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 주의 (공정위 경고 — '다운 재킷', '오리솜털 90%' 광고 vs 경고서상 솜털 함량 75% 미만) · 결론 그룹: 주의 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 광고: '다운 재킷', '오리솜털 90%' — 상세 '오리털 340g 솜털 90% 깃털 10%' / 경고서: 충전재의 솜털 함량이 75% 미만임에도 다운 재킷이라고 광고하고 솜털 함량이 90%인 것처럼 사실과 다르게 광고 — 다운 표시 기준(솜털 75% 이상) 미달. 정확한 시험 실측 수치 미공개 · 광고 화면: FIT OVER FIT, COLOR BLACK·GRAY, FABRIC NYLON 100%
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 상세 '오리털 340g 솜털 90% 깃털 10%' 표기 — 경고서: 실제 솜털 함량 75% 미만 / 상품명 'Curve Panel Down Jacket'·'커브 패널 다운 재킷'에 'Down' 기재
+- 치명 단점: 광고 '오리솜털 90%' vs 경고서: 솜털 함량이 75% 미만 — 공정위 경고(사건번호 2025전자1120, 조치일 2025-11-25) / 충전재 솜털 함량이 75% 미만이므로 '다운 재킷' 표시 기준(KS K 2620) 미달 / 정확한 시험 실측 수치 공개 원문 미공개 [미확인]
+- 사소한 단점: 광고 기간 2023-11 ~ 2024-02 (자사몰·의류플랫폼 — 검토보고서 각주: musinsa.com, intempomood.com) / 2025-11-25 심사관전결 경고(등록 2026-01-05) — 현재(2026-12-30) 판매 여부·가격·표시 수정 여부는 [미확인]
+- 비추천 대상: 오리 솜털 90% 다운 재킷을 기대하는 사람(경고서: 솜털 75% 미만) / '오리솜털 90%' 표기를 그대로 믿고 구매하려는 사람
+- 추천 대상: 해당 없음 — 공정위 경고 처분 이력이 있는 다운 표시 기준 미달 제품
+- 수령 시 체크: 제품 라벨·품질표시의 조성혼합률(솜털/깃털)과 우모혼합률(오리털 여부) 확인 / 구매처(무신사·인템포무드)의 시정·환불 안내 확인
+- 대안: 없음
+- 비교 메모: 공정위 '17개 온라인 의류판매업체 거짓·과장 광고 제재'(2026-01-15) 경고 14개사 중 오리털 함량 '기준 미충족' 유형. 브랜드 인템포무드(슬램), 광고 문구 '다운 재킷', '오리솜털 90%' — 검토보고서 화면 상세 표기는 '오리털 340g 솜털 90% 깃털 10%', 광고 기간 23.11~24.2.
+- 안전 메모: 공정위는 표시·광고의 공정화에 관한 법률 제3조 제1항 제1호(거짓·과장 광고) 위반으로 경고 조치. 제품 안전성 결함 처분이 아닌 충전재 함량 등 표시·광고 위반. 공정위 보도자료는 조사과정에서 모든 업체가 법 위반 광고를 자진시정(광고 삭제·수정, 판매 중지 등)하고 환불 등 소비자 피해구제 조치를 하였다고 밝힘. 이 사건 처분은 심사관전결경고(조치일 2025-11-25).
+- 원문: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882
+- external_ids: 모두 null
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "live_status_check", "price_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 정확한 시험 실측 수치(공정위 심사관전결경고서·보도자료 원문에 시험성적서 수치 미공개) / 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / EAN/SKU·쿠팡 productId·다나와 pcode 등 나머지 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 과징금·공표명령 등 다른 처분 여부(처분은 경고)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[공식답변] · cons=[공식답변] · safety_note=[공식답변] · oem_or_recall_match=[미확인]
+- 근거: 공정거래위원회 보도자료 '17개 온라인 의류판매업체의 거짓·과장 광고 제재'(등록 2026-01-15, https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882) 및 첨부 붙임 PDF·HWPX(2026-12-30 원문 확인): 경고 14개사 중 ㈜슬램(인템포무드) / 붙임 (2) 오리털 함량 광고 '다운 재킷', '오리솜털 90%'(기준 미충족) / 사업자별 조치 내역: ㈜슬램(인템포무드), 광고기간 23.11월~24.2월, 자사몰·의류플랫폼, 경고 / 공정위 사건처리시스템 심사관전결경고서(사건번호 2025전자1120, 조치일 2025-11-25, 등록 2026-01-05, 피조사인 ㈜슬램, 조치유형 경고, https://case.ftc.go.kr/ocp/co/openDocView.do?docTy=WARN&docId=20260105112359363078&id=OCPWARN20251686): '인터넷 쇼핑몰 등에서 커브 패널 다운 재킷 상품을 판매하면서 해당 상품의 충전재의 솜털 함량이 75% 미만임에도 불구하고 다운 재킷이라고 광고하고, 솜털 함량이 90%인 것처럼 사실과 다르게 광고' — 표시광고법 제3조 제1항 제1호 위반 / 공정위 보도자료 첨부 HWP의 심사보고서 화면에서 상품명 Curve Panel Down Jacket(Black/Gray), DESCRIPTION '오리털 340g 솜털 90% 깃털 10%', FABRIC NYLON 100%, 각주(musinsa.com·intempomood.com) 확인 / 2026-12-30 현재 판매 페이지·실시간 가격·리뷰는 미확인
+
+### 25. 립스탑 다운 후드패딩 블랙 (뉴오브)
+- id: `newnube-lipstop-down-hood-padding-black` · 분류: 의류·패션 · 브랜드: 뉴오브(티그린) · 출처: 공정거래위원회 경고(공정위 보도자료 2026-01-15) · 사건처리시스템 미공개(2026-12-30 조회 기준)
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 주의 (공정위 경고 — '다운 후드패딩', '덕다운 100%(솜털 50%, 깃털 50%)' 광고 vs 다운 표시 기준(솜털 75% 이상) 미충족) · 결론 그룹: 주의 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 광고: 상품명 '립스탑 다운 후드패딩 블랙'·'다운 후드패딩', 충전재 '덕다운' / 29cm 상품정보: 충전재 덕다운 100%(솜털 50%, 깃털 50%) — 광고 표기 자체가 솜털 50%로 다운 표시 기준(솜털 75% 이상) 미달 / 공정위 판정(붙임 (2) 오리털 함량 광고): '덕다운 100%(솜털 50%, 깃털 50%)' — 기준 미충족. 정확한 시험 실측 수치 미공개 · 광고 화면: 제품소재 겉감 폴리 100%, 제조자 (주)티그린, 29cm 판매가 129,000원
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 29cm 상품정보 '충전재: 덕다운100% (솜털50%, 깃털50%)' — 솜털 50%는 다운 표시 기준(솜털 75% 이상) 미달 / 상품명 '립스탑 다운 후드패딩'에 '다운' 기재
+- 치명 단점: 광고 '덕다운 100%(솜털 50%, 깃털 50%)' vs 공정위 판정: 다운 표시 기준(솜털 75% 이상) 미충족 — 공정위 경고(표시광고법 제3조 제1항 제1호) / 솜털 50% 충전재를 '덕다운'·'다운 후드패딩'으로 광고 / 정확한 시험 실측 수치 공개 원문 미공개 [미확인]
+- 사소한 단점: 광고 기간 2024-10 ~ 2025-03 (자사몰·의류플랫폼) / 광고 화면: 자사몰 '립스탑 다운 후드패딩 블랙', 29cm '뉴오브 : 립스탑 다운 후드패딩 블랙' 129,000원, 제조자 (주)티그린 — 2024~2025년 광고 화면 기준이며 현재 가격이 아님 / 공정위 사건처리시스템(의결서·심사관전결경고서)에서 해당 처분 미공개(2026-12-30 조회 기준) — 사건번호·조치일 [미확인]
+- 비추천 대상: 솜털 75% 이상 다운 패딩을 기대하는 사람(충전재 솜털 50% 표기) / '덕다운'·'다운 후드패딩' 표기를 그대로 믿고 구매하려는 사람
+- 추천 대상: 해당 없음 — 공정위 경고 처분 이력이 있는 다운 표시 기준 미달 제품
+- 수령 시 체크: 제품 라벨·품질표시의 조성혼합률(솜털/깃털)과 우모혼합률(오리털 여부) 확인 / 구매처(자사몰·29cm)의 시정·환불 안내 확인
+- 대안: 없음
+- 비교 메모: 공정위 '17개 온라인 의류판매업체 거짓·과장 광고 제재'(2026-01-15) 경고 14개사 중 오리털 함량 '기준 미충족' 유형. 브랜드 뉴오브(newnube, 티그린), 광고 문구 '다운 후드패딩', '덕다운 100%(솜털 50%, 깃털 50%)', 광고 기간 24.10~25.3.
+- 안전 메모: 공정위는 표시·광고의 공정화에 관한 법률 제3조 제1항 제1호(거짓·과장 광고) 위반으로 경고 조치. 제품 안전성 결함 처분이 아닌 충전재 함량 등 표시·광고 위반. 공정위 보도자료는 조사과정에서 모든 업체가 법 위반 광고를 자진시정(광고 삭제·수정, 판매 중지 등)하고 환불 등 소비자 피해구제 조치를 하였다고 밝힘.
+- 원문: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882
+- external_ids: 모두 null
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "live_status_check", "price_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 사건번호·조치일(공정위 사건처리시스템 미공개) / 정확한 시험 실측 수치(공정위 심사관전결경고서·보도자료 원문에 시험성적서 수치 미공개) / 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / EAN/SKU·쿠팡 productId·다나와 pcode 등 나머지 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 과징금·공표명령 등 다른 처분 여부(처분은 경고)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[공식답변] · cons=[공식답변] · safety_note=[공식답변] · oem_or_recall_match=[미확인]
+- 근거: 공정거래위원회 보도자료 '17개 온라인 의류판매업체의 거짓·과장 광고 제재'(등록 2026-01-15, https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882) 및 첨부 붙임 PDF·HWPX(2026-12-30 원문 확인): 경고 14개사 중 ㈜티그린(뉴오브) / 붙임 (2) 오리털 함량 광고 '다운 후드패딩', '덕다운 100%(솜털 50%, 깃털 50%)'(기준 미충족) / 사업자별 조치 내역: ㈜티그린(뉴오브), 광고기간 24.10월~25.3월, 자사몰·의류플랫폼, 경고 / 공정위 사건처리시스템(의결서·심사관전결경고서) 2026-12-30 조회 기준 해당 사건 미공개 / 공정위 보도자료 첨부 HWP의 심사보고서 화면에서 자사몰·29cm 상품명 '립스탑 다운 후드패딩 블랙'·'뉴오브 : 립스탑 다운 후드패딩 블랙', 29cm 상품정보(충전재 덕다운100%(솜털50%, 깃털50%)), 제조자 (주)티그린, 129,000원 확인 / 2026-12-30 현재 판매 페이지·실시간 가격·리뷰는 미확인
+
+### 26. 주니어 AK 바시티 덕다운 야구점퍼
+- id: `airwalkjunior-ak-varsity-duck-down-baseball-jumper` · 분류: 의류·패션 · 브랜드: 에어워크주니어(제이씨물산) · 출처: 공정거래위원회 경고(공정위 보도자료 2026-01-15) · 사건처리시스템 미공개(2026-12-30 조회 기준)
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 탈락 (공정위 경고 — '덕다운' 광고 vs 자진시정 후 '덕파이버' 표기·충전재(소매) 폴리에스터 100%) · 결론 그룹: 탈락 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 광고: 상품명 '주니어 AK 바시티 덕다운 야구점퍼', 충전재 '덕다운' / 공정위 판정(붙임 (2) 오리털 함량 광고): '덕다운' — 기준 미충족. 자진시정(2025.2. 이후) 후 상품명 '주니어 AK 바시티 덕파이버 야구점퍼'로 표기 변경, 소재 표시: 겉감·안감 폴리에스터 100%, 후드 폴리에스터 69%+면 28%+폴리우레탄 3%, 충전재(몸판) 덕파이버 100%, 충전재(소매) 폴리에스터 100%. 정확한 시험 실측 수치 미공개
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 상품명·상세 '주니어 AK 바시티 덕다운 야구점퍼' — 공정위 판정: 다운 표시 기준(솜털 75% 이상) 미충족 / 광고 문구 '100% 재생 충전재를 사용한 덕 다운' — 자진시정 후 충전재(몸판) '덕파이버 100%'·충전재(소매) '폴리에스터 100%'로 표시 변경
+- 치명 단점: 광고 '덕다운' vs 자진시정 후 표시: 충전재(몸판) 덕파이버 100%, 충전재(소매) 폴리에스터 100% — 공정위 경고(표시광고법 제3조 제1항 제1호) / 충전재의 소매 부위가 폴리에스터 100%로 표시된 제품을 '덕다운'으로 광고 / 다운 제품 표시 기준(솜털 75% 이상, KS K 2620) 미충족 / 정확한 시험 실측 수치 공개 원문 미공개 [미확인]
+- 사소한 단점: 광고 기간 2024-10 ~ 2025-02 (자사몰·의류플랫폼) / 2025년 2월 이후 자진시정: 상품명을 '주니어 AK 바시티 덕파이버 야구점퍼'로 표기(공정위 첨부 검토보고서 '자진시정 증빙자료' 화면) / 공정위 사건처리시스템(의결서·심사관전결경고서)에서 해당 처분 미공개(2026-12-30 조회 기준) — 사건번호·조치일 [미확인]
+- 비추천 대상: 오리(덕) 다운 충전재를 기대하는 사람(자진시정 후 충전재 몸판 덕파이버·소매 폴리에스터 표시) / '주니어 AK 바시티 덕다운 야구점퍼' 표기를 그대로 믿고 구매하려는 사람
+- 추천 대상: 해당 없음 — 공정위 경고 처분 이력이 있는 다운 표시 기준 미달 제품
+- 수령 시 체크: 제품 라벨의 충전재 표시(덕파이버·폴리에스터 여부)와 부위별(몸판/소매) 혼용률 확인 / 구매처(자사몰·의류플랫폼)의 시정·환불 안내 확인
+- 대안: 없음
+- 비교 메모: 공정위 '17개 온라인 의류판매업체 거짓·과장 광고 제재'(2026-01-15) 경고 14개사 중 오리털 함량 '기준 미충족' 유형. 브랜드 에어워크주니어(제이씨물산), 광고 문구 '덕다운'(상품명 '주니어 AK 바시티 덕다운 야구점퍼'). 공정위 첨부 검토보고서의 자진시정 증빙자료에 상품명을 '주니어 AK 바시티 덕파이버 야구점퍼'로 바꾸고 충전재(몸판) 덕파이버 100%·충전재(소매) 폴리에스터 100%로 표시한 화면이 첨부. 광고 기간 24.10~25.2. 판정 그룹은 '주의'가 아닌 '탈락' — 광고한 '덕다운'과 달리 실제 충전재가 덕파이버(몸판)·폴리에스터(소매)로 표시돼 괴리가 큼.
+- 안전 메모: 공정위는 표시·광고의 공정화에 관한 법률 제3조 제1항 제1호(거짓·과장 광고) 위반으로 경고 조치. 제품 안전성 결함 처분이 아닌 충전재 함량 등 표시·광고 위반. 공정위 보도자료는 조사과정에서 모든 업체가 법 위반 광고를 자진시정(광고 삭제·수정, 판매 중지 등)하고 환불 등 소비자 피해구제 조치를 하였다고 밝힘.
+- 원문: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882
+- external_ids: 모두 null
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "live_status_check", "price_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 사건번호·조치일(공정위 사건처리시스템 미공개) / 정확한 시험 실측 수치(공정위 심사관전결경고서·보도자료 원문에 시험성적서 수치 미공개) / 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / EAN/SKU·쿠팡 productId·다나와 pcode 등 나머지 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 과징금·공표명령 등 다른 처분 여부(처분은 경고)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[공식답변] · cons=[공식답변] · safety_note=[공식답변] · oem_or_recall_match=[미확인]
+- 근거: 공정거래위원회 보도자료 '17개 온라인 의류판매업체의 거짓·과장 광고 제재'(등록 2026-01-15, https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882) 및 첨부 붙임 PDF·HWPX(2026-12-30 원문 확인): 경고 14개사 중 ㈜제이씨물산(에어워크주니어) / 붙임 (2) 오리털 함량 광고 '덕다운'(기준 미충족) / 사업자별 조치 내역: ㈜제이씨물산(에어워크주니어), 광고기간 24.10월~25.2월, 자사몰·의류플랫폼, 경고 / 공정위 사건처리시스템(의결서·심사관전결경고서) 2026-12-30 조회 기준 해당 사건 미공개 / 공정위 보도자료 첨부 HWP의 심사보고서 화면에서 상품명 '주니어 AK 바시티 덕다운 야구점퍼', 광고 문구('100% 재생 충전재를 사용한 덕 다운' 등), 소재 표시(겉감·안감 폴리에스터 100%, 후드 폴리에스터 69%+면 28%+폴리우레탄 3%, 충전재(몸판) 덕파이버 100%, 충전재(소매) 폴리에스터 100%), COLOR 네이비·블랙·다크그린, 2025.2. 이후 '주니어 AK 바시티 덕파이버 야구점퍼'로 자진시정한 증빙자료 화면 확인 / 2026-12-30 현재 판매 페이지·실시간 가격·리뷰는 미확인
+
+### 27. 오버핏 덕다운 자켓 레이어드 패딩 블랙 [폴셜]
+- id: `goodlifeworks-oversized-duck-down-jacket-layered-padding-black` · 분류: 의류·패션 · 브랜드: 굿라이프웍스(패션링크) · 출처: 공정거래위원회 경고(공정위 보도자료 2026-01-15) · 사건처리시스템 미공개(2026-12-30 조회 기준)
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 주의 (공정위 경고 — '덕다운' 광고 vs 다운 표시 기준(솜털 75% 이상) 미충족) · 결론 그룹: 주의 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 광고: 상품명 '오버핏 덕다운 자켓 레이어드 패딩 블랙 [폴셜]' — '덕다운' 표기 / 공정위 판정(붙임 (2) 오리털 함량 광고): '덕다운' — 기준 미충족(솜털 75% 이상 다운 표시 기준 미달). 광고 화면 PRODUCT INFO: FABRIC 폴리 100%. 정확한 시험 실측 수치 미공개
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 상품명 '오버핏 덕다운 자켓 레이어드 패딩'에 '덕다운' 표기 — 공정위 판정: 다운 표시 기준(솜털 75% 이상) 미충족 / 공정위 첨부 광고 화면의 PRODUCT INFO에는 FABRIC 폴리 100%로 표시
+- 치명 단점: 광고 '덕다운' vs 공정위 판정: 다운 표시 기준(솜털 75% 이상) 미충족 — 공정위 경고(표시광고법 제3조 제1항 제1호) / 충전재 솜털 함량 기준(75%) 미달 제품을 '덕다운'으로 광고 / 정확한 시험 실측 수치 공개 원문 미공개 [미확인]
+- 사소한 단점: 광고 기간 2023-11 ~ 2024-12 (자사몰·의류플랫폼) / 2024-12-19 판매 중단·상품 판매 페이지 삭제, 자사몰 홈페이지 사과문·환불 공지, 구매자 20명 중 연락 닿지 않는 9명을 제외한 11명 환불·보상 완료(검토보고서) / 공정위 사건처리시스템(의결서·심사관전결경고서)에서 해당 처분 미공개(2026-12-30 조회 기준) — 사건번호·조치일 [미확인]
+- 비추천 대상: 오리(덕) 다운 패딩을 기대하는 사람(공정위 판정 기준 미충족) / '덕다운' 표기를 그대로 믿고 구매하려는 사람
+- 추천 대상: 해당 없음 — 공정위 경고 처분 이력이 있는 다운 표시 기준 미달 제품. 이미 구매했다면 굿라이프웍스 환불·보상 절차 확인 필요
+- 수령 시 체크: 제품 라벨·품질표시의 조성혼합률(솜털/깃털)과 우모혼합률(오리털 여부) 확인 / 구매처(자사몰·의류플랫폼)의 시정·환불 안내 확인
+- 대안: 없음
+- 비교 메모: 공정위 '17개 온라인 의류판매업체 거짓·과장 광고 제재'(2026-01-15) 경고 14개사 중 오리털 함량 '기준 미충족' 유형. 브랜드 굿라이프웍스(패션링크), 광고 문구 '덕다운', 2024-12-19 판매 중단, 20명 중 11명 환불·보상.
+- 안전 메모: 공정위는 표시·광고의 공정화에 관한 법률 제3조 제1항 제1호(거짓·과장 광고) 위반으로 경고 조치. 제품 안전성 결함 처분이 아닌 충전재 함량 등 표시·광고 위반. 공정위 보도자료는 조사과정에서 모든 업체가 법 위반 광고를 자진시정(광고 삭제·수정, 판매 중지 등)하고 환불 등 소비자 피해구제 조치를 하였다고 밝힘. 피심인은 판매 중단·사과문·환불 공지를 하고 20명 중 11명에게 환불·보상 조치를 완료.
+- 원문: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882
+- external_ids: 모두 null
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "live_status_check", "price_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 사건번호·조치일(공정위 사건처리시스템 미공개) / 정확한 시험 실측 수치(공정위 심사관전결경고서·보도자료 원문에 시험성적서 수치 미공개) / 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / EAN/SKU·쿠팡 productId·다나와 pcode 등 나머지 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 과징금·공표명령 등 다른 처분 여부(처분은 경고)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[공식답변] · cons=[공식답변] · safety_note=[공식답변] · oem_or_recall_match=[미확인]
+- 근거: 공정거래위원회 보도자료 '17개 온라인 의류판매업체의 거짓·과장 광고 제재'(등록 2026-01-15, https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882) 및 첨부 붙임 PDF·HWPX(2026-12-30 원문 확인): 경고 14개사 중 ㈜패션링크(굿라이프웍스) / 붙임 (2) 오리털 함량 광고 '덕다운'(기준 미충족) / 사업자별 조치 내역: ㈜패션링크(굿라이프웍스), 광고기간 23.11월~24.12월, 자사몰·의류플랫폼, 경고 / 공정위 사건처리시스템(의결서·심사전결경고서) 2026-12-30 조회 기준 해당 사건 미공개 / 공정위 보도자료 첨부 HWP의 심사보고서 화면에서 상품명 '오버핏 덕다운 자켓 레이어드 패딩 블랙 [폴셜] (1)', FABRIC 폴리 100%·COLOR 베이지/블랙/카키, 판매중단 기록(2024-12-19), 구매자 20명 중 11명 환불·보상(연락 불가 9명 제외), 자사몰 사과문·환불 공지 확인 / 2026-12-30 현재 판매 페이지·실시간 가격·리뷰는 미확인
+
+### 28. P_LABEL 소매니트 패치 경량 패딩점퍼 (MP4WM103)
+- id: `playable-plabel-sleeve-knit-patch-light-padding-jumper` · 분류: 의류·패션 · 브랜드: 플레이블(모드로코) · 출처: 공정거래위원회 심사관전결경고(사건번호 2025전자1121, 조치일 2025-11-25) · 공정위 보도자료 2026-01-15
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 주의 (공정위 경고 — '솜털 50%' 광고 vs 경고서: 솜털 함량이 50%인 것처럼 사실과 다르게 광고) · 결론 그룹: 주의 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 광고: 충전재 '겉털 50%, 솜털 50%' — 공정위 붙임 (2) '솜털 50%'(함량 과장) / 경고서: 충전재의 솜털 함량이 50%인 것처럼 사실과 다르게 광고. 실제 솜털 함량·시험 실측 수치 미공개 · 광고 화면: 겉감·안감 폴리에스터 100%, 배색 폴리에스터 54%·아크릴 20%·나일론 20%·모 6%, 충전재 겉털 50%·솜털 50%, COLOR 베이지·블랙, SIZE 01(55)/02(66), 제조국 중국, 제조년월 2024.08.01, 제조자 (주)모드로코, A/S 책임자 플레이블
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 충전재 '겉털 50%, 솜털 50%' 표기 — 경고서: 솜털 함량이 50%인 것처럼 사실과 다르게 광고 / 상품명 'P_LABEL 소매니트 패치 경량 패딩점퍼'
+- 치명 단점: 광고 '솜털 50%' vs 경고서: 충전재의 솜털 함량을 50%인 것처럼 사실과 다르게 광고 — 공정위 경고(사건번호 2025전자1121, 조치일 2025-11-25) / 충전재의 실제 솜털 함량이 광고된 50%와 다름(표시광고법 제3조 제1항 제1호 위반) / 실제 솜털 함량·시험 실측 수치는 공개 원문에 미공개 [미확인]
+- 사소한 단점: 광고 기간 2024-11 ~ 2025-05 (자사몰·의류플랫폼) / 2025-11-25 심사관전결 경고(등록 2026-01-05) — 현재(2026-12-30) 판매 여부·가격·표시 수정 여부는 [미확인]
+- 비추천 대상: 솜털 50% 충전재를 기대하는 사람(경고서: 50%처럼 사실과 다르게 광고) / '솜털 50%' 표기를 그대로 믿고 구매하려는 사람
+- 추천 대상: 해당 없음 — 공정위 경고 처분 이력이 있는 솜털 함량 과장 광고 제품
+- 수령 시 체크: 제품 라벨·품질표시의 조성혼합률(솜털/깃털) 확인 / 구매처(자사몰·의류플랫폼)의 시정·환불 안내 확인
+- 대안: 없음
+- 비교 메모: 공정위 '17개 온라인 의류판매업체 거짓·과장 광고 제재'(2026-01-15) 경고 14개사 중 솜털 함량 '함량 과장' 유형(모드로코·티엔제이). 모델 MP4WM103, 브랜드 플레이블(모드로코), 광고 문구 '솜털 50%', 광고 기간 24.11~25.5.
+- 안전 메모: 공정위는 표시·광고의 공정화에 관한 법률 제3조 제1항 제1호(거짓·과장 광고) 위반으로 경고 조치. 제품 안전성 결함 처분이 아닌 충전재 함량 등 표시·광고 위반. 공정위 보도자료는 조사과정에서 모든 업체가 법 위반 광고를 자진시정(광고 삭제·수정, 판매 중지 등)하고 환불 등 소비자 피해구제 조치를 하였다고 밝힘. 이 사건 처분은 심사관전결경고(조치일 2025-11-25).
+- 원문: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882
+- external_ids: model_number=MP4WM103
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "live_status_check", "price_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 정확한 시험 실측 수치(공정위 심사관전결경고서·보도자료 원문에 시험성적서 수치 미공개) / 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / EAN/SKU·쿠팡 productId·다나와 pcode 등 나머지 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 과징금·공표명령 등 다른 처분 여부(처분은 경고)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[공식답변] · cons=[공식답변] · safety_note=[공식답변] · oem_or_recall_match=[미확인]
+- 근거: 공정거래위원회 보도자료 '17개 온라인 의류판매업체의 거짓·과장 광고 제재'(등록 2026-01-15, https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882) 및 첨부 붙임 PDF·HWPX(2026-12-30 원문 확인): 경고 14개사 중 ㈜모드로코(플레이블) / 붙임 (2) 오리털 함량 광고 '솜털 50%'(함량 과장) / 사업자별 조치 내역: ㈜모드로코(플레이블), 광고기간 24.11월~25.5월, 자사몰·의류플랫폼, 경고 / 공정위 사건처리시스템 심사관전결경고서(사건번호 2025전자1121, 조치일 2025-11-25, 등록 2026-01-05, 피조사인 ㈜모드로코, 조치유형 경고, https://case.ftc.go.kr/ocp/co/openDocView.do?docTy=WARN&docId=20260105111902941391&id=OCPWARN20251687): '인터넷 쇼핑몰 등에서 P_LABEL 소매니트 패치 경량 패딩점퍼(MP4WM103) 상품을 판매하면서, 해당 상품의 충전재의 솜털 함량이 50%인 것처럼 사실과 다르게 광고' — 표시광고법 제3조 제1항 제1호 위반 / 공정위 보도자료 첨부 HWP의 심사보고서 화면에서 상품명 P_LABEL 소매니트 패치 경량 패딩점퍼 MP4WM103, FABRIC(겉감·안감 폴리에스터 100%, 배색 폴리에스터 54%·아크릴 20%·나일론 20%·모 6%, 충전재 겉털 50%·솜털 50%), COLOR 베이지·블랙, SIZE 01(55)/02(66), 제조국 중국, 제조년월 2024.08.01, 제조자 (주)모드로코, A/S 책임자 플레이블 확인 / 2026-12-30 현재 판매 페이지·실시간 가격·리뷰는 미확인
+
+### 29. 캐시미어 머플러 (Cashmere Muffler)
+- id: `tradeclub-cashmere-muffler` · 분류: 의류·패션 · 브랜드: 트래드클럽(우양통상) · 출처: 공정거래위원회 경고(공정위 보도자료 2026-01-15) · 사건처리시스템 미공개(2026-12-30 조회 기준)
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 주의 (공정위 경고 — '100% CASHMERE' 광고 vs 캐시미어 함유율 거짓·과장) · 결론 그룹: 주의 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 광고: 상세 DETAILS '100% CASHMERE', 상품고시정보 소재 '캐시미어 100%' / 공정위 판정(붙임 (3) 캐시미어 관련 거짓·과장 광고): '100% CASHMERE' — 캐시미어 함유율 거짓·과장. 실제 캐시미어 함유율 수치는 공개 원문에 미공개 · 광고 화면: COLOR BEIGE·BLUE·BRICK·BLACK·PINK, SIZE GUIDE ONE, 상품고시정보: 종류 머플러·소재 캐시미어 100%·치수 ONE SIZE·제조사 브로, DETAILS 100% CASHMERE
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 상세페이지 DETAILS '100% CASHMERE'·상품고시정보 '소재 캐시미어 100%' 표기 — 공정위 판정: 캐시미어 함유율 거짓·과장 / 상품명 '캐시미어 머플러 Cashmere Muffler'
+- 치명 단점: 광고 '100% CASHMERE' vs 공정위 판정: 캐시미어 함유율 거짓·과장 광고 — 공정위 경고(표시광고법 제3조 제1항 제1호) / 상품고시정보 소재 '캐시미어 100%' 표기가 실제 캐시미어 함유율과 다름 / 실제 캐시미어 함유율 수치는 공정위 공개 원문에 미공개 [미확인]
+- 사소한 단점: 광고 기간 2024-09 ~ 2025-02 (의류플랫폼) / 공정위 사건처리시스템(의결서·심사관전결경고서)에서 해당 처분 미공개(2026-12-30 조회 기준) — 사건번호·조치일 [미확인]
+- 비추천 대상: 100% 캐시미어 머플러를 기대하는 사람(공정위 판정: 캐시미어 함유율 거짓·과장) / '100% CASHMERE' 표기를 그대로 믿고 구매하려는 사람
+- 추천 대상: 해당 없음 — 공정위 경고 처분 이력이 있는 캐시미어 함유율 거짓·과장 광고 제품
+- 수령 시 체크: 제품 라벨·품질표시의 섬유 혼용률(캐시미어 함량) 확인 / 구매처(의류플랫폼)의 시정·환불 안내 확인
+- 대안: 없음
+- 비교 메모: 공정위 '17개 온라인 의류판매업체 거짓·과장 광고 제재'(2026-01-15) 경고 14개사 중 캐시미어 함유율 '거짓·과장' 유형(우양통상·인디에프·하이패션가람). 광고 문구 '100% CASHMERE', 광고 기간 24.9~25.2, 광고매체 의류플랫폼(자사몰은 조치 내역에 미기재).
+- 안전 메모: 공정위는 표시·광고의 공정화에 관한 법률 제3조 제1항 제1호(거짓·과장 광고) 위반으로 경고 조치. 제품 안전성 결함 처분이 아닌 충전재 함량 등 표시·광고 위반. 공정위 보도자료는 조사과정에서 모든 업체가 법 위반 광고를 자진시정(광고 삭제·수정, 판매 중지 등)하고 환불 등 소비자 피해구제 조치를 하였다고 밝힘.
+- 원문: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882
+- external_ids: 모두 null
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "live_status_check", "price_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 사건번호·조치일(공정위 사건처리시스템 미공개) / 정확한 시험 실측 수치(공정위 심사관전결경고서·보도자료 원문에 시험성적서 수치 미공개) / 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / EAN/SKU·쿠팡 productId·다나와 pcode 등 나머지 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 과징금·공표명령 등 다른 처분 여부(처분은 경고)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[공식답변] · cons=[공식답변] · safety_note=[공식답변] · oem_or_recall_match=[미확인]
+- 근거: 공정거래위원회 보도자료 '17개 온라인 의류판매업체의 거짓·과장 광고 제재'(등록 2026-01-15, https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882) 및 첨부 붙임 PDF·HWPX(2026-12-30 원문 확인): 경고 14개사 중 ㈜우양통상(트래드클럽) / 붙임 (3) 캐시미어 관련 거짓·과장 광고 '100% CASHMERE' / 사업자별 조치 내역: ㈜우양통상(트래드클럽), 광고기간 24.9월~25.2월, 의류플랫폼, 경고 / 공정위 사건처리시스템(의결서·심사관전결경고서) 2026-12-30 조회 기준 해당 사건 미공개 / 공정위 보도자료 첨부 HWP의 심사보고서 화면에서 상품명 '캐시미어 머플러 Cashmere Muffler', DETAILS '100% CASHMERE', 상품고시정보(종류 머플러, 소재 캐시미어 100%, 치수 ONE SIZE, 제조사 브로), COLOR BEIGE·BLUE·BRICK·BLACK·PINK 확인 / 2026-12-30 현재 판매 페이지·실시간 가격·리뷰는 미확인
 
 ## 구조화 데이터 필드 요약 (reviews.json — 비공개 DB 원본)
 최상위: schema_version, site, tagline, language, currency, updated, disclosure, partners_id, default_affiliate_link, affiliate_disclosure, count, ttl_policy, reviews[] (schema v1.3.0)
