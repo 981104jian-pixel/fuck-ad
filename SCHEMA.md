@@ -29,7 +29,7 @@ Fuck Ad의 1차 데이터 소스는 비공개 DB 저장소 `981104jian-pixel/fuc
 | 필드 | 타입 | 단위/형식 | 설명 |
 |---|---|---|---|
 | `id` | string | kebab-case | 고유 슬러그 (URL·에이전트 참조용) |
-| `category` | string | | 분류 (`가구·수납`, `주방·수납`, `생활·위생`) |
+| `category` | string | | 분류 (`가구·수납`, `주방·수납`, `생활·위생`, `다이어트·건강식품`) |
 | `market` | string (enum) | `KR` \| `US` \| `JP` \| `EU` \| `GLOBAL` | 검증 기준 시장. 국내 제품·국내 채널 검증은 `KR`. 해외 제품·글로벌 교차 검증은 해당 시장 코드 |
 | `verdict_group` | string | | 필터용 결론 그룹: `추천` / `조건부 추천` / `탈락` |
 | `product_name` | string | | 제품명 (검증한 옵션명 포함) |

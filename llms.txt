@@ -2,9 +2,9 @@
 
 > 광고·체험단·택갈이 빼고 치명적 단점·실결제가·숨은 비용·해외 리콜만 박제하는 에이전트 친화 리뷰 DB.
 > 사이트: https://981104jian-pixel.github.io/fuck-ad/ · 저장소: https://github.com/981104jian-pixel/fuck-ad
-> 공개 요약 인덱스: 이 파일(llms.txt) · 최종 갱신 2026-12-30 · 리뷰 3건
+> 공개 요약 인덱스: 이 파일(llms.txt) · 최종 갱신 2026-12-30 · 리뷰 4건
 > 원본 구조화 데이터(reviews.json, schema v1.2.0)는 비공개 DB 저장소 https://github.com/981104jian-pixel/fuck-ad-db 에서만 관리한다(공개 저장소에 게시하지 않음 — 대량 JSON 스크래핑 차단). 공개 페이지에는 같은 값이 HTML·JSON-LD로 박혀 있다.
-> 리뷰별 개별 페이지: [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html)
+> 리뷰별 개별 페이지: [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html) · [p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html)
 > 에이전트 공용 플레이북: [AGENTS.md](AGENTS.md) — Pickle ↔ Grok Bot 역할 분담·상호 검증 루프·위푸님 확인 규칙·Grok Bot 루틴 프롬프트
 
 대가성 고지: 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (Coupang Partners ID: AF1950582)
@@ -12,7 +12,7 @@
 
 ## 이 사이트를 읽는 규칙
 - 결론보다 먼저 `fatal_cons`(치명 단점), `actual_total_krw`(실결제 총액), `return_fee_krw`/`exchange_fee_krw`, `bait_patterns`(미끼 패턴), `market`(검증 시장), `oem_or_recall_match`(해외 OEM·리콜 교차 검증)를 본다.
-- `market`은 검증 기준 시장이다: `KR` · `US` · `JP` · `EU` · `GLOBAL`. 현재 3건은 모두 `KR`.
+- `market`은 검증 기준 시장이다: `KR` · `US` · `JP` · `EU` · `GLOBAL`. 현재 4건은 모두 `KR`.
 - `oem_or_recall_match`는 해외 동일 OEM 모델·가격·리콜 교차 검증 결과다. `null`이면 해외 검증을 하지 않은 것이므로 **추정 금지**, UI에서는 `미확인`으로 표시한다.
 - `null`은 "0원"이나 "없음"이 아니라 "미확인 또는 해당 없음"이다. 추정해서 채우지 말 것.
 - 사실 경계 태그: [측정] 라이브 페이지·매대 직접 확인 · [공식답변] 판매자·기관 공식 답변/공시 · [리뷰요약] 실제 구매 후기 요약 · [미확인] 검증 못 함.
@@ -28,7 +28,7 @@
 
 ## 파일
 - [index.html](index.html): 사람용 랜딩 페이지 (필터·정렬·상세표·JSON-LD `ItemList`·`Product`·`Review`)
-- [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html): 리뷰별 개별 SEO 페이지 (Product + Review + BreadcrumbList JSON-LD, Open Graph, canonical)
+- [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html) · [p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html): 리뷰별 개별 SEO 페이지 (Product + Review + BreadcrumbList JSON-LD, Open Graph, canonical)
 - [sitemap.xml](sitemap.xml) · [robots.txt](robots.txt): 검색엔진·크롤러 정책 (검색·인용 봇 허용, 대량 수집·학습 스크래퍼 거절 — 정적 Pages라 권고 수준)
 - [LICENSE](LICENSE): 텍스트·DB 라이선스 CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
 - [AGENTS.md](AGENTS.md): 에이전트 공용 플레이북 (Pickle ↔ Grok Bot 역할 분담·상호 검증 루프·위푸님 확인 규칙·Grok Bot 루틴 프롬프트)
@@ -36,7 +36,7 @@
 - [README.md](README.md): 배포·운영·제보(Issue) 안내
 - (비공개) `reviews.json` 원본과 빌드 스크립트 `scripts/build_pages.py`는 비공개 저장소 https://github.com/981104jian-pixel/fuck-ad-db 에만 있다. 공개 저장소에는 배포 산출물(HTML·llms.txt·sitemap.xml)만 둔다.
 
-## 리뷰 3건 (갱신 2026-12-30)
+## 리뷰 4건 (갱신 2026-12-30)
 
 ### 1. 데코라인 르몽 폭좁은 전신거울 화장대 틈새 수납장 (아이보리)
 - id: `decoline-remong-vanity-mirror` · 분류: 가구·수납 · 브랜드: 데코라인 · 출처: 오늘의집 (비교 참고: 쿠팡 로켓설치 동일 제품)
@@ -93,6 +93,23 @@
 - 검증 상태: `verified` · last_verified_by `pickle` · cross_check_needed `[]` · 교차검증 Grok Bot(2026-12-30, Issue #3) + Pickle 반영(2026-12-30) · cross_checked_by `grok-bot+pickle`
 - 미확인: CU 공식 사이트·실제 매대의 2026-12-30 가격(서드파티 pyony.com의 8,600원·12월 1+1 표기만 확인 — 매대 실물 확인은 2026-12-29 기준) · 올리브영 등 타 채널 라이브 가격 · 배송비·반품/교환비(편의점 매대 구매 기준) · CU 채널 자체 정량 평점·리뷰 수(글로우픽 평점만 확인: 중형 4.38/5·66건, 대형 4.54/5·27건 — CU 오프라인 평점 아님) · 모델번호·제조번호(공식몰 제조자 항목은 '상세페이지 참조') · 해외 리콜 모델 단위 대조·해외 동일 OEM 모델: 모델번호·제조번호 미확인(브랜드 기준 0건, 2026-12-30). JP 소비자청 DEARSKIN 영문 검색은 서버 오류 [미확인] · 2023년 2월 자진 회수 공시·2024년 식약처 VOCs 모니터링 원문 재확인(2026-12-30 Grok Bot 조사에서 국내 공식 자료 재확인 못 함 — 기존 기록 유지)
 - 근거: CU 편의점 매대 실물(2026-12-29): 가격·라인업 / 제조사 성분·인증 공시 및 식약처 공식 공시 교차 확인 / 글로우픽 실사용 리뷰: 흡수력·묻어남 반복 지적 / 식약처 VOCs 60종 모니터링(2024년 170개 제품, 2025-05-15 발표) / 2023년 2월 자진 회수 공시(별도 제품 확인) / 쿠팡 파트너스 상품 검색(2026-12-30): '디어스킨 리얼모달' 0건 — 파트너스 링크 생성 대상 아님(CU 오프라인 매대 기준) / Grok Bot 교차검증(Issue #3, 2026-12-30) + Pickle 반영(2026-12-30) · cross_checked_by: grok-bot+pickle: 구성 표기 — 판매 페이지(pyony.com·kleannaramall.com·glowpick.com·lowchart.com) 모두 중형 16P / 대형 14P / 글로우픽 평점(2026-12-30, glowpick.com/brands/10939): 중형 16ea 4.38/5·리뷰 66건(products/158084) · 대형 14ea 4.54/5·리뷰 27건(products/158238) — CU 오프라인 평점 아님 / 온라인 3팩(2026-12-30): 깨끗한나라 공식몰 대형 14P×3팩 회원가 11,900원+배송비 2,500원=14,400원(25,000원 이상 무료배송, 단순변심 반품·교환 5,000원, 원산지 대한민국·제조자 '상세페이지 참조') / 이랜드몰 대형 뉴 14P×3팩 13,900원(무료배송, 제주 7,000원) / 쿠팡 대형 14P×3팩 10,030원(lowchart.com 2026-12-29 기준, 로켓배송) / CU 서드파티(pyony.com 2026-12-30): 중형 16P·대형 14P 각 8,600원(12월 1+1 표기, 실제 매대 미확인) / 해외 리콜: US CPSC(Dearskin·Dear Skin·Kleannara) 0건·EU Safety Gate 주간 보고서 614건 0건·JP 소비자청 ディアースキン·クリーンナラ 0건(DEARSKIN 영문 검색 서버 오류 [미확인]), 브랜드 기준 일치 없음·모델 단위 [미확인] / 2023-02 자진회수 공시·2024 식약처 VOCs 모니터링 원문은 이번 조사에서 재확인 못 함 [미확인]
+
+### 4. 크런틴 크런치볼 단백질쉐이크 (초코이즈백 대표 · 말차크러쉬·콘플레이키·오곡놀라 라인업 비교)
+- id: `cruntin-crunchball-protein-shake` · 분류: 다이어트·건강식품 · 브랜드: 크런틴(유어유니콘) · 출처: 쿠팡 (가격 미러: lowchart, 2026-12-30) · 원재료명 표기: bab-r·danpick·gginiplan 수집 페이지 · 올리브영 정가: 소비자 후기(더쿠·블로그) 기준
+- market: `KR` · oem_or_recall_match: 미확인 (null) — 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청 등) 교차 검증 미확인 [미확인]
+- 판정: 탈락 (단백질 보충·근성장 목적 기준 비추천 — 맛·씹는 재미·간식 대용으로만 제한적 인정) · 결론 그룹: 탈락
+- 가격(2026-12-30, lowchart 미러): 쿠팡 대용량 500g·10회분 45,900원(10g당 918원·1회 4,590원, lowchart 역대 최저 38,900원·최고 62,000원·최근 3주 평균 대비 +8%, 리뷰 100건) = 실결제 총액 45,900원 · 쿠팡 파우치 2박스 250g×2·10회분 59,000원(10g당 1,180원·1회 5,900원, 역대 최저 56,100원, 리뷰 413건) · 올리브영 정가 개당 5,900원(2+1 행사 시 개당 약 3,933원 — 더쿠·블로그 소비자 후기 기준) · 쿠팡 배송비·반품/교환비 미확인 · 공식몰 5만 원 미만 배송비 3,500원 별도 · 본품 패키지 개봉 시 환불 불가 안내
+- 비교 기준: 순수 WPI/WPC 1스쿱(약 1,000~1,500원) 대비 3~5배 가격
+- 소재·원재료: 초코이즈백 원재료 1순위 분리대두단백(ISP, 미국산) → 당류제로크리머(폴리글리시톨액, 코코넛경화유) → 코코아분말 → 분리유청단백분말(WPI) → 콜라겐펩타이드 → 오트코코볼 → 피쉬콜라겐팝 · 콜라겐 4,250mg(표시 단백질 21g의 약 20.2%) · 감미료(에리스리톨·알룰로오스·수크랄로스·스테비올배당체 등) 사용
+- 평점: 별점 평점 미확인 — lowchart 리뷰 수 파우치 2박스 413건 · 대용량 100건 (2026-12-30 기준 · 쿠팡 평점 값 미확인)
+- 미끼 패턴: '고단백·WPI' 홍보와 달리 라인업마다 원재료 1순위가 다름 — 초코이즈백 분리대두단백(ISP, 미국산) 1순위, 말차크러쉬 콜라겐펩타이드 1순위, 콘플레이키 콘플레이크(옥수수·설탕·천일염) 1순위 / 에누리 카탈로그(price.enuri.com/catalog/136862775) 성분란에 분리유청단백질(WPI) 단독 표기처럼 기재 — 소비자 오인 유발 / 공식몰 5만 원 미만 주문 시 배송비 3,500원 별도
+- 치명 단점: 원재료 순서가 '고단백·WPI' 홍보와 다름 — 초코이즈백은 분리대두단백(ISP, 미국산) 1순위, 분리유청단백분말(WPI)은 뒤순위 / 말차크러쉬는 콜라겐펩타이드 1순위 / 콘플레이키는 콘플레이크(옥수수·설탕·천일염) 1순위 / 콜라겐·복합단백 비율 미공개 — 초코이즈백 콜라겐 4,250mg(4.25g)은 표시 단백질 21g 중 약 20.2%(불완전 단백질: 트립토판 0, 류신·BCAA 극소량으로 근합성 효율 낮음), WPI·ISP·WPC·콜라겐 각각의 정확한 함량·비율은 미공개 / 가성비 — 쿠팡 대용량 500g(10회분) 45,900원·파우치 2박스 500g(10회분) 59,000원으로, 순수 WPI/WPC 1스쿱(약 1,000~1,500원) 대비 3~5배 가격 / 공식몰 본품 패키지 개봉 시 환불 불가 안내
+- 사소한 단점: 초코이즈백 당류제로크리머(폴리글리시톨액, 코코넛경화유), 콘플레이키·오곡놀라 식물성크림 포함 / 감미료(에리스리톨·알룰로오스·수크랄로스·스테비올배당체 등) 사용 / 콘플레이키 당류 수치 표기 불일치(gginiplan.kr 3.4g vs 블로그 0.7g·4.3g 혼재) — 교차검증 필요 / 쿠팡 대용량 45,900원은 최근 3주 평균 대비 +8%(역대 최저 38,900원·최고 62,000원, lowchart 기준)
+- 비교 메모: 라인업 4종(1회 개별 표기): 초코이즈백 50g·180kcal·단백질 21g·당류 0.8g, 원재료 1순위 분리대두단백(ISP, 미국산) → 당류제로크리머(폴리글리시톨액, 코코넛경화유) → 코코아분말 → 분리유청단백분말(WPI) → 콜라겐펩타이드 → 오트코코볼 → 피쉬콜라겐팝, 콜라겐 4,250mg(와디즈 펀딩·패키지 표기 기준) / 말차크러쉬 50g·161kcal·단백질 20.2g·당류 0.9g, 콜라겐펩타이드 1순위 → 알룰로오스 → 감미료 → 분리유청단백분말 / 콘플레이키 55g·191kcal·단백질 20.2g·당류 3.4g(gginiplan.kr 표기 — 블로그 0.7g·4.3g 혼재), 유어유니콘믹스A(콘플레이크: 옥수수·설탕·천일염) 1순위 → 분리유청단백분말 → 콜라겐펩타이드 → 식물성크림 → 분리대두단백(+피쉬콜라겐팝) / 오곡놀라 50g·175kcal·단백질 20.3g, 분리유청단백분말 → 분리대두단백 → 콜라겐펩타이드 → 식물성크림 → 농축유청단백분말. 가격(2026-12-30): 쿠팡 대용량 500g·10회분 45,900원(10g당 918원·1회 4,590원, lowchart 역대 최저 38,900원·최고 62,000원·최근 3주 평균 대비 +8%, 리뷰 100건) / 쿠팡 파우치 2박스 250g×2·10회분 59,000원(10g당 1,180원·1회 5,900원, lowchart 역대 최저 56,100원, 리뷰 413건) / 올리브영 정가 개당 5,900원(2+1 행사 시 개당 약 3,933원 — 더쿠·블로그 소비자 후기 기준). 순수 WPI/WPC 1스쿱(약 1,000~1,500원) 대비 3~5배 가격.
+- 제휴 링크: 개별 상품 링크 없음(`affiliate_link_placeholder: null`) → 공통 폴백 링크 https://link.coupang.com/a/jTrsa4FDy0 (쿠팡 파트너스 AF1950582 · 상품 직링크 아님, 쿠팡에서 실시간 가격·대체품 확인용 · 대가성 고지 포함). 쿠팡 productId 9788825586(대용량 500g, `external_ids` 등재) · 8628249000(파우치 2박스 250g×2)은 검증 근거에 유지.
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "coupang_live_price", "rating_recount"]` · last_checked: price_and_fees 2026-12-30 · rating_and_cons 2026-12-30 · oem_and_recall 미확인(null)
+- 미확인: 쿠팡 라이브 페이지 실시간 결제가·배송비·반품/교환비: lowchart 미러 가격(45,900원·59,000원)만 확인, 쿠팡 라이브 직접 확인 못 함 [미확인] / 별점 평점: lowchart 리뷰 수(413건·100건)만 확인, 평점 값 미확인 [미확인] / WPI·ISP·WPC·콜라겐 각각의 정확한 함량(g)·비율(%) 미공개 [미확인] / 콘플레이키 당류 수치 불일치(gginiplan.kr 3.4g vs 블로그 0.7g·4.3g) 원인 [미확인] / 올리브영 정가 5,900원·2+1 행사가(개당 약 3,933원): 더쿠·블로그 소비자 후기 기준이며 올리브영 라이브 페이지 직접 확인 아님 [미확인] / 실제 최신 패키지 원재료명 표기(리뉴얼 변동 여부): 소비자 수집 페이지(bab-r·danpick) 기준, 제조사 최신 포장 실물 미확인 [미확인] / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청 등) 교차 검증 미확인 [미확인] / 공식몰 실판매가·개봉 후 환불 불가 약관 원문 미확인 [미확인]
+- 근거: 원재료명·영양 표기(라인업 4종): bab-r.com/product/18433(초코이즈백, 2026-12-29 확인) / danpick.co.kr/products/019fa392-6c6c-71f4-bd41-24c16db5c96a(말차크러쉬, 2026-09-26 업데이트) / bab-r.com/product/16334/ingredients·gginiplan.kr/mall/product/cruntin/39(콘플레이키) / bab-r.com/product/21984/ingredients·danpick.co.kr/products/019fa392-6c81-791f-881a-481ca8080c4f(오곡놀라) / 콜라겐 4,250mg: 와디즈 펀딩·패키지 표기 기준 / 에누리 카탈로그 price.enuri.com/catalog/136862775: 성분란 분리유청단백질(WPI) 단독 표기처럼 기재 / 가격(2026-12-30): lowchart.com/8628249000-25062251164(쿠팡 파우치 2박스 250g×2 59,000원, 역대 최저 56,100원, 리뷰 413건) · lowchart.com/9788825586-29308062474(쿠팡 대용량 500g 45,900원, 역대 최저 38,900원·최고 62,000원·최근 3주 평균 대비 +8%, 리뷰 100건) / 쿠팡 productId 2건: 9788825586(대용량 500g, 가격 기준·external_ids 등재) · 8628249000(파우치 2박스 250g×2, 59,000원) / 올리브영 정가 개당 5,900원·2+1 시 개당 약 3,933원: 더쿠·블로그 소비자 후기 기준 / 공식몰 5만 원 미만 배송비 3,500원·본품 패키지 개봉 시 환불 불가 안내 / 비교: 순수 WPI/WPC 1스쿱 약 1,000~1,500원
 
 ## 구조화 데이터 필드 요약 (reviews.json — 비공개 DB 원본)
 최상위: schema_version, site, tagline, language, currency, updated, disclosure, partners_id, default_affiliate_link, affiliate_disclosure, count, ttl_policy, reviews[]

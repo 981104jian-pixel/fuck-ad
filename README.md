@@ -28,6 +28,7 @@
 | `p/decoline-remong-vanity-mirror.html` | 데코라인 르몽 화장대 개별 SEO 페이지 — `<title>`·description·canonical·OG·JSON-LD(`Product`+`Review`+`BreadcrumbList`) |
 | `p/gagurecipe-smart-shelf-steelframe.html` | 가구레시피 렌지대 개별 SEO 페이지 (개별 쿠팡 파트너스 직링크) |
 | `p/dearskin-real-modal-14p.html` | 디어스킨 리얼모달 개별 SEO 페이지 (`rating: null` → `aggregateRating` 생략) |
+| `p/cruntin-crunchball-protein-shake.html` | 크런틴 크런치볼 단백질쉐이크 개별 SEO 페이지 (탈락 판정 · `rating: null` → `aggregateRating` 생략 · `oem_or_recall_match: null` → 미확인) |
 | `sitemap.xml` | 루트 + `p/*.html` URL 목록 (`lastmod` = `reviews.json`의 `updated`) |
 | `robots.txt` | 검색·인용 봇(Googlebot·Bingbot·Yeti·OAI-SearchBot·PerplexityBot·Claude-SearchBot·`*`) 허용, 대량 수집·학습 스크래퍼(Bytespider·CCBot·Diffbot·meta-externalagent) 거절, `Sitemap` 선언. GitHub Pages 정적 호스팅이라 **권고(advisory) 수준**임을 주석에 명시 |
 | `LICENSE` | 텍스트·DB 편집물 라이선스 **CC BY-NC-SA 4.0** (https://creativecommons.org/licenses/by-nc-sa/4.0/) · Copyright 2026 981104jian-pixel (Fuck Ad) |
@@ -42,7 +43,7 @@
 
 | 파일 | 용도 |
 |---|---|
-| `reviews.json` | master 1차 구조화 데이터 (schema v1.2.0, 리뷰 3건, `default_affiliate_link` 포함) |
+| `reviews.json` | master 1차 구조화 데이터 (schema v1.2.0, 리뷰 4건, `default_affiliate_link` 포함) |
 | `SCHEMA.md` | 필드 정의·검증 규칙 (공개 저장소 `SCHEMA.md`와 같은 내용) |
 | `scripts/build_pages.py` | `reviews.json` → 공개 저장소의 `p/*.html`·`sitemap.xml` 생성기. 표준 라이브러리만 사용, 비밀값·토큰 없음. `index.html`의 `<style>` 블록을 그대로 읽어 디자인 토큰을 맞춘다 |
 | `README.md` | 비공개 DB 운영 안내 |
@@ -76,7 +77,7 @@ python3 -m http.server 8000
 
 - **공통 폴백 링크**(`default_affiliate_link`, 쿠팡 파트너스 AF1950582): `https://link.coupang.com/a/jTrsa4FDy0` — 개별 상품 제휴 링크가 없는 리뷰의 폴백 링크다. 특정 상품 직링크가 아니라 쿠팡에서 실시간 가격·대체품을 직접 확인하는 링크이며, 모든 페이지에 "직링크 아님" 문구와 대가성 고지를 함께 표시한다.
 - **개별 상품 직링크**: 가구레시피 스마트 진열장 렌지대 — `https://link.coupang.com/a/jTp0flakp2` (`reviews.json`의 `affiliate_link_placeholder`에 저장, 공개 페이지에는 이 URL이 그대로 박혀 있음).
-- `affiliate_link_placeholder`가 `null`인 리뷰(데코라인 르몽, 디어스킨 리얼모달)는 UI가 `default_affiliate_link`로 폴백한다. 디어스킨은 파트너스 상품 검색 0건(오프라인 CU 매대 기준)이라 개별 링크 없음으로 표기한다.
+- `affiliate_link_placeholder`가 `null`인 리뷰(데코라인 르몽, 디어스킨 리얼모달, 크런틴 크런치볼 단백질쉐이크)는 UI가 `default_affiliate_link`로 폴백한다. 디어스킨은 파트너스 상품 검색 0건(오프라인 CU 매대 기준)이라 개별 링크 없음으로 표기한다.
 - **live 데이터·공개 페이지에 미확인 자리표시자(가짜 대기 링크)는 없다(0건).** 새 링크를 지어내지 말고, 확인된 실제 파트너스 링크만 `affiliate_link_placeholder`에 넣는다.
 - 제휴 링크는 모두 `target="_blank" rel="nofollow sponsored noopener"`로 건다.
 
@@ -86,7 +87,7 @@ python3 -m http.server 8000
 
 | 필드 | 타입 | 설명 |
 |---|---|---|
-| `market` | enum: `KR` \| `US` \| `JP` \| `EU` \| `GLOBAL` | 검증 기준 시장. 현재 3건은 모두 `KR` |
+| `market` | enum: `KR` \| `US` \| `JP` \| `EU` \| `GLOBAL` | 검증 기준 시장. 현재 4건은 모두 `KR` |
 | `oem_or_recall_match` | string \| null | 해외 동일 OEM 모델·가격·리콜(CPSC·EU Safety Gate·일본 소비자청 등) 교차 검증 결과. 아직 안 하면 `null`, UI에서는 `미확인` |
 
 - 해외 검증은 공식 출처로 확인된 사실만 적고, 추정으로 채우지 않는다.
