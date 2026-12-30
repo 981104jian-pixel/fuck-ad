@@ -7,6 +7,10 @@
 --     cs(Host) → cs_host ; cs(User-Agent) → cs_user_agent ; cs(Referer) → cs_referer ; cs(Cookie) → cs_cookie
 -- Do not invent field names. Replace LOCATION / projection.distributionid.values after apply
 -- (terraform output logs_bucket, cloudfront_distribution_id, caller account).
+-- Object key layout (CloudFront Standard Logs v2, destination = bucket ARN only):
+--   AWSLogs/{account-id}/CloudFront/{DistributionId}/{yyyy}/{MM}/{dd}/{HH}/
+-- AWS prepends AWSLogs/{account-id}/CloudFront/ when the delivery destination has no
+-- prefix; infra/logging.tf suffix_path supplies /{DistributionId}/{yyyy}/{MM}/{dd}/{HH}.
 
 CREATE EXTERNAL TABLE IF NOT EXISTS cloudfront_logs_v2 (
   `date` string,

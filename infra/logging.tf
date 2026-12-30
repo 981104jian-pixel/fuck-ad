@@ -55,7 +55,13 @@ resource "aws_cloudwatch_log_delivery_destination" "cf_s3" {
   name          = "${local.name}-cf-s3-${random_id.suffix.hex}"
   output_format = var.log_output_format
   delivery_destination_configuration {
-    destination_resource_arn = "${aws_s3_bucket.logs.arn}/AWSLogs/${data.aws_caller_identity.current.account_id}/CloudFront"
+    # Bucket ARN only. PutDeliveryDestination allows at most one prefix
+    # segment after the bucket name; AWSLogs/{account}/CloudFront contains
+    # extra "/" and is rejected (ValidationException). Same-account example:
+    # https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/standard-logging.html
+    # Provider: destination_resource_arn is the destination AWS resource ARN
+    # (hashicorp/aws v5.100 aws_cloudwatch_log_delivery_destination).
+    destination_resource_arn = aws_s3_bucket.logs.arn
   }
 }
 
@@ -65,9 +71,12 @@ resource "aws_cloudwatch_log_delivery" "cf" {
   delivery_destination_arn = aws_cloudwatch_log_delivery_destination.cf_s3.arn
   record_fields            = local.cf_v2_record_fields
   s3_delivery_configuration {
-    # Keep path = AWSLogs/{account}/CloudFront/{DistributionId}/{yyyy}/{MM}/{dd}/{HH}/
-    # to match the official Athena parquet partition-projection template
-    # (not Hive key=value prefixes).
+    # Partitioning only (CreateDelivery s3_delivery_configuration.suffix_path).
+    # With a bucket-ARN destination and no prefix, CloudFront prepends
+    # AWSLogs/{account-id}/CloudFront/ to this suffix, so objects land at
+    # AWSLogs/{account}/CloudFront/{DistributionId}/{yyyy}/{MM}/{dd}/{HH}/
+    # matching analytics/athena/ddl_cloudfront_logs_v2.sql LOCATION + projection
+    # (Hive key=value prefixes stay off).
     enable_hive_compatible_path = false
     suffix_path                 = "/{DistributionId}/{yyyy}/{MM}/{dd}/{HH}"
   }
