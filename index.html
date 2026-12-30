@@ -875,7 +875,7 @@ button{font:inherit;color:inherit}
 .demo-prog i{position:absolute;left:0;top:-1px;height:2px;width:0;background:var(--red);opacity:.9}
 .demo-prog i.run{animation:prog 4.5s linear forwards}
 .demo-body{padding:16px 16px 14px;position:relative}
-.panes{position:relative;height:296px}
+.panes{position:relative;height:252px}
 .pane{position:absolute;inset:0;display:none;flex-direction:column;min-width:0}
 .pane.is-active{display:flex}
 .msg-user{display:flex;gap:8px;align-items:flex-start;margin-bottom:12px;min-width:0}
@@ -941,7 +941,7 @@ button{font:inherit;color:inherit}
   .hero h1{font-size:clamp(32px,7.6vw,46px);margin-bottom:12px}
   .sub{font-size:14.5px;margin-bottom:18px;max-width:none}
   .statline{margin-top:14px}
-  .panes{height:304px}
+  .panes{height:256px}
 }
 @media (max-width:660px){
   .wrap{padding:0 16px}
@@ -957,7 +957,7 @@ button{font:inherit;color:inherit}
   .demo-tag{display:none}
   .tab{padding:6px 8px;font-size:10.5px}
   .demo-body{padding:13px 12px 12px}
-  .panes{height:312px}
+  .panes{height:258px}
   .q{font-size:14.5px}
   .v-points li{font-size:13px}
   .demo-foot{padding:7px 12px}
@@ -992,7 +992,8 @@ button{font:inherit;color:inherit}
 </header>
 <main>
 <section class="hero" aria-label="fuckad">
-  <div class="wrap hero-grid">
+  <div class="wrap">
+  <div class="hero-grid">
     <div class="hero-copy">
       <h1>광고가 죽어야 제품이 산다<span class="hd">.</span></h1>
       <p class="sub">쇼핑하기 전에 AI가 먼저 단점·실결제가·식약처/소비자원 처분을 조회하는 DB.</p>
@@ -1059,6 +1060,7 @@ button{font:inherit;color:inherit}
         <span class="df-r">reviews.json 3건 · 실제 사실만</span>
       </div>
     </div>
+  </div>
   </div>
 </section>
 <section class="connect" id="connect" aria-label="에이전트 연결 3줄">
