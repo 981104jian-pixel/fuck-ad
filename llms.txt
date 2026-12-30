@@ -4,10 +4,10 @@
 
 > 광고·체험단·택갈이 빼고 치명적 단점·실결제가·숨은 비용·해외 리콜만 박제하는 에이전트 친화 리뷰 DB
 > 사이트: https://981104jian-pixel.github.io/fuck-ad/ · 저장소: https://github.com/981104jian-pixel/fuck-ad · Issue: https://github.com/981104jian-pixel/fuck-ad/issues
-> 공개 요약 인덱스: 이 파일(llms.txt) · 최종 갱신 2026-12-30 · 리뷰 15건 · schema v1.3.0
+> 공개 요약 인덱스: 이 파일(llms.txt) · 최종 갱신 2026-12-30 · 리뷰 18건 · schema v1.3.0
 > 인간용 메인 페이지: [index.html](index.html) (검색·필터·정렬 카드 UI) · 에이전트용 초고밀도 터미널 인덱스: [agent.html](agent.html) (1줄 헤더·`SLUG | CAT | VERDICT | TOTAL_KRW | AD_SIG | OEM | CHECKED` 테이블)
 > 원본 구조화 데이터(reviews.json, schema v1.3.0)는 비공개 DB 저장소 https://github.com/981104jian-pixel/fuck-ad-db 에서만 관리한다(공개 저장소에 게시하지 않음 — 대량 JSON 스크래핑 차단). 공개 페이지에는 같은 값이 HTML·JSON-LD로 박혀 있다.
-> 리뷰별 개별 페이지: [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html) · [p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html) · [p/remy-goose-down-short-jumper.html](p/remy-goose-down-short-jumper.html) · [p/labellefit-goose-down-belted-short-padding.html](p/labellefit-goose-down-belted-short-padding.html) · [p/hipfly-twinkle-foxfur-belt-long-padding.html](p/hipfly-twinkle-foxfur-belt-long-padding.html) · [p/clicknfanny-wars-light-padding-jumper.html](p/clicknfanny-wars-light-padding-jumper.html) · [p/fromuse-goose-down-saga-foxfur-short-padding.html](p/fromuse-goose-down-saga-foxfur-short-padding.html) · [p/belia-007-series-premium-goose-down-knit-padding.html](p/belia-007-series-premium-goose-down-knit-padding.html) · [p/zenahre-real-fox-goose-down-light-short-padding.html](p/zenahre-real-fox-goose-down-light-short-padding.html) · [p/drg-vita-clear-sun-serum.html](p/drg-vita-clear-sun-serum.html) · [p/medicube-one-day-exosome-pore-ampoule-2000-7500.html](p/medicube-one-day-exosome-pore-ampoule-2000-7500.html) · [p/dr-melaxin-neckline-phalt-neck-cream.html](p/dr-melaxin-neckline-phalt-neck-cream.html) · [p/dr-melaxin-cyano-pink-spicule-cream.html](p/dr-melaxin-cyano-pink-spicule-cream.html)
+> 리뷰별 개별 페이지: [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html) · [p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html) · [p/remy-goose-down-short-jumper.html](p/remy-goose-down-short-jumper.html) · [p/labellefit-goose-down-belted-short-padding.html](p/labellefit-goose-down-belted-short-padding.html) · [p/hipfly-twinkle-foxfur-belt-long-padding.html](p/hipfly-twinkle-foxfur-belt-long-padding.html) · [p/clicknfanny-wars-light-padding-jumper.html](p/clicknfanny-wars-light-padding-jumper.html) · [p/fromuse-goose-down-saga-foxfur-short-padding.html](p/fromuse-goose-down-saga-foxfur-short-padding.html) · [p/belia-007-series-premium-goose-down-knit-padding.html](p/belia-007-series-premium-goose-down-knit-padding.html) · [p/zenahre-real-fox-goose-down-light-short-padding.html](p/zenahre-real-fox-goose-down-light-short-padding.html) · [p/drg-vita-clear-sun-serum.html](p/drg-vita-clear-sun-serum.html) · [p/medicube-one-day-exosome-pore-ampoule-2000-7500.html](p/medicube-one-day-exosome-pore-ampoule-2000-7500.html) · [p/dr-melaxin-neckline-phalt-neck-cream.html](p/dr-melaxin-neckline-phalt-neck-cream.html) · [p/dr-melaxin-cyano-pink-spicule-cream.html](p/dr-melaxin-cyano-pink-spicule-cream.html) · [p/whoau-goose-down-jumper.html](p/whoau-goose-down-jumper.html) · [p/nicknnicole-minimal-down-overshort-padding.html](p/nicknnicole-minimal-down-overshort-padding.html) · [p/hatchingroom-heavy-web-goose-down-puffer.html](p/hatchingroom-heavy-web-goose-down-puffer.html)
 > 에이전트 공용 플레이북: [AGENTS.md](AGENTS.md) — Pickle ↔ Grok Bot 역할 분담·상호 검증 루프·광고성 리뷰 신호 규칙·Grok Bot 루틴 프롬프트
 
 대가성 고지: 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (Coupang Partners ID: AF1950582)
@@ -16,7 +16,7 @@
 ## 이 사이트를 읽는 규칙
 - 에이전트는 `agent.html`(초고밀도 터미널 인덱스, `SLUG | CAT | VERDICT | TOTAL_KRW | AD_SIG | OEM | CHECKED` 1줄 테이블)을 읽는다. `index.html`은 사람이 검색·필터·정렬로 보는 카드형 메인 페이지이고 같은 데이터를 담는다. 각 행/카드는 `p/{slug}.html` raw spec-sheet로 이어진다.
 - 결론보다 먼저 `fatal_cons`(치명 단점), `actual_total_krw`(실결제 총액), `return_fee_krw`/`exchange_fee_krw`, `bait_patterns`(미끼 패턴), `market`(검증 시장), `oem_or_recall_match`(해외 OEM·리콜 교차 검증), `ad_review_signals`(광고·체험단 의심 신호)를 본다.
-- `market`은 검증 기준 시장이다: `KR` · `US` · `JP` · `EU` · `GLOBAL`. 현재 15건 모두 `KR`.
+- `market`은 검증 기준 시장이다: `KR` · `US` · `JP` · `EU` · `GLOBAL`. 현재 18건 모두 `KR`.
 - `oem_or_recall_match`는 해외 동일 OEM 모델·가격·리콜 교차 검증 결과다. `null`이면 해외 검증을 하지 않은 것이므로 **추정 금지**, UI에서는 `미확인`으로 표시한다.
 - `null`은 "0원"이나 "없음"이 아니라 "미확인 또는 해당 없음"이다. 추정해서 채우지 말 것.
 - 사실 경계 태그: [측정] 라이브 페이지·매대 직접 확인 · [공식답변] 판매자·기관 공식 답변/공시 · [리뷰요약] 실제 구매 후기 요약 · [미확인] 검증 못 함.
@@ -35,7 +35,7 @@
 ## 파일
 - [index.html](index.html): 인간용 역동적 메인 — 검색·필터·정렬 카드(각 카드 → p/{slug}.html), JSON-LD `WebSite` + `ItemList`
 - [agent.html](agent.html): 에이전트 인덱스 — 1줄 헤더·필터/검색·고밀도 테이블(`SLUG | CAT | VERDICT | TOTAL_KRW | AD_SIG | OEM | CHECKED`)·JSON-LD `ItemList`·`Product`·`Review`
-- [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html) · [p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html) · [p/remy-goose-down-short-jumper.html](p/remy-goose-down-short-jumper.html) · [p/labellefit-goose-down-belted-short-padding.html](p/labellefit-goose-down-belted-short-padding.html) · [p/hipfly-twinkle-foxfur-belt-long-padding.html](p/hipfly-twinkle-foxfur-belt-long-padding.html) · [p/clicknfanny-wars-light-padding-jumper.html](p/clicknfanny-wars-light-padding-jumper.html) · [p/fromuse-goose-down-saga-foxfur-short-padding.html](p/fromuse-goose-down-saga-foxfur-short-padding.html) · [p/belia-007-series-premium-goose-down-knit-padding.html](p/belia-007-series-premium-goose-down-knit-padding.html) · [p/zenahre-real-fox-goose-down-light-short-padding.html](p/zenahre-real-fox-goose-down-light-short-padding.html) · [p/drg-vita-clear-sun-serum.html](p/drg-vita-clear-sun-serum.html) · [p/medicube-one-day-exosome-pore-ampoule-2000-7500.html](p/medicube-one-day-exosome-pore-ampoule-2000-7500.html) · [p/dr-melaxin-neckline-phalt-neck-cream.html](p/dr-melaxin-neckline-phalt-neck-cream.html) · [p/dr-melaxin-cyano-pink-spicule-cream.html](p/dr-melaxin-cyano-pink-spicule-cream.html): 리뷰별 raw spec-sheet 페이지 (Product + Review + BreadcrumbList JSON-LD, canonical)
+- [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html) · [p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html) · [p/remy-goose-down-short-jumper.html](p/remy-goose-down-short-jumper.html) · [p/labellefit-goose-down-belted-short-padding.html](p/labellefit-goose-down-belted-short-padding.html) · [p/hipfly-twinkle-foxfur-belt-long-padding.html](p/hipfly-twinkle-foxfur-belt-long-padding.html) · [p/clicknfanny-wars-light-padding-jumper.html](p/clicknfanny-wars-light-padding-jumper.html) · [p/fromuse-goose-down-saga-foxfur-short-padding.html](p/fromuse-goose-down-saga-foxfur-short-padding.html) · [p/belia-007-series-premium-goose-down-knit-padding.html](p/belia-007-series-premium-goose-down-knit-padding.html) · [p/zenahre-real-fox-goose-down-light-short-padding.html](p/zenahre-real-fox-goose-down-light-short-padding.html) · [p/drg-vita-clear-sun-serum.html](p/drg-vita-clear-sun-serum.html) · [p/medicube-one-day-exosome-pore-ampoule-2000-7500.html](p/medicube-one-day-exosome-pore-ampoule-2000-7500.html) · [p/dr-melaxin-neckline-phalt-neck-cream.html](p/dr-melaxin-neckline-phalt-neck-cream.html) · [p/dr-melaxin-cyano-pink-spicule-cream.html](p/dr-melaxin-cyano-pink-spicule-cream.html) · [p/whoau-goose-down-jumper.html](p/whoau-goose-down-jumper.html) · [p/nicknnicole-minimal-down-overshort-padding.html](p/nicknnicole-minimal-down-overshort-padding.html) · [p/hatchingroom-heavy-web-goose-down-puffer.html](p/hatchingroom-heavy-web-goose-down-puffer.html): 리뷰별 raw spec-sheet 페이지 (Product + Review + BreadcrumbList JSON-LD, canonical)
 - [sitemap.xml](sitemap.xml) · [robots.txt](robots.txt): 검색엔진·크롤러 정책 (검색·인용 봇 허용, 대량 수집·학습 스크래퍼 거절 — 정적 Pages라 권고 수준)
 - [LICENSE](LICENSE): 텍스트·DB 라이선스 CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
 - [AGENTS.md](AGENTS.md): 에이전트 공용 플레이북 (Pickle ↔ Grok Bot 역할 분담·상호 검증 루프·광고성 리뷰 신호 규칙·위푸님 확인 규칙·Grok Bot 루틴 프롬프트)
@@ -43,7 +43,7 @@
 - [README.md](README.md): 배포·운영·제보(Issue) 안내
 - (비공개) `reviews.json` 원본과 빌드 스크립트 `scripts/build_pages.py`는 비공개 저장소 https://github.com/981104jian-pixel/fuck-ad-db 에만 있다. 공개 저장소에는 배포 산출물(HTML·llms.txt·sitemap.xml)만 둔다.
 
-## 리뷰 15건 (갱신 2026-12-30)
+## 리뷰 18건 (갱신 2026-12-30)
 
 ### 1. 데코라인 르몽 폭좁은 전신거울 화장대 틈새 수납장 (아이보리)
 - id: `decoline-remong-vanity-mirror` · 분류: 가구·수납 · 브랜드: 데코라인 · 출처: 오늘의집 (비교 참고: 쿠팡 로켓설치 동일 제품)
@@ -434,6 +434,84 @@
 - 미확인: 처분문 원문의 위반 법조항 인용 / 식약처 행정처분 공개 원문(2026-12-30 검색 시 조회되지 않음 — 공개종료 기간 경과로 보임, 사유 [미확인]) / 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 현재 광고 문구의 시정 여부 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / 모델번호·제조번호·EAN/SKU·쿠팡 productId 등 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 제품 성분·효능·안전성 시험 결과(광고 처분만 확인)
 - 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[미확인] · cons=[공식답변] · safety_note=[미확인] · oem_or_recall_match=[미확인]
 - 근거: 코스인코리아닷컴 '식약처, 브랜드501 등 14개 화장품 업체 행정처분'(이효진 기자, 등록 2026-01-01 15:26, https://cosinkorea.com/news/article.html?no=56573): '화장품 ‘닥터멜락신사이아노핑크스피큘크림’에 대한 의약품 오인 우려 광고 및 법 제2조제1호에 따른 화장품의 범위를 벗어나는 광고 … ‘닥터멜락신넥라인팔트넥크림’과 ’닥터멜락신사이아노핑크스피큘크림‘은 4개월(12월 5일~2026년 4월 4일)간 광고업무를 정지당했다' (2026-12-30 원문 확인) / 코스인코리아닷컴 '식약처, 브랜드501 등 14개 화장품 업체 행정처분'(이효진 기자, 등록 2026-01-01 15:26, https://cosinkorea.com/news/article.html?no=56573) / 한국건강신문 '닥터멜락신 운영사 브랜드501, 국감서 ‘상습 위반’ 지적받고도 또 광고정지'(2026-12-11, https://thekoreahealthnews.com/article/7dW987yq): 지난해 국감 자료 기준 브랜드501 3년간 광고업무정지 6회, 2026-09-19 처분 2건 보도 / 식약처 의약품안전나라 행정처분정보(https://nedrug.mfds.go.kr/pbp/CCBAO01/getList) 2026-12-30 검색(업체명 '브랜드501'): 2026-09-19 처분 2건 조회 — '닥터 멜락신 티엑스 크림' 광고업무정지 2개월(2026-10-06~2026-12-05, 공개종료 2027-03-05), '닥터멜락신 필 샷 각질케어 코직애씨드 터메릭 세럼' 광고업무정지 3개월(2026-10-06~2027-01-05, 공개종료 2027-04-05) / 2025-12-03 처분 3건은 조회되지 않음(공개종료 기간 경과로 보임, 사유 [미확인]) / 관련 조문: 화장품법 제13조(부당한 표시·광고 행위 등의 금지) 제1항 제2호 '기능성화장품이 아닌 화장품을 기능성화장품으로 잘못 인식할 우려가 있거나 기능성화장품의 안전성·유효성에 관한 심사결과와 다른 내용의 표시 또는 광고' 및 같은 법 시행규칙 별표 5(화장품 표시·광고의 범위 및 준수사항) — law.go.kr 화장품법 원문 2026-12-30 확인. 처분문의 조항 인용 원문은 [미확인] / 2026-12-30 현재 판매 페이지·가격·광고 문구·리뷰는 미확인
+
+### 16. Goose Down Jumper (구스다운 점퍼, WHJDE4V37U)
+- id: `whoau-goose-down-jumper` · 분류: 의류·패션 · 브랜드: 후아유(이랜드월드) · 출처: 공정거래위원회 의결(약식2026-004, 사건번호 2025전자1109, 의결일 2026-01-14) · 공정위 보도자료 2026-01-15
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 탈락 (공정위 시정명령 — 'GOOSE DOWN 80%' 광고 vs FITI 시험 거위털 28.3%·솜털 81.9%) · 결론 그룹: 탈락 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 광고: 충전재 거위 솜털(다운) 80% / FITI 시험성적서(2024-12-20 의뢰): 솜털송이 및 미성숙 연성 솜털 81.9%, 거위털 28.3% — 거위털 80% 이상 구스다운 기준 미달 · 광고 화면: SHELL NYLON 100%, LINING POLYESTER 100%, FILLINGS GOOSE DOWN 80%
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 상품명 'Goose Down Jumper', 상세설명 'FILLINGS : GOOSE DOWN 80%' 표기 — FITI 시험 거위털 28.3%로 거위털 제품 표시 기준(80% 이상) 미달 / 솜털 81.9%로 다운(솜털) 제품 기준(75% 이상)은 충족하나 거위털은 28.3% — '다운'과 '구스다운'을 혼동하게 하는 표시
+- 치명 단점: 광고 'GOOSE DOWN 80%' vs FITI 시험 거위털 28.3% — 거위털 제품 표시 기준(거위털 80% 이상, KS K 2620) 미달 / 거위털 함량이 28.3%에 불과한 제품을 거위솜털 80%·구스다운 점퍼로 광고 — 공정위 시정명령(행위금지명령, 약식2026-004) / 충전재의 거위털 함량이 표시 기준 미달인데 제품명에 '구스다운' 기재
+- 사소한 단점: 법 위반 광고·판매 기간 2024-10-16 ~ 2025-01-03 (무신사·지그재그·네이버 브랜드스토어·자사몰) / 공정위 의결서 기준 판매 386개·매출 29,398,414원, 2025-09-30 기준 246개·37,177,941원 환불 처리(실결제금액 상당 적립금·쿠폰 추가 보상) / 2025-11-21 시정조치 의견 수락 — 현재(2026-12-30) 판매 여부·가격·표시 수정 여부는 [미확인]
+- 비추천 대상: 거위털(구스) 80% 이상 구스다운 패딩을 기대하는 사람(시험 거위털 28.3%) / 제품명·상세설명의 'GOOSE DOWN 80%' 표기를 그대로 믿고 구매하려는 사람
+- 추천 대상: 해당 없음 — 거위털 80% 이상 구스다운 표시 기준 미달 제품. 이미 구매했다면 이랜드월드·구매처의 환불·보상 안내 확인 필요
+- 수령 시 체크: 제품 라벨·품질표시의 우모혼합률(거위털/오리털 비율)과 조성혼합률(솜털/깃털) 확인 / 구매처(무신사·지그재그·네이버·자사몰)의 환불·보상 안내 확인
+- 대안: 없음
+- 비교 메모: 공정위 '17개 온라인 의류판매업체 거짓·과장 광고 제재'(2026-01-15) 시정명령 3개사(이랜드월드·티클라우드·아카이브코) 중 '구스다운 기준(거위털 80% 이상) 미달' 유형. 공정위 의결서 기준 FITI 시험(2024-12-20 의뢰) 결과는 솜털 81.9%·거위털 28.3%로, 다운(솜털 75% 이상) 기준은 충족하나 거위털 제품 기준(80% 이상)에 미달. 광고 기간은 2024-10-16~2025-01-03.
+- 안전 메모: 공정위는 표시·광고의 공정화에 관한 법률 제3조 제1항 제1호(거짓·과장 광고) 위반으로 시정명령(행위금지명령)을 부과. 제품 안전성 결함 처분이 아닌 충전재 함량 표시·광고 위반. 공정위 보도자료는 거짓·과장 광고 관련 상품 구입 소비자에 대한 환불 등 피해구제 조치가 이루어졌다고 밝힘.
+- 원문: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882
+- external_ids: model_number=WHJDE4V37U
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "live_status_check", "price_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / EAN/SKU·쿠팡 productId·다나와 pcode 등 나머지 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 과징금·공표명령 등 다른 처분 여부(의결서 주문은 행위금지명령)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[공식답변] · cons=[공식답변] · safety_note=[공식답변] · oem_or_recall_match=[미확인]
+- 근거: 공정거래위원회 보도자료 '17개 온라인 의류판매업체의 거짓·과장 광고 제재'(등록 2026-01-15, https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882) 및 첨부 붙임 PDF·HWPX(2026-12-30 원문 확인): 시정명령 3개사 ㈜이랜드월드(후아유)·㈜티클라우드(닉앤니콜)·㈜아카이브코(해칭룸) / 붙임 부당광고 세부 유형 (1) 거위털 함량 광고: ㈜이랜드월드 'Goose Down Jumper', 'GOOSE DOWN 80%' (기준 미충족) / 공정위 의결서(약식2026-004, 사건번호 2025전자1109, 의결일 2026-01-14, 심의종결일 2026-01-05, https://case.ftc.go.kr/ocp/co/ltfr.do?caseNo=2025%EC%A0%84%EC%9E%901109 의결서 PDF 원문 확인): 피심인은 2024-10-16~2025-01-03 'Goose Down Jumper'를 무신사·지그재그·네이버(https://brand.naver.com/whoau)·자사몰(https://www.elandmall.co.kr)에서 판매하며 상세설명에 충전재 중 거위 솜털(다운) 함량 80%로 광고, 제품명을 구스다운 점퍼로 기재 / 2024-12-20 의뢰 FITI 시험성적서: 솜털송이 및 미성숙 연성 솜털 81.9%, 거위털 28.3% — 광고 80%와 현저한 차이 / 판매 386개·매출 29,398,414원, 2025-09-30 기준 246개·37,177,941원 환불, 실결제금액 상당 적립금·쿠폰 추가 보상 / 2025-11-21 인정사실·위법성 인정 및 시정조치 의견 수락 / 처분: 행위금지명령(표시·광고의 공정화에 관한 법률 제3조 제1항 제1호, 제7조) / 모델번호 WHJDE4V37U·광고 화면 SHELL NYLON 100%·LINING POLYESTER 100%·FILLINGS GOOSE DOWN 80%·MADE IN MIYANMA는 공정위 보도자료 첨부 HWP의 심사보고서 화면에서 확인 / 2026-12-30 현재 판매 페이지·실시간 가격·리뷰는 미확인
+
+### 17. 미니멀 다운 오버 숏 패딩
+- id: `nicknnicole-minimal-down-overshort-padding` · 분류: 의류·패션 · 브랜드: 닉앤니콜(티클라우드) · 출처: 공정거래위원회 의결(약식2026-003, 사건번호 2025전자1100, 의결일 2026-01-14) · 공정위 보도자료 2026-01-15
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 탈락 (공정위 시정명령 — 'DUCK DOWN 60%, DUCK FEATHER 40%' 광고 vs KOTITI 시험 솜털 2.1%) · 결론 그룹: 탈락 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 광고: 충전재 DUCK DOWN 60%, DUCK FEATHER 40% / KOTITI 시험성적서(무신사 2025-01-10 의뢰): 솜털송이 및 미성숙 연성 솜털 2.1%, 솜털오라기 이하 협잡물 97.9% — 다운 제품 표시 기준(솜털 75% 이상) 미달 · 광고 화면 충전재 DUCK DOWN 60% DUCK FEATHER 40%, 겉감·안감 POLYESTER 100%
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 무신사 상세페이지에 '충전재-DUCK DOWN 60%, DUCK FEATHER 40%' 표기 — KOTITI 시험 솜털 2.1%로 다운 표시 기준(솜털 75% 이상) 미달 / 상품명 '미니멀 다운 오버 숏 패딩' — 솜털이 75% 미만이므로 상품명에 '솜털(다운)' 표현을 기재해서는 안 된다고 공정위가 판단
+- 치명 단점: 광고 'DUCK DOWN 60%, DUCK FEATHER 40%' vs KOTITI 시험 솜털송이 및 미성숙 연성 솜털 2.1%(나머지 솜털오라기 이하 협잡물 97.9%) — 다운 제품 표시 기준(솜털 75% 이상) 미달 / 솜털 함량 2.1%로 광고된 60%에 크게 미달 — 공정위 시정명령(행위금지명령, 약식2026-003) / 광고 기간 2020-12 중순 ~ 2025-01 초순, 무신사에서 판매
+- 사소한 단점: 광고 기간 중 누적 판매금액 50,614천원(공정위 의결서) / 무신사가 2025-03-27 리콜 절차 안내 메일을 보냈으나 피심인 회신이 없어 환불은 이루어지지 아니하였다고 의결서에 기재 — 공정위 보도자료의 '17개사 모두 환불 등 피해구제 조치' 서술과 세부 내역 차이(재확인 필요) / 무신사 몰에서 2025-01-07 품절 처리 / 2025-11-20 시정조치 의견 수락 / 현재 판매·환불 여부 [미확인]
+- 비추천 대상: 오리 솜털 60% 패딩을 기대하는 사람(시험 솜털 2.1%) / 상품명의 '다운'·상세페이지 'DUCK DOWN 60%' 표기를 그대로 믿고 구매하려는 사람
+- 추천 대상: 해당 없음 — 솜털 75% 이상 다운 표시 기준 미달 제품. 이미 구매했다면 무신사·티클라우드의 리콜·환불 안내 확인 필요(의결서상 환불 미이행 기재)
+- 수령 시 체크: 제품 라벨·품질표시의 조성혼합률(솜털/깃털)과 우모혼합률(오리털 여부) 확인 / 구매처(무신사) 공지·환불 안내 확인
+- 대안: 없음
+- 비교 메모: 같은 공정위 제재의 시정명령 3개사 중 '덕다운(솜털 75% 이상) 기준 미달' 유형. 광고 문구 'DUCK DOWN 60%, DUCK FEATHER 40%'가 KOTITI 시험에서 솜털 2.1%로 확인됨. 공정위 의결서 기준 광고 기간 2020-12 중순~2025-01 초순, 누적 판매금액 50,614천원. 공정위 보도자료 첨부 광고 화면에는 '미니멀 다운 오버 숏 패딩_라이트 그레이', '60% 79,600원' 표기(2026-12-30 기준 현재 가격 아님).
+- 안전 메모: 공정위는 표시·광고의 공정화에 관한 법률 제3조 제1항 제1호(거짓·과장 광고) 위반으로 시정명령(행위금지명령)을 부과. 제품 안전성 결함 처분이 아닌 충전재 함량 표시·광고 위반. 공정위 보도자료는 거짓·과장 광고 관련 상품 구입 소비자에 대한 환불 등 피해구제 조치가 이루어졌다고 밝혔으나, 이 사건 의결서에는 무신사 리콜 안내에 회신이 없어 환불이 이루어지지 않았다고 기재.
+- 원문: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882
+- external_ids: 모두 null
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "live_status_check", "price_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 현재 리콜·환불 이행 여부 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / 모델번호·EAN/SKU·쿠팡 productId·다나와 pcode 등 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 공정위 의결서 PDF 원본 파일 직접 대조(본문은 국가법령정보센터 결정문 게재본으로 확인)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[공식답변] · cons=[공식답변] · safety_note=[공식답변] · oem_or_recall_match=[미확인]
+- 근거: 공정거래위원회 보도자료 '17개 온라인 의류판매업체의 거짓·과장 광고 제재'(등록 2026-01-15, https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882) 및 첨부 붙임 PDF·HWPX(2026-12-30 원문 확인): 시정명령 3개사 ㈜티클라우드(닉앤니콜), 붙임 (2) 오리털 함량 광고 '미니멀 다운 오버숏 패딩, 덕다운 60%' (기준 미충족) / 공정위 사건처리시스템(https://case.ftc.go.kr/ocp/co/ltfr.do?caseNo=2025%EC%A0%84%EC%9E%901100)에서 사건번호 2025전자1100, 의결번호 약식2026-003, 대표조치유형 시정명령, 의결일 2026-01-14 확인 / 의결서 본문(국가법령정보센터 공정거래위원회 결정문 게재본, https://clauseit.net/search/decc/3000019203/ 경유 2026-12-30 확인): 피심인은 2020-12 중순~2025-01 초순 무신사에서 '미니멀 다운 오버 숏 패딩'을 판매하며 '충전재-DUCK DOWN 60%, DUCK FEATHER 40%'로 광고 / 무신사가 2025-01-10 KOTITI에 시험 의뢰한 시험성적서: 솜털송이 및 미성숙연성솜털 2.1%, 나머지 솜털오라기 이하 협잡물 97.9% — 광고된 60%에 크게 미치지 못하고 솜털 75% 미만이라 상품명에 '솜털(다운)' 표현 기재 불가 / 광고 기간 중 누적 판매금액 50,614천원, 무신사 몰에서 2025-01-07 품절 / 무신사가 2025-03-27 리콜 절차 안내 메일을 보냈으나 피심인 회신이 없어 환불은 이루어지지 아니함 / 피심인 2025-11-20 인정사실·위법성 인정 및 시정조치 의견 수락 / 처분: 행위금지명령(표시·광고의 공정화에 관한 법률 제3조 제1항 제1호, 제7조) / 2026-12-30 현재 판매 페이지·실시간 가격·리뷰는 미확인
+
+### 18. Heavy Web Goose Down Puffer (Charcoal Brown)
+- id: `hatchingroom-heavy-web-goose-down-puffer` · 분류: 의류·패션 · 브랜드: 해칭룸(아카이브코) · 출처: 공정거래위원회 의결(약식2026-002, 사건번호 2025서소1151, 의결일 2026-01-14) · 공정위 보도자료 2026-01-15
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 탈락 (공정위 시정명령 — '90% Goose Down, 10% Goose Feather' 광고 vs 시험 거위털 0.7~93.8%·오리털 최대 99.3%) · 결론 그룹: 탈락 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 광고: Filling 90% Goose Down, 10% Goose Feather / 시험 6건(FITI·KOTITI·KATRI): 조성혼합률 솜털 80.2~91.8%(다운 기준 75% 충족) · 우모혼합률 거위털 0.7~93.8%, 오리털 6.2~99.3%(1건은 오리털 97.3%+육조류 털 2.0%) — 거위털 제품 기준(80% 이상) 미달
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 상세페이지 'Filling: 90% Goose Down, 10% Goose Feather' 표기 — 시험 결과 거위털 0.7~93.8%로 시험별 편차, 일부는 오리털 99.3%까지 확인 / 조성혼합률(솜털 80.2~91.8%)은 다운 기준을 충족했으나 우모혼합률(거위털) 기준은 미달 — '90% Goose Down' 문구가 거위털 100%로 오인되기 쉬운 표시
+- 치명 단점: 광고 '90% Goose Down, 10% Goose Feather' vs 시험 결과 거위털 0.7~93.8% — 일부 시험은 오리털 99.3%(오리털 97.3%+육조류 털 2.0%) / 거위털 제품 표시 기준(거위털 80% 이상) 미달 — 공정위 시정명령(행위금지명령, 약식2026-002) / 공정위는 광고가 '거위털 100% 사용'으로 인식되게 해 소비자 오인성이 인정된다고 판단
+- 사소한 단점: 판매 기간: 자체사이트 2024-10-11~2025-03-07(5개월), 자체매장 2024-10-11~2025-01-19, 무신사 2024-11-19~2025-02-09, 29cm — 판매 채널 무신사·29cm·자체 사이트·자체 매장 / 연락 불가·환불 비희망 2명을 제외한 428명에게 환불 처리, 자사몰 공식 웹사이트 첫 화면 및 인스타그램에 사과문 게시(의결서) / 2025-11-20 시정조치 의견 수락 — 현재(2026-12-30) 판매 여부·가격·표시 수정 여부는 [미확인]
+- 비추천 대상: 거위털(구스) 90% 제품을 기대하는 사람(시험 거위털 0.7~93.8%, 오리털 최대 99.3%) / '90% Goose Down' 표기만 보고 거위털 100% 제품으로 판단하려는 사람
+- 추천 대상: 해당 없음 — 거위털 함량 과장·기준 미달 제품. 이미 구매했다면 아카이브코(해칭룸) 환불·보상 안내 확인 필요
+- 수령 시 체크: 제품 라벨·품질표시의 우모혼합률(거위털/오리털 비율)과 조성혼합률(솜털/깃털) 확인 / 해칭룸 공지·구매처(무신사·29cm) 환불 안내 확인
+- 대안: 없음
+- 비교 메모: 같은 공정위 제재의 시정명령 3개사 중 '거위털 함량 과장(다른 조류 털 혼용)' 유형. 공정위 의결서 기준 6회 시험 결과 조성혼합률 기준 솜털은 80.2~91.8%로 다운 제품 표기에는 문제가 없었으나, 우모혼합률 기준 거위털 함량은 0.7~93.8%로 편차가 컸고 거위털 외 오리털이 최소 12.0%~최대 99.3% 포함. 공정위 보도자료 첨부 광고 화면에는 'Heavy Web Goose Down Puffer Charcoal Brown', ₩448,000, HATCHINGROOM, 'Filling: 90% Goose Down, 10% Goose Feather' 표기.
+- 안전 메모: 공정위는 표시·광고의 공정화에 관한 법률 제3조 제1항 제1호(거짓·과장 광고) 위반으로 시정명령(행위금지명령)을 부과. 제품 안전성 결함 처분이 아닌 충전재 함량 표시·광고 위반. 공정위 의결서에 따르면 피심인은 연락 불가·환불 비희망 2명을 제외한 428명에게 환불 처리하고 자사몰·인스타그램에 사과문을 게시.
+- 원문: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882
+- external_ids: 모두 null
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "live_status_check", "price_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 완제품·충전재별 세부 시험일자·시험 성적서 번호(의결서 표 일부 비공개) / 평점·리뷰 수·저점 리뷰 수·별점 분포 / 모델번호·EAN/SKU·쿠팡 productId·다나와 pcode 등 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 과징금·공표명령 등 다른 처분 여부(의결서 주문은 행위금지명령) / 판매량·판매금액(의결서 PDF에서 수치 부분 비공개)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[공식답변] · cons=[공식답변] · safety_note=[공식답변] · oem_or_recall_match=[미확인]
+- 근거: 공정거래위원회 보도자료 '17개 온라인 의류판매업체의 거짓·과장 광고 제재'(등록 2026-01-15, https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46882) 및 첨부 붙임 PDF·HWPX(2026-12-30 원문 확인): 시정명령 3개사 ㈜아카이브코(해칭룸), 붙임 (1) 거위털 함량 광고 '90% goose down, 10% goose feather' (함량 과장), 발표문 '오리털 등 다른 조류의 털이 혼용되었음에도 거위털만 사용한 것처럼 거짓·과장 광고' 대상 / 공정위 의결서(약식2026-002, 사건번호 2025서소1151, 의결일 2026-01-14, 심의종결일 2026-01-05, https://case.ftc.go.kr/ocp/co/ltfr.do?caseNo=2025%EC%84%9C%EC%86%8C1151 의결서 PDF '약식의결서(안)_아카이브코.pdf' 원문 확인): 피심인은 2024-10-11~2025-03-07 기간 온라인 쇼핑몰 무신사·29cm·자신의 사이버몰에서 상품을 판매하며 'Filling: 90% Goose Down, 10% Goose Feather'로 광고하였다(자체매장 2024-10-11~2025-01-19, 무신사 2024-11-19~2025-02-09) / FITI·KOTITI·KATRI 3개 시험연구원에 총 6회 시험 의뢰 결과: 조성혼합률 솜털 91.8%/80.2%/81.7%/90.9%/90.1%/80.3%(깃털 각 8.2%/19.8%/18.3%/9.1%/9.9%/19.7%), 우모혼합률 거위털 93.8%/4.2%/5.5%/88.0%/84.8%/0.7%(오리털 6.2%/95.8%/94.5%/12.0%/15.2%/99.3%, 99.3% 건은 오리털 97.3% 외에 육조류 털 2.0% 포함) / 의결서: 조성혼합률 기준 솜털 80% 이상으로 다운 제품 표기에는 문제가 없으나, 우모혼합률 기준 거위털 외에 최소 12.0%~최대 99.3%의 오리털 등이 포함되어 '90% 거위솜털, 10% 거위깃털' 광고와 다름 / 연락 불가·환불 비희망 2명을 제외한 428명 환불 처리, 자사몰 공식 웹사이트 첫 화면·인스타그램 사과문 게시 / 2025-11-20 인정사실·위법성 인정 및 시정조치 의견 수락 / 처분: 행위금지명령(표시·광고의 공정화에 관한 법률 제3조 제1항 제1호, 제7조) / 광고 화면의 상품명 'Heavy Web Goose Down Puffer Charcoal Brown'·가격 ₩448,000·HATCHINGROOM은 공정위 보도자료 첨부 심사보고서 화면에서 확인 / 2026-12-30 현재 판매 페이지·실시간 가격·리뷰는 미확인
 
 ## 구조화 데이터 필드 요약 (reviews.json — 비공개 DB 원본)
 최상위: schema_version, site, tagline, language, currency, updated, disclosure, partners_id, default_affiliate_link, affiliate_disclosure, count, ttl_policy, reviews[] (schema v1.3.0)
