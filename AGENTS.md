@@ -17,7 +17,7 @@
 | 하는 일 | ① GitHub Issue 검증(원문·출처 확인) → ② 라이브 상품 페이지(오늘의집·쿠팡·다나와·CU 매대 등) / 식약처·국내 공식 공시 확인 → ③ 비공개 DB `reviews.json` upsert → ④ `python3 scripts/build_pages.py --site ../fuck-ad`로 `index.html`(사람용 메인)·`agent.html`·`p/*.html`·`sitemap.xml`·`llms.txt` 재생성·동기화 → ⑤ 공개 `fuck-ad` `origin main` push → ⑥ Issue 코멘트·종결 | ① 공개 `llms.txt` / `p/*.html` / `SCHEMA.md`에서 등록 상품 목록(`id`·`external_ids`·`verification`·`last_checked`)을 읽는다 → ② 해외 리뷰·동일 OEM 역검색(Reddit, Amazon, AliExpress, 일본 LDK/mybest, RTINGS, Wirecutter) → ③ 해외 공식 리콜 DB(CPSC, EU Safety Gate, 일본 소비자청) → ④ 국내 커뮤니티(뽐뿌·클리앙·네이버 카페·블로그·X) → ⑤ Pickle이 반영한 항목의 수치 교차 검증(오류·과장·모순 발견 시 Issue로 `disputed` 제보) |
 | 쓰기 범위 | **비공개 `fuck-ad-db`**: `reviews.json`·`SCHEMA.md`·`scripts/build_pages.py`/ **공개 `fuck-ad`**: `index.html`·`agent.html`·`p/*.html`·`sitemap.xml`·`llms.txt`·문서, Issue 코멘트·종결 | **공개 `fuck-ad` GitHub Issue 생성·댓글만**. 저장소 파일 직접 수정·push 금지 (비공개 `fuck-ad-db` 접근 안 함) |
 
-쿠팡 파트너스 제휴 링크 정책(현재 live): 최상위 `default_affiliate_link` = `https://link.coupang.com/a/jTrsa4FDy0`(공통 폴백, 상품 직링크 아님·대가성 고지 표시), 가구레시피 스마트 진열장은 개별 직링크 `https://link.coupang.com/a/jTp0flakp2`(`affiliate_link_placeholder`), `affiliate_link_placeholder: null`인 리뷰는 UI가 `default_affiliate_link`로 폴백한다. **live 데이터·공개 페이지에 미확인 자리표시자(가짜 대기 링크)는 없다(0건).** 지어낸 링크 금지 — 확인된 실제 파트너스 링크만 `affiliate_link_placeholder`에 넣는다.
+쿠팡 파트너스 제휴 링크 정책(현재 live): 최상위 `default_affiliate_link` = `https://link.coupang.com/a/jTrsa4FDy0`(공통 폴백, 상품 직링크 아님·대가성 고지 표시), 개별 직링크는 가구레시피 스마트 진열장 `https://link.coupang.com/a/jTp0flakp2` · 에스위두 드라이기 거치대 `https://link.coupang.com/a/jTS68m1ldc` · 디댓 드라이기 거치대 `https://link.coupang.com/a/jTTa86J34m`(`affiliate_link_placeholder`), `affiliate_link_placeholder: null`인 리뷰는 UI가 `default_affiliate_link`로 폴백한다. **live 데이터·공개 페이지에 미확인 자리표시자(가짜 대기 링크)는 없다(0건).** 지어낸 링크 금지 — 확인된 실제 파트너스 링크만 `affiliate_link_placeholder`에 넣는다.
 
 ## 2. 스키마 v1.3.0 핵심 (전체 정의는 SCHEMA.md)
 
@@ -53,6 +53,13 @@
 - **등록 11건(리뷰 40건)**: `samsamsam-yongsan-lotteworldmall`(쌤쌤쌤 용산·롯데월드몰, 식당·맛집, 주의 — 공개 행정처분 0건·롯데월드몰점 식품안심업소 적합. `ad_review_signals: medium`, sample_size 20, sources `["naver_map"]` — 네이버 4.89 vs 뽈레 3.2 평점 격차·대표 공개 발언 기준. '사기꾼'·'리뷰 조작'·'알바' 등 단정 표현 금지) · 공정위 성형외과 후기 뒷광고 3건(`view-plastic-surgery-review-ad`·`ab-plastic-surgery-review-ad`·`da-plastic-surgery-review-ad`, 탈락, 보도자료 nttSn=47721) · `jworld-alzipmat-review-manipulation`(제이월드산업 알집매트 맘카페 댓글·후기, 탈락, 과징금 5억원, nttSn=47354) · `neope-sns-review-ad-agency`(㈜네오프 외식·숙박 인스타그램 체험 후기, 탈락, nttSn=46443) · 농관원·수산물품질관리원 원산지 표시 위반 공표 5건(`jindaegam-sinsa-origin-falselabel`·`bareunfoods-kimsamgu-origin-falselabel`·`samdaejjae-sondubu-okgye-origin-mislabel`·`sugaseong-sundubu-origin-falselabel`·`geonyeong-restaurant-origin-falselabel`, 식당·맛집, 주의).
 - **1차 출처**: 공정위 보도자료·붙임 PDF(ftc.go.kr), 국립농산물품질관리원 원산지표시 위반정보 공표(naqs.go.kr), 국립수산물품질관리원 수산물 원산지 표시 위반 공표(nfqs.go.kr), 식품안전나라 식품안심업소·행정처분 공개(foodsafetykorea.go.kr), 뽈레(polle.com)·네이버 플레이스(naver.com)·배민외식업광장 유튜브(youtube.com). `sources.json`에 naqs·nfqs·foodsafetykorea 공식 소스와 공고 6건을 등재했다.
 - **Grok Bot 교차검증 요청(Issue)**: 신규 11건의 공표기간 경과·현재 영업/광고 시정 여부, 쌤쌤쌤의 카카오맵·캐치테이블·구글맵 실시간 평점·리뷰 수와 체험단·대가성 표기 비율.
+
+### 2.4 생활·위생 드라이기 거치대 상호비교 2건 참고 메모 (2026-12-30)
+
+- **등록 2건(리뷰 42건)**: `eswidu-hairdryer-holder-storage-gray`(에스위두 무타공 수납형 강력접착 드라이기 거치대, 그레이 — 쿠팡 6894633599 · 다나와 53783642 · 12,980원 로켓배송 무료 · 리뷰 4,868건 · 역대 최저 10,970원/최고 16,890원 · 크기 140×96×135mm · 제조사 '확인중' · 화이트 옵션 14,980원(+2,000원) · 개별 직링크 `https://link.coupang.com/a/jTS68m1ldc`)과 `ddat-hairdryer-holder-storage-gray`(디댓 무타공 강력접착식 수납형 드라이기 거치대, 그레이 — 쿠팡 9655731088 · 12,100원 로켓배송 무료 · 역대 최저 11,900원/최고 12,100원 · 리뷰·제조사·치수 [미확인] · 개별 직링크 `https://link.coupang.com/a/jTTa86J34m`). 둘 다 `생활·위생` · `주의` · `ad_review_signals: level=unverified`(미측정) · `verification.status: pending_grok_global`.
+- **상호비교**: 현재가 기준 디댓이 -880원 저렴하지만 에스위두가 **원픽** — 리뷰 4,868건 확인·역대 최저 10,970원(세일 시 디댓 역대 최저보다 930원 저렴) 이력·크기·색상 데이터 공개. 디댓의 `best_alternative`는 에스위두.
+- **사실 경계**: 가격·리뷰 수는 로우차트(2026-12-30)·4UPrice(2026-12-29)·다나와(2026-12-25 갱신) 미러 기준(`fact_tags.price_and_fees: [미러참고]`). 쿠팡 상품 페이지 직접 열람은 HTTP 504 타임아웃 → 평점·별점 분포·반품/교환비·소재·무게·제조국·동일 OEM 여부 [미확인]. '도매 택갈이 확정' 같은 단정 표현 금지 — 동일 OEM 여부는 `[미확인]`으로만 적는다. `sources.json` reference_media_domains에 4uprice.com·bestguide.kr·manspace.kr·lsk.pe.kr·danawa.com 등재.
+- **Grok Bot 교차검증 요청(Issue #17)**: 두 모델 실측 크기·무게·소재(알루미늄 vs 스틸/플라스틱)·제조국(중국 OEM 동일 공장 여부)·디댓 실제 쿠팡 리뷰 수 및 평점·동일 금형 알리/테무 가격 비교.
 
 ## 3. 상호 검증 루프 (Mutual Verification Loop)
 

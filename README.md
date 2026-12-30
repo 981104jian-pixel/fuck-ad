@@ -36,7 +36,7 @@
 | `sitemap.xml` | 루트(`/`) + `agent.html` + 15개 `p/*.html` URL 목록 17개 (`lastmod` = `reviews.json`의 `updated`) |
 | `robots.txt` | 검색·인용 봇(Googlebot·Bingbot·Yeti·OAI-SearchBot·PerplexityBot·Claude-SearchBot·`*`) 허용, 대량 수집·학습 스크래퍼(Bytespider·CCBot·Diffbot·meta-externalagent) 거절, `Sitemap` 선언. GitHub Pages 정적 호스팅이라 **권고(advisory) 수준**임을 주석에 명시 |
 | `LICENSE` | 텍스트·DB 편집물 라이선스 **CC BY-NC-SA 4.0** (https://creativecommons.org/licenses/by-nc-sa/4.0/) · Copyright 2026 981104jian-pixel (fuckad) |
-| `llms.txt` | LLM·AI 검색 에이전트용 **공개 요약 인덱스(티저)** — `build_pages.py`가 `reviews.json`에서 생성. 40건 목록(`slug \| 제품명 \| 카테고리 \| 판정 \| 핵심 태그 \| 페이지 \| 공개`)과 `상세 검증 데이터는 API(준비 중, Issue #9)로 요청하세요` 안내만 담는다. 샘플 3건은 `[무료 샘플 전체 공개]` 표시. 원본 `reviews.json`은 비공개 DB에 있다 |
+| `llms.txt` | LLM·AI 검색 에이전트용 **공개 요약 인덱스(티저)** — `build_pages.py`가 `reviews.json`에서 생성. 42건 목록(`slug \| 제품명 \| 카테고리 \| 판정 \| 핵심 태그 \| 페이지 \| 공개`)과 `상세 검증 데이터는 API(준비 중, Issue #9)로 요청하세요` 안내만 담는다. 샘플 3건은 `[무료 샘플 전체 공개]` 표시. 원본 `reviews.json`은 비공개 DB에 있다 |
 | `AGENTS.md` | 에이전트 공용 플레이북 — Pickle ↔ Grok Bot 역할 분담, 상호 검증 루프, TTL·stale 운용, **`ad_review_signals`(광고·체험단 의심 신호) 규칙·카테고리 확장**, 3단계 위푸님 확인 규칙, Grok Bot 복사-붙여넣기 루틴 프롬프트 |
 | `SCHEMA.md` | 필드 정의(v1.3.0: `market`, `oem_or_recall_match`, `external_ids`, `last_checked`, `verification`, `ttl_policy`, **`ad_review_signals`**)·공식 지원 카테고리(가구·수납 · 주방·수납 · 생활·위생 · 다이어트·건강식품 · 의류·패션 · **화장품·뷰티**(올리브영·화해·글로우픽) · **식당·맛집**(네이버 지도·카카오맵·캐치테이블))·사실 경계 태그(`[측정]` `[공식답변]` `[리뷰요약]` `[미확인]`)·검증 규칙 |
 | `README.md` | 이 문서 |
@@ -83,7 +83,7 @@ python3 -m http.server 8000
 ## 쿠팡 파트너스 제휴 링크 정책 (현재 라이브 기준)
 
 - **공통 폴백 링크**(`default_affiliate_link`, 쿠팡 파트너스 AF1950582): `https://link.coupang.com/a/jTrsa4FDy0` — 개별 상품 제휴 링크가 없는 리뷰의 폴백 링크다. 특정 상품 직링크가 아니라 쿠팡에서 실시간 가격·대체품을 직접 확인하는 링크이며, 모든 페이지에 "직링크 아님" 문구와 대가성 고지를 함께 표시한다.
-- **개별 상품 직링크**: 가구레시피 스마트 진열장 렌지대 — `https://link.coupang.com/a/jTp0flakp2` (`reviews.json`의 `affiliate_link_placeholder`에 저장, 공개 페이지에는 이 URL이 그대로 박혀 있음).
+- **개별 상품 직링크**: 가구레시피 스마트 진열장 렌지대 — `https://link.coupang.com/a/jTp0flakp2`, 에스위두 드라이기 거치대 — `https://link.coupang.com/a/jTS68m1ldc`, 디댓 드라이기 거치대 — `https://link.coupang.com/a/jTTa86J34m` (`reviews.json`의 `affiliate_link_placeholder`에 저장, 공개 페이지에는 이 URL이 그대로 박혀 있음).
 - `affiliate_link_placeholder`가 `null`인 리뷰(데코라인 르몽, 디어스킨 리얼모달, 크런틴 크런치볼 단백질쉐이크, 화장품 행정처분 4건)는 UI가 `default_affiliate_link`로 폴백한다. 디어스킨은 파트너스 상품 검색 0건(오프라인 CU 매대 기준)이라 개별 링크 없음으로 표기한다.
 - **live 데이터·공개 페이지에 미확인 자리표시자(가짜 대기 링크)는 없다(0건).** 새 링크를 지어내지 말고, 확인된 실제 파트너스 링크만 `affiliate_link_placeholder`에 넣는다.
 - 제휴 링크는 모두 `target="_blank" rel="nofollow sponsored noopener"`로 건다.
