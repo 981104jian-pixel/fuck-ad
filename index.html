@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko" data-theme="auto">
+<html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,7 +7,7 @@
 <meta name="description" content="광고·체험단·택갈이 빼고 치명 단점·실결제가·소비자원/식약처/공정위/해외 리콜만 박제한 에이전트용 DB.">
 <link rel="canonical" href="https://981104jian-pixel.github.io/fuck-ad/">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#0b0d10">
+<meta name="theme-color" content="#08090A">
 <meta property="og:site_name" content="fuckad">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:type" content="website">
@@ -828,136 +828,275 @@
 }
 </script>
 <style>
-:root{--bg:#0b0d10;--fg:#d6dbe1;--dim:#7d8794;--line:#242a32;--hover:#12171d;--acc:#9ae66e;--warn:#e8c15a;--bad:#ff7b72;--btn:#1a2027}
-:root[data-theme="light"]{--bg:#f6f6f2;--fg:#15181c;--dim:#5b646e;--line:#c9ced5;--hover:#eceee9;--acc:#1b6b1b;--warn:#8a6100;--bad:#b3261e;--btn:#e7e9e4}
-@media (prefers-color-scheme: light){:root[data-theme="auto"]{--bg:#f6f6f2;--fg:#15181c;--dim:#5b646e;--line:#c9ced5;--hover:#eceee9;--acc:#1b6b1b;--warn:#8a6100;--bad:#b3261e;--btn:#e7e9e4}}
+:root{--bg:#08090A;--surface:#111214;--surface-hi:#151719;--line:#222428;--line-hi:#33373D;--fg:#F7F8F8;--dim:#8A8F98;--mute:#5E636C;--red:#FF3B30;--amber:#D29922;--sans:"Pretendard","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace}
 *{box-sizing:border-box}
-html,body{margin:0;padding:0}
-body{background:var(--bg);color:var(--fg);font:12.5px/1.45 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;padding:5px 10px 8px;-webkit-text-size-adjust:100%}
-a{color:inherit;text-decoration:none;border-bottom:1px dotted var(--dim)}
-a:hover{border-bottom-style:solid}
-code{font:inherit}
-button,input{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:0;height:20px;line-height:18px;padding:0 5px}
-button{cursor:pointer;background:var(--btn)}
-button:hover{border-color:var(--fg)}
-input[type=search]{width:170px;background:var(--bg)}
-.bar{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;padding:2px 0;border-bottom:1px solid var(--line);font-size:12px}
-.bar .brand{font-weight:700;letter-spacing:.02em}
-.bar .sep{color:var(--dim)}
-.bar nav{display:flex;gap:10px}
-.bar .grow{flex:1}
-.chip.is-active{background:var(--fg);color:var(--bg);border-color:var(--fg)}
-.stat{color:var(--dim)}
-table.idx{width:auto;border-collapse:collapse;margin-top:3px;font-size:12px}
-table.idx th{text-align:left;font-weight:400;color:var(--dim);border-bottom:1px solid var(--line);padding:2px 8px 2px 0;white-space:nowrap}
-table.idx td{padding:1px 8px 1px 0;border-bottom:1px dotted var(--line);vertical-align:top;white-space:nowrap}
-table.idx td.wrap{white-space:normal}
-table.idx tbody tr{cursor:pointer}
-table.idx tbody tr:hover{background:var(--hover)}
-table.idx tbody tr[hidden]{display:none}
-main{overflow-x:auto}
-.v-reject{color:var(--bad)}
-.v-recommend{color:var(--acc)}
-.v-cond{color:var(--warn)}
-.v-warn{color:var(--warn)}
-.level-high{color:var(--bad)}
-.level-medium{color:var(--warn)}
-.level-low{color:var(--acc)}
-.level-unverified{color:var(--dim)}
-.dim{color:var(--dim)}
-.tag{color:var(--dim)}
-footer{margin-top:8px;border-top:1px solid var(--line);padding-top:3px;font-size:10.5px;color:var(--dim);line-height:1.55}
-footer a{color:var(--dim)}
-h1.p-title{font-size:13px;font-weight:700;margin:6px 0 1px}
-p.p-sub{margin:0 0 6px;color:var(--dim);font-size:11.5px}
-dl.spec{display:grid;grid-template-columns:190px minmax(0,1fr);margin:0;border-top:1px solid var(--line)}
-dl.spec dt{color:var(--dim);padding:2px 8px 2px 0;border-bottom:1px dotted var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-dl.spec dd{margin:0;padding:2px 0;border-bottom:1px dotted var(--line);word-break:break-word;white-space:pre-wrap}
-dl.spec dd ul{margin:0;padding-left:14px}
-dl.spec dd li{margin:0}
-@media (max-width:640px){dl.spec{grid-template-columns:1fr}dl.spec dt{border-bottom:none;padding-bottom:0;white-space:normal}table.idx td,table.idx th{padding-right:5px}}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 var(--sans);letter-spacing:-0.011em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--red);color:#fff}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.site-head{position:sticky;top:0;z-index:30;background:rgba(8,9,10,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.site-head .wrap{height:54px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:inline-flex;align-items:flex-start;gap:4px;text-decoration:none;font-weight:700;font-size:16px;letter-spacing:-0.03em;line-height:1}
+.brand .bdot{color:var(--red);font-size:8px;line-height:1;transform:translateY(-1px)}
+.nav{display:flex;align-items:center;gap:22px;font-size:13px}
+.nav a{color:var(--dim);text-decoration:none;transition:color .15s;white-space:nowrap}
+.nav a:hover{color:var(--fg)}
+.nav .paren{font-family:var(--mono);font-size:10.5px;color:var(--mute);margin-left:2px}
+.hero{padding:38px 0 20px}
+.hero h1{margin:0 0 20px;font-size:clamp(34px,5.2vw,60px);line-height:1.04;font-weight:700;letter-spacing:-0.045em}
+.hero h1 .hd{color:var(--red)}
+.kpis{display:flex;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0}
+.kpi{flex:1 1 0;min-width:120px;padding:10px 14px 11px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:3px}
+.kpi:first-child{padding-left:0}
+.kpi:last-child{border-right:0}
+.kpi dd{margin:0}
+.k-label{font-size:11px;color:var(--dim);letter-spacing:.02em;line-height:1.2;margin:0}
+.k-val{font-family:var(--mono);font-size:clamp(18px,2vw,24px);font-weight:600;letter-spacing:-0.03em;font-variant-numeric:tabular-nums;line-height:1.1}
+.controls{padding:16px 0 2px;display:flex;flex-direction:column;gap:10px}
+.ctrl-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.search{position:relative;flex:1 1 220px;min-width:170px}
+.search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:14px;height:14px;color:var(--mute);pointer-events:none}
+.search input{width:100%;height:36px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:0 12px 0 32px;font-size:13.5px;outline:none;transition:border-color .15s}
+.search input::placeholder{color:var(--mute)}
+.search input:focus{border-color:var(--line-hi)}
+.ctrl-label{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--mute);text-transform:uppercase;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{appearance:none;-webkit-appearance:none;background:transparent;border:1px solid var(--line);color:var(--dim);border-radius:999px;padding:6px 11px;font-size:12.5px;line-height:1.1;cursor:pointer;transition:color .15s,border-color .15s,background .15s;white-space:nowrap}
+.chip:hover{color:var(--fg);border-color:var(--line-hi)}
+.chip.is-active{background:var(--fg);color:var(--bg);border-color:var(--fg);font-weight:600}
+.chip .n{font-family:var(--mono);font-size:10.5px;opacity:.6;margin-left:4px}
+.sort{display:inline-flex;align-items:center;gap:8px;margin-left:auto;font-size:12px;color:var(--dim)}
+.sort select{height:36px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:0 28px 0 10px;font-size:12.5px;color:var(--fg);appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%238A8F98' stroke-width='1.4' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;cursor:pointer;outline:none}
+.sort select:focus{border-color:var(--line-hi)}
+.result-count{font-family:var(--mono);font-size:11px;color:var(--mute);margin-left:auto;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:14px 0 44px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:0;transition:border-color .15s ease,background .15s ease,opacity .15s ease,transform .15s ease}
+.card:hover{border-color:var(--line-hi);background:var(--surface-hi)}
+.card.enter{opacity:0;transform:translateY(6px)}
+.card a{display:flex;flex-direction:column;gap:9px;padding:14px 15px 13px;height:100%;text-decoration:none;min-width:0}
+.c-top{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;min-width:0}
+.fig{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--mute);white-space:nowrap}
+.badge{font-family:var(--mono);font-size:10.5px;font-weight:600;line-height:1;padding:4px 6px;border-radius:4px;border:1px solid transparent;white-space:nowrap}
+.badge.v-reject{color:var(--red);border-color:rgba(255,59,48,.45);background:rgba(255,59,48,.08)}
+.badge.v-warn{color:var(--amber);border-color:rgba(210,153,34,.45);background:rgba(210,153,34,.08)}
+.badge.v-cond{color:var(--dim);border-color:var(--line-hi);background:transparent}
+.badge.v-recommend{color:var(--fg);border-color:#4A4F57;background:rgba(247,248,248,.06)}
+.cat{font-size:11.5px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.date{margin-left:auto;font-family:var(--mono);font-size:10.5px;color:var(--mute);white-space:nowrap}
+.c-title{margin:0;font-size:17px;line-height:1.3;font-weight:600;letter-spacing:-0.025em;color:var(--fg);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.c-con{margin:0;font-size:13px;line-height:1.5;color:#C3C7CE;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.c-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;margin-top:auto;padding-top:10px;border-top:1px solid var(--line);flex-wrap:wrap}
+.c-prices{display:flex;flex-direction:column;gap:2px;min-width:0}
+.p{font-family:var(--mono);font-size:11.5px;color:var(--dim);white-space:nowrap}
+.p .k{font-family:var(--sans);font-size:10.5px;color:var(--mute);margin-right:4px}
+.p .num{font-weight:600;color:var(--fg)}
+.p .num.dim{font-weight:400;color:var(--dim)}
+.p .num.unk{font-weight:400;color:var(--mute)}
+.adsig{font-family:var(--mono);font-size:10.5px;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--dim);white-space:nowrap}
+.adsig.lv-high{color:var(--red);border-color:rgba(255,59,48,.45)}
+.adsig.lv-medium{color:var(--amber);border-color:rgba(210,153,34,.45)}
+.adsig.lv-low{color:var(--fg)}
+.adsig.lv-unverified{color:var(--mute)}
+.empty{margin:12px 0 44px;padding:24px;border:1px dashed var(--line);border-radius:10px;color:var(--dim);font-size:13px;text-align:center}
+.empty button{margin-left:8px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:5px 10px;font-size:12px;cursor:pointer}
+.empty button:hover{border-color:var(--line-hi);color:var(--fg)}
+.site-foot{border-top:1px solid var(--line);padding:16px 0 28px;color:var(--mute);font-size:11px;line-height:1.6}
+.site-foot .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;align-items:center}
+.site-foot .disc{color:var(--dim);font-family:var(--mono);font-size:10.5px}
+.site-foot .fl{display:flex;flex-wrap:wrap;gap:2px 10px;font-family:var(--mono);font-size:10.5px}
+.site-foot a{color:var(--dim);text-decoration:none;border-bottom:1px dotted var(--mute)}
+.site-foot a:hover{color:var(--fg)}
+@media (max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:660px){
+  .wrap{padding:0 16px}
+  .site-head .wrap{height:48px}
+  .nav{gap:13px;font-size:12px}
+  .nav .paren{display:none}
+  .hero{padding:24px 0 14px}
+  .hero h1{margin-bottom:14px}
+  .kpi{flex:1 1 50%;min-width:0;border-right:0;padding:9px 0}
+  .kpi:nth-child(odd){border-right:1px solid var(--line);padding-right:12px}
+  .kpi:nth-child(even){padding-left:12px;padding-right:0}
+  .kpi:nth-child(n+3){border-top:1px solid var(--line)}
+  .controls{gap:9px;padding-top:12px}
+  .grid{grid-template-columns:1fr;gap:10px;padding-top:12px}
+  .c-title{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .card{transition:none!important}
+  .card.enter{opacity:1;transform:none}
+}
 </style>
 </head>
 <body>
-<header class="bar">
-  <span class="brand">fuckad // v1.3.0 // N_ITEMS=15</span>
-  <span class="sep">|</span>
-  <nav aria-label="agent files"><a href="llms.txt">llms.txt</a><a href="SCHEMA.md">SCHEMA.md</a><a href="sitemap.xml">sitemap.xml</a><a href="AGENTS.md">AGENTS.md</a></nav>
-  <span class="grow"></span>
-  <button id="themeToggle" type="button" aria-label="테마 전환">[theme]</button>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="fuckad 홈">fuckad<span class="bdot" aria-hidden="true">●</span></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#reviews">리뷰</a>
+      <a href="agent.html">에이전트<span class="paren">(agent.html)</span></a>
+      <a href="llms.txt">llms.txt</a>
+      <a href="https://github.com/981104jian-pixel/fuck-ad/issues" target="_blank" rel="noopener">제보<span class="paren">(Issues)</span></a>
+    </nav>
+  </div>
 </header>
-<div class="bar" role="group" aria-label="필터·검색">
-  <span>filter:</span>
-  <button type="button" class="chip is-active" data-filter-category="all" aria-pressed="true">all</button><button type="button" class="chip" data-filter-category="가구·수납" aria-pressed="false">가구·수납</button><button type="button" class="chip" data-filter-category="주방·수납" aria-pressed="false">주방·수납</button><button type="button" class="chip" data-filter-category="생활·위생" aria-pressed="false">생활·위생</button><button type="button" class="chip" data-filter-category="다이어트·건강식품" aria-pressed="false">다이어트·건강식품</button><button type="button" class="chip" data-filter-category="의류·패션" aria-pressed="false">의류·패션</button><button type="button" class="chip" data-filter-category="화장품·뷰티" aria-pressed="false">화장품·뷰티</button>
-  <label>search: <input id="searchInput" type="search" placeholder="slug brand cons" aria-label="검색"></label>
-  <span class="stat">items=<span id="visibleCount">15</span>/15 · hidden_max=+32,555원 · fatal=39 · bait=27 · ad_sig[unverified=15] · oem_known=3/15 · updated=2026-12-30</span>
-</div>
-<main>
-<table class="idx" id="idx">
-<thead><tr><th>SLUG</th><th>CAT</th><th>VERDICT</th><th>TOTAL_KRW</th><th>AD_SIG</th><th>OEM</th><th>CHECKED</th></tr></thead>
-<tbody>
-<tr data-id="decoline-remong-vanity-mirror" data-category="가구·수납" data-verdict="조건부 추천" data-level="unverified" data-search="decoline-remong-vanity-mirror 가구·수납 데코라인 데코라인 르몽 폭좁은 전신거울 화장대 틈새 수납장 (아이보리) b+ (조건부 추천 · 가성비 구매) 문 열고 닫을 때 흔들림(베스트 리뷰에서도 언급) 바닥~거울 하단 약 450mm로 가까이서 무릎 아래 안 보임 엘베 없는 3층 이상 계단 추가요금/1층 하차 불만(1점 리뷰 2건) 단순변심 반품비 25,000원 · 교환비 50,000원" data-href="./p/decoline-remong-vanity-mirror.html" title="데코라인 르몽 폭좁은 전신거울 화장대 틈새 수납장 (아이보리) | fatal: 문 열고 닫을 때 흔들림(베스트 리뷰에서도 언급) ; 바닥~거울 하단 약 450mm로 가까이서 무릎 아래 안 보임 ; 엘베 없는 3층 이상 계단 추가요금/1층 하차 불만(1점 리뷰 2건) ; 단순변심 반품비 25,000원 · 교환비 50,000원"><td><a href="./p/decoline-remong-vanity-mirror.html">decoline-remong-vanity-mirror</a></td><td>가구·수납</td><td class="v-cond">조건부 추천</td><td>82,455</td><td class="level-unverified">unverified</td><td><span title="브랜드 기준 일치 없음, 모델 단위 [미확인]. Grok Bot 해외 리콜 조회(2026-12-30): US CPSC(Decoline·Dekoline 제목/제조사) 0건 · EU Safety Gate 2015~2026 주간 보고서 614건(최신 Report-2026-51) 0건 · JP 소비자청 デコライン 0건(DECOLINE 영문 검색은 서버 오류 [미확인]). 제조자 ㈜데코라인퍼니처OEM·제조국 대한민국(오늘의집 정보고시). 모델번호·제조번호 미확인이라 모델 단위 대조는 못 했고, 해외 동일 OEM·모델도 미확인. 검색 0건은 리콜이 없거나 안전하다는 판정이 아니다.">부분확인</span></td><td>2026-12-30</td></tr>
-<tr data-id="gagurecipe-smart-shelf-steelframe" data-category="주방·수납" data-verdict="탈락" data-level="unverified" data-search="gagurecipe-smart-shelf-steelframe 주방·수납 가구레시피 가구레시피 국내생산 조립식 스마트 진열장 렌지대 스틸프레임 탈락 (흔들림 없는 렌지대 기준 비추천) 바닥 고정해도 스틸봉 구조상 맨 밑 제외 상단 선반 흔들림(전자레인지 문 열 때 한 손으로 잡아야 함) 후면 x자 지지대(브레이스) 없는 오픈형 구조 조립 시 나사 헛돎·다리 이탈 사례(2024-05-13 후기)" data-href="./p/gagurecipe-smart-shelf-steelframe.html" title="가구레시피 국내생산 조립식 스마트 진열장 렌지대 스틸프레임 | fatal: 바닥 고정해도 스틸봉 구조상 맨 밑 제외 상단 선반 흔들림(전자레인지 문 열 때 한 손으로 잡아야 함) ; 후면 X자 지지대(브레이스) 없는 오픈형 구조 ; 조립 시 나사 헛돎·다리 이탈 사례(2024-05-13 후기)"><td><a href="./p/gagurecipe-smart-shelf-steelframe.html">gagurecipe-smart-shelf-steelframe</a></td><td>주방·수납</td><td class="v-reject">탈락</td><td>35,900</td><td class="level-unverified">unverified</td><td><span title="브랜드 기준 일치 없음, 모델 단위 [미확인]. Grok Bot 해외 리콜 조회(2026-12-30): US CPSC(Gagurecipe 제목·제조사) 0건 · EU Safety Gate 2015~2026 주간 보고서 614건(최신 Report-2026-51) 0건 · JP 소비자청 GAGURECIPE 0건. 오늘의집 정보고시 제조자·제조국은 &#x27;국내생산,중국OEM&#x27;이나 구체적 OEM 제조사·모델번호·제조번호 미확인이라 모델 단위 대조 불가, 해외 동일 OEM 모델도 미확인. 검색 0건은 리콜이 없거나 안전하다는 판정이 아니다.">부분확인</span></td><td>2026-12-30</td></tr>
-<tr data-id="dearskin-real-modal-14p" data-category="생활·위생" data-verdict="추천" data-level="unverified" data-search="dearskin-real-modal-14p 생활·위생 디어스킨 디어스킨 리얼모달 (중형 16p / 대형 14p, cu 편의점 매대 검증) 촉감 1순위 추천 / 무표백·유기농 기준 2위 흡수력·묻어남 아쉬움(글로우픽 실사용 리뷰 반복 지적 — 양 많은 날 단독 비추) 유기농·무표백 인증 없음" data-href="./p/dearskin-real-modal-14p.html" title="디어스킨 리얼모달 (중형 16P / 대형 14P, CU 편의점 매대 검증) | fatal: 흡수력·묻어남 아쉬움(글로우픽 실사용 리뷰 반복 지적 — 양 많은 날 단독 비추) ; 유기농·무표백 인증 없음"><td><a href="./p/dearskin-real-modal-14p.html">dearskin-real-modal-14p</a></td><td>생활·위생</td><td class="v-recommend">추천</td><td>8,600</td><td class="level-unverified">unverified</td><td><span title="브랜드 기준 일치 없음, 모델 단위 [미확인]. Grok Bot 해외 리콜 조회(2026-12-30): US CPSC(Dearskin·Dear Skin·Kleannara 제목/제조사) 0건 · EU Safety Gate 2015~2026 주간 보고서 614건(최신 Report-2026-51) 0건 · JP 소비자청 ディアースキン·クリーンナラ 0건(DEARSKIN 영문 검색은 서버 오류 [미확인]). 제조자·모델번호·제조번호 미확인(공식몰 제조자 항목 &#x27;상세페이지 참조&#x27;)이라 모델 단위 대조 불가, 해외 동일 OEM 모델도 미확인. 국내 2023-02 자진회수는 별도 라인 &#x27;슈퍼롱 오버나이트&#x27;(제조번호 1188)로 리얼모달 해당 아님(기존 기록, 2026-12-30 재확인 못 함 [미확인]). 검색 0건은 리콜이 없거나 안전하다는 판정이 아니다.">부분확인</span></td><td>2026-12-30</td></tr>
-<tr data-id="cruntin-crunchball-protein-shake" data-category="다이어트·건강식품" data-verdict="탈락" data-level="unverified" data-search="cruntin-crunchball-protein-shake 다이어트·건강식품 크런틴(유어유니콘) 크런틴 크런치볼 단백질쉐이크 (초코이즈백 대표 · 말차크러쉬·콘플레이키·오곡놀라 라인업 비교) 탈락 (단백질 보충·근성장 목적 기준 비추천 — 맛·씹는 재미·간식 대용으로만 제한적 인정) 원재료 순서가 &#x27;고단백·wpi&#x27; 홍보와 다름 — 초코이즈백은 분리대두단백(isp, 미국산) 1순위, 분리유청단백분말(wpi)은 뒤순위 / 말차크러쉬는 콜라겐펩타이드 1순위 / 콘플레이키는 콘플레이크(옥수수·설탕·천일염) 1순위 콜라겐·복합단백 비율 미공개 — 초코이즈백 콜라겐 4,250mg(4.25g)은 표시 단백질 21g 중 약 20.2%(불완전 단백질: 트립토판 0, 류신·bcaa 극소량으로 근합성 효율 낮음), wpi·isp·wpc·콜라겐 각각의 정확한 함량·비율은 미공개 가성비 — 쿠팡 대용량 500g(10회분) 45,900원·파우치 2박스 500g(10회분) 59,000원으로, 순수 wpi/wpc 1스쿱(약 1,000~1,500원) 대비 3~5배 가격 공식몰 본품 패키지 개봉 시 환불 불가 안내" data-href="./p/cruntin-crunchball-protein-shake.html" title="크런틴 크런치볼 단백질쉐이크 (초코이즈백 대표 · 말차크러쉬·콘플레이키·오곡놀라 라인업 비교) | fatal: 원재료 순서가 &#x27;고단백·WPI&#x27; 홍보와 다름 — 초코이즈백은 분리대두단백(ISP, 미국산) 1순위, 분리유청단백분말(WPI)은 뒤순위 / 말차크러쉬는 콜라겐펩타이드 1순위 / 콘플레이키는 콘플레이크(옥수수·설탕·천일염) 1순위 ; 콜라겐·복합단백 비율 미공개 — 초코이즈백 콜라겐 4,250mg(4.25g)은 표시 단백질 21g 중 약 20.2%(불완전 단백질: 트립토판 0, 류신·BCAA 극소량으로 근합성 효율 낮음), WPI·ISP·WPC·콜라겐 각각의 정확한 함량·비율은 미공개 ; 가성비 — 쿠팡 대용량 500g(10회분) 45,900원·파우치 2박스 500g(10회분) 59,000원으로, 순수 WPI/WPC 1스쿱(약 1,000~1,500원) 대비 3~5배 가격 ; 공식몰 본품 패키지 개봉 시 환불 불가 안내"><td><a href="./p/cruntin-crunchball-protein-shake.html">cruntin-crunchball-protein-shake</a></td><td>다이어트·건강식품</td><td class="v-reject">탈락</td><td>45,900</td><td class="level-unverified">unverified</td><td><span class="dim">미확인</span></td><td>2026-12-30</td></tr>
-<tr data-id="remy-goose-down-short-jumper" data-category="의류·패션" data-verdict="탈락" data-level="unverified" data-search="remy-goose-down-short-jumper 의류·패션 레미 goose down short jumper (구스다운 숏 점퍼) 탈락 (거위털 35.4% — ks k 2620 구스다운 기준 80% 이상 미달, 솜털 비율 표시치 미달·표시사항 부적합) 거위털 비율 35.4% — ks k 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 조성혼합률(솜털/깃털) 표시 90/10 vs 시험 70.2/29.8 — 솜털 비율이 표시치보다 낮아 표시기준 부적합" data-href="./p/remy-goose-down-short-jumper.html" title="GOOSE DOWN SHORT JUMPER (구스다운 숏 점퍼) | fatal: 거위털 비율 35.4% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 ; 조성혼합률(솜털/깃털) 표시 90/10 vs 시험 70.2/29.8 — 솜털 비율이 표시치보다 낮아 표시기준 부적합"><td><a href="./p/remy-goose-down-short-jumper.html">remy-goose-down-short-jumper</a></td><td>의류·패션</td><td class="v-reject">탈락</td><td title="listed=264600 (2025-09-25 공식 스냅샷)"><span class="dim">미확인</span></td><td class="level-unverified">unverified</td><td><span class="dim">미확인</span></td><td>2026-12-30</td></tr>
-<tr data-id="labellefit-goose-down-belted-short-padding" data-category="의류·패션" data-verdict="탈락" data-level="unverified" data-search="labellefit-goose-down-belted-short-padding 의류·패션 라벨르핏 루벨르구스다운숏패딩벨티드패딩 탈락 (거위털 37.6% — ks k 2620 구스다운 기준 80% 이상 미달, 조성 표시 누락·표시사항 부적합) 거위털 비율 37.6% — ks k 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 충전재 조성혼합률(솜털/깃털) 표시 누락 — 시험 결과 42.4/57.6로 표시기준 부적합" data-href="./p/labellefit-goose-down-belted-short-padding.html" title="루벨르구스다운숏패딩벨티드패딩 | fatal: 거위털 비율 37.6% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 ; 충전재 조성혼합률(솜털/깃털) 표시 누락 — 시험 결과 42.4/57.6로 표시기준 부적합"><td><a href="./p/labellefit-goose-down-belted-short-padding.html">labellefit-goose-down-belted-short-padding</a></td><td>의류·패션</td><td class="v-reject">탈락</td><td title="listed=138000 (2025-09-25 공식 스냅샷)"><span class="dim">미확인</span></td><td class="level-unverified">unverified</td><td><span class="dim">미확인</span></td><td>2026-12-30</td></tr>
-<tr data-id="hipfly-twinkle-foxfur-belt-long-padding" data-category="의류·패션" data-verdict="탈락" data-level="unverified" data-search="hipfly-twinkle-foxfur-belt-long-padding 의류·패션 힙플리 트윙클폭스퍼벨트롱패딩 탈락 (거위털 6.6% — ks k 2620 구스다운 기준 80% 이상 미달, 7종 중 최저·조성 표시 누락·표시사항 부적합) 거위털 비율 6.6% — ks k 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 — 7종 중 최저 충전재 조성혼합률(솜털/깃털) 표시 누락 — 시험 결과 51.8/48.2로 표시기준 부적합" data-href="./p/hipfly-twinkle-foxfur-belt-long-padding.html" title="트윙클폭스퍼벨트롱패딩 | fatal: 거위털 비율 6.6% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 — 7종 중 최저 ; 충전재 조성혼합률(솜털/깃털) 표시 누락 — 시험 결과 51.8/48.2로 표시기준 부적합"><td><a href="./p/hipfly-twinkle-foxfur-belt-long-padding.html">hipfly-twinkle-foxfur-belt-long-padding</a></td><td>의류·패션</td><td class="v-reject">탈락</td><td title="listed=179000 (2025-09-25 공식 스냅샷)"><span class="dim">미확인</span></td><td class="level-unverified">unverified</td><td><span class="dim">미확인</span></td><td>2026-12-30</td></tr>
-<tr data-id="clicknfanny-wars-light-padding-jumper" data-category="의류·패션" data-verdict="탈락" data-level="unverified" data-search="clicknfanny-wars-light-padding-jumper 의류·패션 클릭앤퍼니 워즈경량패딩점퍼 탈락 (거위털 57.1% — ks k 2620 구스다운 기준 80% 이상 미달·표시사항 부적합) 거위털 비율 57.1% — ks k 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 — 5종 중 최고" data-href="./p/clicknfanny-wars-light-padding-jumper.html" title="워즈경량패딩점퍼 | fatal: 거위털 비율 57.1% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 — 5종 중 최고"><td><a href="./p/clicknfanny-wars-light-padding-jumper.html">clicknfanny-wars-light-padding-jumper</a></td><td>의류·패션</td><td class="v-reject">탈락</td><td title="listed=49900 (2025-09-25 공식 스냅샷)"><span class="dim">미확인</span></td><td class="level-unverified">unverified</td><td><span class="dim">미확인</span></td><td>2026-12-30</td></tr>
-<tr data-id="fromuse-goose-down-saga-foxfur-short-padding" data-category="의류·패션" data-verdict="탈락" data-level="unverified" data-search="fromuse-goose-down-saga-foxfur-short-padding 의류·패션 프롬유즈 구스다운사가폭스퍼숏패딩 탈락 (거위털 51.0% — ks k 2620 구스다운 기준 80% 이상 미달, 솜털 비율 표시치 미달·표시사항 부적합) 거위털 비율 51.0% — ks k 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 조성혼합률(솜털/깃털) 표시 90/10 vs 시험 71.0/29.0 — 솜털 비율이 표시치보다 낮아 표시기준 부적합" data-href="./p/fromuse-goose-down-saga-foxfur-short-padding.html" title="구스다운사가폭스퍼숏패딩 | fatal: 거위털 비율 51.0% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 ; 조성혼합률(솜털/깃털) 표시 90/10 vs 시험 71.0/29.0 — 솜털 비율이 표시치보다 낮아 표시기준 부적합"><td><a href="./p/fromuse-goose-down-saga-foxfur-short-padding.html">fromuse-goose-down-saga-foxfur-short-padding</a></td><td>의류·패션</td><td class="v-reject">탈락</td><td title="listed=259600 (2025-09-25 공식 스냅샷)"><span class="dim">미확인</span></td><td class="level-unverified">unverified</td><td><span class="dim">미확인</span></td><td>2026-12-30</td></tr>
-<tr data-id="belia-007-series-premium-goose-down-knit-padding" data-category="의류·패션" data-verdict="탈락" data-level="unverified" data-search="belia-007-series-premium-goose-down-knit-padding 의류·패션 벨리아 007시리즈프리미엄구스다운니트패딩 탈락 (온라인 &#x27;구스&#x27; 표기 vs 실제 라벨 &#x27;덕(오리)&#x27; 표시 불일치 — 실제 거위털 4.7%, 표시사항 부적합) 온라인 판매 정보는 &#x27;구스(거위)&#x27;이나 실제 제품 표시는 &#x27;덕(오리)&#x27; — 온라인·실물 표시 불일치 실제 거위털 비율 4.7% — ks k 2620 구스다운 기준(거위털 80% 이상) 미달, 사실상 덕다운 제품" data-href="./p/belia-007-series-premium-goose-down-knit-padding.html" title="007시리즈프리미엄구스다운니트패딩 | fatal: 온라인 판매 정보는 &#x27;구스(거위)&#x27;이나 실제 제품 표시는 &#x27;덕(오리)&#x27; — 온라인·실물 표시 불일치 ; 실제 거위털 비율 4.7% — KS K 2620 구스다운 기준(거위털 80% 이상) 미달, 사실상 덕다운 제품"><td><a href="./p/belia-007-series-premium-goose-down-knit-padding.html">belia-007-series-premium-goose-down-knit-padding</a></td><td>의류·패션</td><td class="v-reject">탈락</td><td title="listed=89000 (2025-09-25 공식 스냅샷)"><span class="dim">미확인</span></td><td class="level-unverified">unverified</td><td><span class="dim">미확인</span></td><td>2026-12-30</td></tr>
-<tr data-id="zenahre-real-fox-goose-down-light-short-padding" data-category="의류·패션" data-verdict="탈락" data-level="unverified" data-search="zenahre-real-fox-goose-down-light-short-padding 의류·패션 젠아흐레 리얼폭스구스다운거위털경량숏패딩 탈락 (온라인 &#x27;구스&#x27; 표기 vs 실제 라벨 &#x27;덕(오리)&#x27; 표시 불일치 — 실제 거위털 1.9%, 조성 표시 누락·표시사항 부적합) 온라인 판매 정보는 &#x27;구스(거위)&#x27;이나 실제 제품 표시는 &#x27;덕(오리)&#x27; — 온라인·실물 표시 불일치 실제 거위털 비율 1.9% — ks k 2620 구스다운 기준(거위털 80% 이상) 미달, 사실상 덕다운 제품(7종 중 최저) 충전재 조성혼합률(솜털/깃털) 표시 누락 — 시험 결과 45.4/54.6로 표시기준 부적합" data-href="./p/zenahre-real-fox-goose-down-light-short-padding.html" title="리얼폭스구스다운거위털경량숏패딩 | fatal: 온라인 판매 정보는 &#x27;구스(거위)&#x27;이나 실제 제품 표시는 &#x27;덕(오리)&#x27; — 온라인·실물 표시 불일치 ; 실제 거위털 비율 1.9% — KS K 2620 구스다운 기준(거위털 80% 이상) 미달, 사실상 덕다운 제품(7종 중 최저) ; 충전재 조성혼합률(솜털/깃털) 표시 누락 — 시험 결과 45.4/54.6로 표시기준 부적합"><td><a href="./p/zenahre-real-fox-goose-down-light-short-padding.html">zenahre-real-fox-goose-down-light-short-padding</a></td><td>의류·패션</td><td class="v-reject">탈락</td><td title="listed=118000 (2025-09-25 공식 스냅샷)"><span class="dim">미확인</span></td><td class="level-unverified">unverified</td><td><span class="dim">미확인</span></td><td>2026-12-30</td></tr>
-<tr data-id="drg-vita-clear-sun-serum" data-category="화장품·뷰티" data-verdict="주의" data-level="unverified" data-search="drg-vita-clear-sun-serum 화장품·뷰티 닥터지(고운세상코스메틱) 닥터지 비타 클리어 선 세럼 주의 (식약처 행정처분(광고업무정지 3개월) — 기능성화장품 심사결과와 다른 내용으로 광고. 제품 안전성·품질 결함 처분 아님) 식약처 행정처분(광고업무정지 3개월): 기능성화장품 심사결과와 다른 내용으로 광고 — 2026-03-04 처분, 2026-03-06~2026-06-05 화장품법 제13조(부당한 표시·광고 행위 등의 금지) 제1항 제2호(기능성화장품 심사결과와 다른 내용의 표시·광고) 문언에 해당하는 사유 — 처분문 원문의 조항 인용은 [미확인] 처분 기간 종료 후 현재 광고 문구 시정 여부·현재 판매가·리뷰 신호 [미확인]" data-href="./p/drg-vita-clear-sun-serum.html" title="닥터지 비타 클리어 선 세럼 | fatal: 식약처 행정처분(광고업무정지 3개월): 기능성화장품 심사결과와 다른 내용으로 광고 — 2026-03-04 처분, 2026-03-06~2026-06-05 ; 화장품법 제13조(부당한 표시·광고 행위 등의 금지) 제1항 제2호(기능성화장품 심사결과와 다른 내용의 표시·광고) 문언에 해당하는 사유 — 처분문 원문의 조항 인용은 [미확인] ; 처분 기간 종료 후 현재 광고 문구 시정 여부·현재 판매가·리뷰 신호 [미확인]"><td><a href="./p/drg-vita-clear-sun-serum.html">drg-vita-clear-sun-serum</a></td><td>화장품·뷰티</td><td class="v-warn">주의</td><td><span class="dim">미확인</span></td><td class="level-unverified">unverified</td><td><span class="dim">미확인</span></td><td>2026-12-30</td></tr>
-<tr data-id="medicube-one-day-exosome-pore-ampoule-2000-7500" data-category="화장품·뷰티" data-verdict="주의" data-level="unverified" data-search="medicube-one-day-exosome-pore-ampoule-2000-7500 화장품·뷰티 메디큐브(에이피알) 메디큐브 원데이 엑소좀 샷 모공 앰플 2000·7500 주의 (식약처 행정처분(광고업무정지 4개월) — 의약품 오인 광고 및 화장품의 범위를 벗어나는 광고. 제품 안전성·품질 결함 처분 아님) 식약처 행정처분(광고업무정지 4개월): 의약품 오인 광고 및 화장품의 범위를 벗어나는 광고 — 2026-01-23 처분, 2026-02-09~2026-06-08 대상 품목 2종: &#x27;메디큐브 원데이 엑소좀 샷 모공 앰플 2000&#x27;, &#x27;메디큐브 원데이 엑소좀 샷 모공 앰플 7500&#x27; (뉴스1 표기: &#x27;원데이 엑소좀 모공 앰플 2000&#x27;, &#x27;원데이 엑소좀 샷 모공 앰플 7500&#x27;) 화장품법 제13조(부당한 표시·광고 행위 등의 금지) 제1항 제1호(의약품으로 잘못 인식할 우려가 있는 표시·광고) 및 시행규칙 별표 5 2.자(화장품의 범위를 벗어나는 표시·광고) 문언에 해당하는 사유 — 처분문 원문 조항 인용은 [미확인]" data-href="./p/medicube-one-day-exosome-pore-ampoule-2000-7500.html" title="메디큐브 원데이 엑소좀 샷 모공 앰플 2000·7500 | fatal: 식약처 행정처분(광고업무정지 4개월): 의약품 오인 광고 및 화장품의 범위를 벗어나는 광고 — 2026-01-23 처분, 2026-02-09~2026-06-08 ; 대상 품목 2종: &#x27;메디큐브 원데이 엑소좀 샷 모공 앰플 2000&#x27;, &#x27;메디큐브 원데이 엑소좀 샷 모공 앰플 7500&#x27; (뉴스1 표기: &#x27;원데이 엑소좀 모공 앰플 2000&#x27;, &#x27;원데이 엑소좀 샷 모공 앰플 7500&#x27;) ; 화장품법 제13조(부당한 표시·광고 행위 등의 금지) 제1항 제1호(의약품으로 잘못 인식할 우려가 있는 표시·광고) 및 시행규칙 별표 5 2.자(화장품의 범위를 벗어나는 표시·광고) 문언에 해당하는 사유 — 처분문 원문 조항 인용은 [미확인]"><td><a href="./p/medicube-one-day-exosome-pore-ampoule-2000-7500.html">medicube-one-day-exosome-pore-ampoule-2000-7500</a></td><td>화장품·뷰티</td><td class="v-warn">주의</td><td><span class="dim">미확인</span></td><td class="level-unverified">unverified</td><td><span class="dim">미확인</span></td><td>2026-12-30</td></tr>
-<tr data-id="dr-melaxin-neckline-phalt-neck-cream" data-category="화장품·뷰티" data-verdict="탈락" data-level="unverified" data-search="dr-melaxin-neckline-phalt-neck-cream 화장품·뷰티 닥터멜락신(브랜드501) 닥터멜락신 넥라인 팔트넥 크림 탈락 (식약처 행정처분(광고업무정지 4개월) — 의약품 오인 우려·소비자 오인 우려·화장품의 범위를 벗어나는 광고. 운영사 브랜드501은 반복 처분 이력) 식약처 행정처분(광고업무정지 4개월): 의약품 오인 우려 광고·소비자 오인 우려 광고·화장품의 범위를 벗어나는 광고 — 2025-12-03 처분, 2025-12-05~2026-04-04 운영사 브랜드501은 같은 날 다른 품목 2건도 처분 — &#x27;닥터멜락신 사이아노 핑크 스피큘 크림&#x27; 4개월(2025-12-05~2026-04-04), &#x27;닥터멜락신 리피노 젤 클렌저&#x27; 2개월(2025-12-05~2026-02-04) 브랜드501 반복 처분 — 2026-09-19에도 &#x27;닥터 멜락신 티엑스 크림&#x27; 2개월(2026-10-06~2026-12-05), &#x27;닥터멜락신 필 샷 각질케어 코직애씨드 터메릭 세럼&#x27; 3개월(2026-10-06~2027-01-05) 광고업무정지 (식약처 의약품안전나라 행정처분정보 확인)" data-href="./p/dr-melaxin-neckline-phalt-neck-cream.html" title="닥터멜락신 넥라인 팔트넥 크림 | fatal: 식약처 행정처분(광고업무정지 4개월): 의약품 오인 우려 광고·소비자 오인 우려 광고·화장품의 범위를 벗어나는 광고 — 2025-12-03 처분, 2025-12-05~2026-04-04 ; 운영사 브랜드501은 같은 날 다른 품목 2건도 처분 — &#x27;닥터멜락신 사이아노 핑크 스피큘 크림&#x27; 4개월(2025-12-05~2026-04-04), &#x27;닥터멜락신 리피노 젤 클렌저&#x27; 2개월(2025-12-05~2026-02-04) ; 브랜드501 반복 처분 — 2026-09-19에도 &#x27;닥터 멜락신 티엑스 크림&#x27; 2개월(2026-10-06~2026-12-05), &#x27;닥터멜락신 필 샷 각질케어 코직애씨드 터메릭 세럼&#x27; 3개월(2026-10-06~2027-01-05) 광고업무정지 (식약처 의약품안전나라 행정처분정보 확인)"><td><a href="./p/dr-melaxin-neckline-phalt-neck-cream.html">dr-melaxin-neckline-phalt-neck-cream</a></td><td>화장품·뷰티</td><td class="v-reject">탈락</td><td><span class="dim">미확인</span></td><td class="level-unverified">unverified</td><td><span class="dim">미확인</span></td><td>2026-12-30</td></tr>
-<tr data-id="dr-melaxin-cyano-pink-spicule-cream" data-category="화장품·뷰티" data-verdict="탈락" data-level="unverified" data-search="dr-melaxin-cyano-pink-spicule-cream 화장품·뷰티 닥터멜락신(브랜드501) 닥터멜락신 사이아노 핑크 스피큘 크림 탈락 (식약처 행정처분(광고업무정지 4개월) — 의약품 오인 우려·화장품의 범위를 벗어나는 광고. 운영사 브랜드501은 반복 처분 이력) 식약처 행정처분(광고업무정지 4개월): 의약품 오인 우려 광고·화장품의 범위를 벗어나는 광고 — 2025-12-03 처분, 2025-12-05~2026-04-04 운영사 브랜드501은 같은 날 다른 품목 2건도 처분 — &#x27;닥터멜락신 넥라인 팔트넥 크림&#x27; 4개월(2025-12-05~2026-04-04), &#x27;닥터멜락신 리피노 젤 클렌저&#x27; 2개월(2025-12-05~2026-02-04) 브랜드501 반복 처분 — 2026-09-19에도 &#x27;닥터 멜락신 티엑스 크림&#x27; 2개월(2026-10-06~2026-12-05), &#x27;닥터멜락신 필 샷 각질케어 코직애씨드 터메릭 세럼&#x27; 3개월(2026-10-06~2027-01-05) 광고업무정지 (식약처 의약품안전나라 행정처분정보 확인)" data-href="./p/dr-melaxin-cyano-pink-spicule-cream.html" title="닥터멜락신 사이아노 핑크 스피큘 크림 | fatal: 식약처 행정처분(광고업무정지 4개월): 의약품 오인 우려 광고·화장품의 범위를 벗어나는 광고 — 2025-12-03 처분, 2025-12-05~2026-04-04 ; 운영사 브랜드501은 같은 날 다른 품목 2건도 처분 — &#x27;닥터멜락신 넥라인 팔트넥 크림&#x27; 4개월(2025-12-05~2026-04-04), &#x27;닥터멜락신 리피노 젤 클렌저&#x27; 2개월(2025-12-05~2026-02-04) ; 브랜드501 반복 처분 — 2026-09-19에도 &#x27;닥터 멜락신 티엑스 크림&#x27; 2개월(2026-10-06~2026-12-05), &#x27;닥터멜락신 필 샷 각질케어 코직애씨드 터메릭 세럼&#x27; 3개월(2026-10-06~2027-01-05) 광고업무정지 (식약처 의약품안전나라 행정처분정보 확인)"><td><a href="./p/dr-melaxin-cyano-pink-spicule-cream.html">dr-melaxin-cyano-pink-spicule-cream</a></td><td>화장품·뷰티</td><td class="v-reject">탈락</td><td><span class="dim">미확인</span></td><td class="level-unverified">unverified</td><td><span class="dim">미확인</span></td><td>2026-12-30</td></tr>
-</tbody>
-</table>
-<p class="dim" id="emptyState" hidden>0 matching rows.</p>
+<main class="wrap">
+<section class="hero" aria-label="fuckad 선언">
+  <h1>광고가 죽어야 제품이 산다<span class="hd">.</span></h1>
+  <dl class="kpis">
+    <div class="kpi"><dt class="k-label">박제</dt><dd class="k-val" data-count="15">15</dd></div>
+    <div class="kpi"><dt class="k-label">치명 단점</dt><dd class="k-val" data-count="39">39</dd></div>
+    <div class="kpi"><dt class="k-label">미끼 패턴</dt><dd class="k-val" data-count="27">27</dd></div>
+    <div class="kpi"><dt class="k-label">최대 숨은 비용</dt><dd class="k-val" data-count="32555" data-prefix="+" data-suffix="원">+32,555원</dd></div>
+  </dl>
+</section>
+<section id="reviews" class="controls" aria-label="검색·필터·정렬">
+  <div class="ctrl-row">
+    <label class="search">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>
+      <input id="q" type="search" placeholder="제품·브랜드·단점 검색" aria-label="리뷰 검색" autocomplete="off">
+    </label>
+    <label class="sort"><span class="ctrl-label">정렬</span>
+      <select id="sort" aria-label="정렬 순서">
+        <option value="recent" selected>최신 검증순</option>
+        <option value="fatal">치명 단점 많은 순</option>
+        <option value="price">가격 높은 순</option>
+      </select>
+    </label>
+  </div>
+  <div class="ctrl-row">
+    <span class="ctrl-label">카테고리</span>
+    <div class="chips" role="group" aria-label="카테고리 필터">
+      <button type="button" class="chip is-active" data-cat="all" aria-pressed="true">전체</button><button type="button" class="chip" data-cat="화장품·뷰티" aria-pressed="false">화장품·뷰티</button><button type="button" class="chip" data-cat="의류·패션" aria-pressed="false">의류·패션</button><button type="button" class="chip" data-cat="다이어트·건강식품" aria-pressed="false">다이어트·건강식품</button><button type="button" class="chip" data-cat="가구·수납" aria-pressed="false">가구·수납</button><button type="button" class="chip" data-cat="주방·수납" aria-pressed="false">주방·수납</button><button type="button" class="chip" data-cat="생활·위생" aria-pressed="false">생활·위생</button>
+    </div>
+  </div>
+  <div class="ctrl-row">
+    <span class="ctrl-label">판정</span>
+    <div class="chips" role="group" aria-label="판정 필터">
+      <button type="button" class="chip is-active" data-verdict="all" aria-pressed="true">전체</button><button type="button" class="chip" data-verdict="탈락" aria-pressed="false">탈락<span class="n">11</span></button><button type="button" class="chip" data-verdict="주의" aria-pressed="false">주의<span class="n">2</span></button><button type="button" class="chip" data-verdict="조건부 추천" aria-pressed="false">조건부 추천<span class="n">1</span></button><button type="button" class="chip" data-verdict="추천" aria-pressed="false">추천<span class="n">1</span></button>
+    </div>
+    <span id="count" class="result-count" aria-live="polite">15건</span>
+  </div>
+</section>
+<section class="grid" id="grid" aria-label="박제 목록">
+<article class="card" data-cat="가구·수납" data-verdict="조건부 추천"><a href="./p/decoline-remong-vanity-mirror.html"><div class="c-top"><span class="fig">FIG 01</span><span class="badge v-cond">조건부 추천</span><span class="cat">가구·수납</span><time class="date">2026-12-30</time></div><h2 class="c-title">데코라인 르몽 폭좁은 전신거울 화장대 틈새 수납장</h2><p class="c-con" title="문 열고 닫을 때 흔들림(베스트 리뷰에서도 언급)">문 열고 닫을 때 흔들림(베스트 리뷰에서도 언급)</p><div class="c-bottom"><div class="c-prices"><span class="p"><span class="k">실결제</span> <b class="num">82,455원</b></span><span class="p"><span class="k">조사 구입가</span> <b class="num dim">49,900원</b></span></div><span class="adsig lv-unverified">광고 신호 미확인</span></div></a></article>
+<article class="card" data-cat="주방·수납" data-verdict="탈락"><a href="./p/gagurecipe-smart-shelf-steelframe.html"><div class="c-top"><span class="fig">FIG 02</span><span class="badge v-reject">탈락</span><span class="cat">주방·수납</span><time class="date">2026-12-30</time></div><h2 class="c-title">가구레시피 국내생산 조립식 스마트 진열장 렌지대 스틸프레임</h2><p class="c-con" title="바닥 고정해도 스틸봉 구조상 맨 밑 제외 상단 선반 흔들림(전자레인지 문 열 때 한 손으로 잡아야 함)">바닥 고정해도 스틸봉 구조상 맨 밑 제외 상단 선반 흔들림(전자레인지 문 열 때 한 손으로 잡아야 함)</p><div class="c-bottom"><div class="c-prices"><span class="p"><span class="k">실결제</span> <b class="num">35,900원</b></span><span class="p"><span class="k">조사 구입가</span> <b class="num dim">38,900원</b></span></div><span class="adsig lv-unverified">광고 신호 미확인</span></div></a></article>
+<article class="card" data-cat="생활·위생" data-verdict="추천"><a href="./p/dearskin-real-modal-14p.html"><div class="c-top"><span class="fig">FIG 03</span><span class="badge v-recommend">추천</span><span class="cat">생활·위생</span><time class="date">2026-12-30</time></div><h2 class="c-title">디어스킨 리얼모달</h2><p class="c-con" title="흡수력·묻어남 아쉬움(글로우픽 실사용 리뷰 반복 지적 — 양 많은 날 단독 비추)">흡수력·묻어남 아쉬움(글로우픽 실사용 리뷰 반복 지적 — 양 많은 날 단독 비추)</p><div class="c-bottom"><div class="c-prices"><span class="p"><span class="k">실결제</span> <b class="num">8,600원</b></span><span class="p"><span class="k">조사 구입가</span> <b class="num dim">8,600원</b></span></div><span class="adsig lv-unverified">광고 신호 미확인</span></div></a></article>
+<article class="card" data-cat="다이어트·건강식품" data-verdict="탈락"><a href="./p/cruntin-crunchball-protein-shake.html"><div class="c-top"><span class="fig">FIG 04</span><span class="badge v-reject">탈락</span><span class="cat">다이어트·건강식품</span><time class="date">2026-12-30</time></div><h2 class="c-title">크런틴 크런치볼 단백질쉐이크</h2><p class="c-con" title="원재료 순서가 &#x27;고단백·WPI&#x27; 홍보와 다름 — 초코이즈백은 분리대두단백(ISP, 미국산) 1순위, 분리유청단백분말(WPI)은 뒤순위 / 말차크러쉬는 콜라겐펩타이드 1순위 / 콘플레이키는 콘플레이크(옥수수·설탕·천일염) 1순위">원재료 순서가 &#x27;고단백·WPI&#x27; 홍보와 다름 — 초코이즈백은 분리대두단백(ISP, 미국산) 1순위, 분리유청단백분말(WPI)은 뒤순위 / 말차크러쉬는 콜라겐펩타이드 1순위 / 콘플레이키는 콘플레이크(옥수수·설탕·천일염) 1순위</p><div class="c-bottom"><div class="c-prices"><span class="p"><span class="k">실결제</span> <b class="num">45,900원</b></span><span class="p"><span class="k">조사 구입가</span> <b class="num dim">45,900원</b></span></div><span class="adsig lv-unverified">광고 신호 미확인</span></div></a></article>
+<article class="card" data-cat="의류·패션" data-verdict="탈락"><a href="./p/remy-goose-down-short-jumper.html"><div class="c-top"><span class="fig">FIG 05</span><span class="badge v-reject">탈락</span><span class="cat">의류·패션</span><time class="date">2026-12-30</time></div><h2 class="c-title">GOOSE DOWN SHORT JUMPER</h2><p class="c-con" title="거위털 비율 35.4% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합">거위털 비율 35.4% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합</p><div class="c-bottom"><div class="c-prices"><span class="p"><span class="k">실결제</span> <b class="num unk">미확인</b></span><span class="p"><span class="k">조사 구입가</span> <b class="num dim">264,600원</b></span></div><span class="adsig lv-unverified">광고 신호 미확인</span></div></a></article>
+<article class="card" data-cat="의류·패션" data-verdict="탈락"><a href="./p/labellefit-goose-down-belted-short-padding.html"><div class="c-top"><span class="fig">FIG 06</span><span class="badge v-reject">탈락</span><span class="cat">의류·패션</span><time class="date">2026-12-30</time></div><h2 class="c-title">루벨르구스다운숏패딩벨티드패딩</h2><p class="c-con" title="거위털 비율 37.6% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합">거위털 비율 37.6% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합</p><div class="c-bottom"><div class="c-prices"><span class="p"><span class="k">실결제</span> <b class="num unk">미확인</b></span><span class="p"><span class="k">조사 구입가</span> <b class="num dim">138,000원</b></span></div><span class="adsig lv-unverified">광고 신호 미확인</span></div></a></article>
+<article class="card" data-cat="의류·패션" data-verdict="탈락"><a href="./p/hipfly-twinkle-foxfur-belt-long-padding.html"><div class="c-top"><span class="fig">FIG 07</span><span class="badge v-reject">탈락</span><span class="cat">의류·패션</span><time class="date">2026-12-30</time></div><h2 class="c-title">트윙클폭스퍼벨트롱패딩</h2><p class="c-con" title="거위털 비율 6.6% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 — 7종 중 최저">거위털 비율 6.6% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 — 7종 중 최저</p><div class="c-bottom"><div class="c-prices"><span class="p"><span class="k">실결제</span> <b class="num unk">미확인</b></span><span class="p"><span class="k">조사 구입가</span> <b class="num dim">179,000원</b></span></div><span class="adsig lv-unverified">광고 신호 미확인</span></div></a></article>
+<article class="card" data-cat="의류·패션" data-verdict="탈락"><a href="./p/clicknfanny-wars-light-padding-jumper.html"><div class="c-top"><span class="fig">FIG 08</span><span class="badge v-reject">탈락</span><span class="cat">의류·패션</span><time class="date">2026-12-30</time></div><h2 class="c-title">워즈경량패딩점퍼</h2><p class="c-con" title="거위털 비율 57.1% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 — 5종 중 최고">거위털 비율 57.1% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 — 5종 중 최고</p><div class="c-bottom"><div class="c-prices"><span class="p"><span class="k">실결제</span> <b class="num unk">미확인</b></span><span class="p"><span class="k">조사 구입가</span> <b class="num dim">49,900원</b></span></div><span class="adsig lv-unverified">광고 신호 미확인</span></div></a></article>
+<article class="card" data-cat="의류·패션" data-verdict="탈락"><a href="./p/fromuse-goose-down-saga-foxfur-short-padding.html"><div class="c-top"><span class="fig">FIG 09</span><span class="badge v-reject">탈락</span><span class="cat">의류·패션</span><time class="date">2026-12-30</time></div><h2 class="c-title">구스다운사가폭스퍼숏패딩</h2><p class="c-con" title="거위털 비율 51.0% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합">거위털 비율 51.0% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합</p><div class="c-bottom"><div class="c-prices"><span class="p"><span class="k">실결제</span> <b class="num unk">미확인</b></span><span class="p"><span class="k">조사 구입가</span> <b class="num dim">259,600원</b></span></div><span class="adsig lv-unverified">광고 신호 미확인</span></div></a></article>
+<article class="card" data-cat="의류·패션" data-verdict="탈락"><a href="./p/belia-007-series-premium-goose-down-knit-padding.html"><div class="c-top"><span class="fig">FIG 10</span><span class="badge v-reject">탈락</span><span class="cat">의류·패션</span><time class="date">2026-12-30</time></div><h2 class="c-title">007시리즈프리미엄구스다운니트패딩</h2><p class="c-con" title="온라인 판매 정보는 &#x27;구스(거위)&#x27;이나 실제 제품 표시는 &#x27;덕(오리)&#x27; — 온라인·실물 표시 불일치">온라인 판매 정보는 &#x27;구스(거위)&#x27;이나 실제 제품 표시는 &#x27;덕(오리)&#x27; — 온라인·실물 표시 불일치</p><div class="c-bottom"><div class="c-prices"><span class="p"><span class="k">실결제</span> <b class="num unk">미확인</b></span><span class="p"><span class="k">조사 구입가</span> <b class="num dim">89,000원</b></span></div><span class="adsig lv-unverified">광고 신호 미확인</span></div></a></article>
+<article class="card" data-cat="의류·패션" data-verdict="탈락"><a href="./p/zenahre-real-fox-goose-down-light-short-padding.html"><div class="c-top"><span class="fig">FIG 11</span><span class="badge v-reject">탈락</span><span class="cat">의류·패션</span><time class="date">2026-12-30</time></div><h2 class="c-title">리얼폭스구스다운거위털경량숏패딩</h2><p class="c-con" title="온라인 판매 정보는 &#x27;구스(거위)&#x27;이나 실제 제품 표시는 &#x27;덕(오리)&#x27; — 온라인·실물 표시 불일치">온라인 판매 정보는 &#x27;구스(거위)&#x27;이나 실제 제품 표시는 &#x27;덕(오리)&#x27; — 온라인·실물 표시 불일치</p><div class="c-bottom"><div class="c-prices"><span class="p"><span class="k">실결제</span> <b class="num unk">미확인</b></span><span class="p"><span class="k">조사 구입가</span> <b class="num dim">118,000원</b></span></div><span class="adsig lv-unverified">광고 신호 미확인</span></div></a></article>
+<article class="card" data-cat="화장품·뷰티" data-verdict="주의"><a href="./p/drg-vita-clear-sun-serum.html"><div class="c-top"><span class="fig">FIG 12</span><span class="badge v-warn">주의</span><span class="cat">화장품·뷰티</span><time class="date">2026-12-30</time></div><h2 class="c-title">닥터지 비타 클리어 선 세럼</h2><p class="c-con" title="식약처 행정처분(광고업무정지 3개월): 기능성화장품 심사결과와 다른 내용으로 광고 — 2026-03-04 처분, 2026-03-06~2026-06-05">식약처 행정처분(광고업무정지 3개월): 기능성화장품 심사결과와 다른 내용으로 광고 — 2026-03-04 처분, 2026-03-06~2026-06-05</p><div class="c-bottom"><div class="c-prices"><span class="p"><span class="k">실결제</span> <b class="num unk">미확인</b></span><span class="p"><span class="k">조사 구입가</span> <b class="num unk">미확인</b></span></div><span class="adsig lv-unverified">광고 신호 미확인</span></div></a></article>
+<article class="card" data-cat="화장품·뷰티" data-verdict="주의"><a href="./p/medicube-one-day-exosome-pore-ampoule-2000-7500.html"><div class="c-top"><span class="fig">FIG 13</span><span class="badge v-warn">주의</span><span class="cat">화장품·뷰티</span><time class="date">2026-12-30</time></div><h2 class="c-title">메디큐브 원데이 엑소좀 샷 모공 앰플 2000·7500</h2><p class="c-con" title="식약처 행정처분(광고업무정지 4개월): 의약품 오인 광고 및 화장품의 범위를 벗어나는 광고 — 2026-01-23 처분, 2026-02-09~2026-06-08">식약처 행정처분(광고업무정지 4개월): 의약품 오인 광고 및 화장품의 범위를 벗어나는 광고 — 2026-01-23 처분, 2026-02-09~2026-06-08</p><div class="c-bottom"><div class="c-prices"><span class="p"><span class="k">실결제</span> <b class="num unk">미확인</b></span><span class="p"><span class="k">조사 구입가</span> <b class="num unk">미확인</b></span></div><span class="adsig lv-unverified">광고 신호 미확인</span></div></a></article>
+<article class="card" data-cat="화장품·뷰티" data-verdict="탈락"><a href="./p/dr-melaxin-neckline-phalt-neck-cream.html"><div class="c-top"><span class="fig">FIG 14</span><span class="badge v-reject">탈락</span><span class="cat">화장품·뷰티</span><time class="date">2026-12-30</time></div><h2 class="c-title">닥터멜락신 넥라인 팔트넥 크림</h2><p class="c-con" title="식약처 행정처분(광고업무정지 4개월): 의약품 오인 우려 광고·소비자 오인 우려 광고·화장품의 범위를 벗어나는 광고 — 2025-12-03 처분, 2025-12-05~2026-04-04">식약처 행정처분(광고업무정지 4개월): 의약품 오인 우려 광고·소비자 오인 우려 광고·화장품의 범위를 벗어나는 광고 — 2025-12-03 처분, 2025-12-05~2026-04-04</p><div class="c-bottom"><div class="c-prices"><span class="p"><span class="k">실결제</span> <b class="num unk">미확인</b></span><span class="p"><span class="k">조사 구입가</span> <b class="num unk">미확인</b></span></div><span class="adsig lv-unverified">광고 신호 미확인</span></div></a></article>
+<article class="card" data-cat="화장품·뷰티" data-verdict="탈락"><a href="./p/dr-melaxin-cyano-pink-spicule-cream.html"><div class="c-top"><span class="fig">FIG 15</span><span class="badge v-reject">탈락</span><span class="cat">화장품·뷰티</span><time class="date">2026-12-30</time></div><h2 class="c-title">닥터멜락신 사이아노 핑크 스피큘 크림</h2><p class="c-con" title="식약처 행정처분(광고업무정지 4개월): 의약품 오인 우려 광고·화장품의 범위를 벗어나는 광고 — 2025-12-03 처분, 2025-12-05~2026-04-04">식약처 행정처분(광고업무정지 4개월): 의약품 오인 우려 광고·화장품의 범위를 벗어나는 광고 — 2025-12-03 처분, 2025-12-05~2026-04-04</p><div class="c-bottom"><div class="c-prices"><span class="p"><span class="k">실결제</span> <b class="num unk">미확인</b></span><span class="p"><span class="k">조사 구입가</span> <b class="num unk">미확인</b></span></div><span class="adsig lv-unverified">광고 신호 미확인</span></div></a></article>
+</section>
+<div class="empty" id="empty" hidden>조건에 맞는 박제가 없다. <button type="button" id="reset">필터 초기화</button></div>
 </main>
-<footer>
-  <div>disclosure: 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (AF1950582) · [aff] = 쿠팡 파트너스 제휴 링크 · 공통 폴백 https://link.coupang.com/a/jTrsa4FDy0 (상품 직링크 아님)</div>
-  <div>LICENSE: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener">CC BY-NC-SA 4.0</a> · github issues: <a href="https://github.com/981104jian-pixel/fuck-ad/issues">https://github.com/981104jian-pixel/fuck-ad/issues</a> · repo: <a href="https://github.com/981104jian-pixel/fuck-ad">https://github.com/981104jian-pixel/fuck-ad</a> · db: <a href="https://github.com/981104jian-pixel/fuck-ad-db">fuck-ad-db (private)</a> · schema: <a href="SCHEMA.md">SCHEMA.md</a> · llms: <a href="llms.txt">llms.txt</a> · sitemap: <a href="sitemap.xml">sitemap.xml</a></div>
+<footer class="site-foot">
+  <div class="wrap">
+    <span class="disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (AF1950582)</span>
+    <span class="fl"><a href="LICENSE" rel="license">LICENSE (CC BY-NC-SA 4.0)</a><span>·</span><a href="agent.html">agent.html</a><span>·</span><a href="llms.txt">llms.txt</a><span>·</span><a href="sitemap.xml">sitemap.xml</a><span>·</span><a href="SCHEMA.md">SCHEMA.md</a></span>
+  </div>
 </footer>
+<script id="review-data" type="application/json">[{"i":0,"id":"decoline-remong-vanity-mirror","fig":"FIG 01","cat":"가구·수납","verdict":"조건부 추천","vclass":"v-cond","name":"데코라인 르몽 폭좁은 전신거울 화장대 틈새 수납장","con":"문 열고 닫을 때 흔들림(베스트 리뷰에서도 언급)","total":82455,"listed":49900,"pmax":82455,"level":"unverified","date":"2026-12-30","fatal":4,"search":"decoline-remong-vanity-mirror 가구·수납 데코라인 데코라인 르몽 폭좁은 전신거울 화장대 틈새 수납장 (아이보리) 조건부 추천 b+ (조건부 추천 · 가성비 구매) 문 열고 닫을 때 흔들림(베스트 리뷰에서도 언급) 바닥~거울 하단 약 450mm로 가까이서 무릎 아래 안 보임 엘베 없는 3층 이상 계단 추가요금/1층 하차 불만(1점 리뷰 2건) 단순변심 반품비 25,000원 · 교환비 50,000원 대표가 49,900원 노출 후 '아이보리' 옵션 선택 시 68,900원(+19,000원)으로 점프 상품가 외 착불 배송비 17,000원 별도"},{"i":1,"id":"gagurecipe-smart-shelf-steelframe","fig":"FIG 02","cat":"주방·수납","verdict":"탈락","vclass":"v-reject","name":"가구레시피 국내생산 조립식 스마트 진열장 렌지대 스틸프레임","con":"바닥 고정해도 스틸봉 구조상 맨 밑 제외 상단 선반 흔들림(전자레인지 문 열 때 한 손으로 잡아야 함)","total":35900,"listed":38900,"pmax":35900,"level":"unverified","date":"2026-12-30","fatal":3,"search":"gagurecipe-smart-shelf-steelframe 주방·수납 가구레시피 가구레시피 국내생산 조립식 스마트 진열장 렌지대 스틸프레임 탈락 탈락 (흔들림 없는 렌지대 기준 비추천) 바닥 고정해도 스틸봉 구조상 맨 밑 제외 상단 선반 흔들림(전자레인지 문 열 때 한 손으로 잡아야 함) 후면 x자 지지대(브레이스) 없는 오픈형 구조 조립 시 나사 헛돎·다리 이탈 사례(2024-05-13 후기) 상품명은 '국내생산'이나 정보고시 제조자/제조국 칸에 '국내생산,중국oem' 혼기 반품배송비 4,000원 표기이나 '최초 배송비 무료 시 8,000원 부과' — 기본 무료배송이라 실제 단순변심 반품비 8,000원"},{"i":2,"id":"dearskin-real-modal-14p","fig":"FIG 03","cat":"생활·위생","verdict":"추천","vclass":"v-recommend","name":"디어스킨 리얼모달","con":"흡수력·묻어남 아쉬움(글로우픽 실사용 리뷰 반복 지적 — 양 많은 날 단독 비추)","total":8600,"listed":8600,"pmax":8600,"level":"unverified","date":"2026-12-30","fatal":2,"search":"dearskin-real-modal-14p 생활·위생 디어스킨 디어스킨 리얼모달 (중형 16p / 대형 14p, cu 편의점 매대 검증) 추천 촉감 1순위 추천 / 무표백·유기농 기준 2위 흡수력·묻어남 아쉬움(글로우픽 실사용 리뷰 반복 지적 — 양 많은 날 단독 비추) 유기농·무표백 인증 없음"},{"i":3,"id":"cruntin-crunchball-protein-shake","fig":"FIG 04","cat":"다이어트·건강식품","verdict":"탈락","vclass":"v-reject","name":"크런틴 크런치볼 단백질쉐이크","con":"원재료 순서가 '고단백·WPI' 홍보와 다름 — 초코이즈백은 분리대두단백(ISP, 미국산) 1순위, 분리유청단백분말(WPI)은 뒤순위 / 말차크러쉬는 콜라겐펩타이드 1순위 / 콘플레이키는 콘플레이크(옥수수·설탕·천일염) 1순위","total":45900,"listed":45900,"pmax":45900,"level":"unverified","date":"2026-12-30","fatal":4,"search":"cruntin-crunchball-protein-shake 다이어트·건강식품 크런틴(유어유니콘) 크런틴 크런치볼 단백질쉐이크 (초코이즈백 대표 · 말차크러쉬·콘플레이키·오곡놀라 라인업 비교) 탈락 탈락 (단백질 보충·근성장 목적 기준 비추천 — 맛·씹는 재미·간식 대용으로만 제한적 인정) 원재료 순서가 '고단백·wpi' 홍보와 다름 — 초코이즈백은 분리대두단백(isp, 미국산) 1순위, 분리유청단백분말(wpi)은 뒤순위 / 말차크러쉬는 콜라겐펩타이드 1순위 / 콘플레이키는 콘플레이크(옥수수·설탕·천일염) 1순위 콜라겐·복합단백 비율 미공개 — 초코이즈백 콜라겐 4,250mg(4.25g)은 표시 단백질 21g 중 약 20.2%(불완전 단백질: 트립토판 0, 류신·bcaa 극소량으로 근합성 효율 낮음), wpi·isp·wpc·콜라겐 각각의 정확한 함량·비율은 미공개 가성비 — 쿠팡 대용량 500g(10회분) 45,900원·파우치 2박스 500g(10회분) 59,000원으로, 순수 wpi/wpc 1스쿱(약 1,000~1,500원) 대비 3~5배 가격 공식몰 본품 패키지 개봉 시 환불 불가 안내 '고단백·wpi' 홍보와 달리 라인업마다 원재료 1순위가 다름 — 초코이즈백 분리대두단백(isp, 미국산) 1순위, 말차크러쉬 콜라겐펩타이드 1순위, 콘플레이키 콘플레이크(옥수수·설탕·천일염) 1순위 에누리 카탈로그(price.enuri.com/catalog/136862775) 성분란에 분리유청단백질(wpi) 단독 표기처럼 기재 — 소비자 오인 유발 공식몰 5만 원 미만 주문 시 배송비 3,500원 별도"},{"i":4,"id":"remy-goose-down-short-jumper","fig":"FIG 05","cat":"의류·패션","verdict":"탈락","vclass":"v-reject","name":"GOOSE DOWN SHORT JUMPER","con":"거위털 비율 35.4% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합","total":null,"listed":264600,"pmax":264600,"level":"unverified","date":"2026-12-30","fatal":2,"search":"remy-goose-down-short-jumper 의류·패션 레미 goose down short jumper (구스다운 숏 점퍼) 탈락 탈락 (거위털 35.4% — ks k 2620 구스다운 기준 80% 이상 미달, 솜털 비율 표시치 미달·표시사항 부적합) 거위털 비율 35.4% — ks k 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 조성혼합률(솜털/깃털) 표시 90/10 vs 시험 70.2/29.8 — 솜털 비율이 표시치보다 낮아 표시기준 부적합 온라인에서 '구스다운'으로 표시·판매 — 시험 결과 거위털 35.4%로 ks k 2620 구스다운 기준(80% 이상) 부적합 조성혼합률 표시 90/10(솜털/깃털) vs 시험 결과 70.2/29.8 — 솜털 비율이 표시치보다 낮음"},{"i":5,"id":"labellefit-goose-down-belted-short-padding","fig":"FIG 06","cat":"의류·패션","verdict":"탈락","vclass":"v-reject","name":"루벨르구스다운숏패딩벨티드패딩","con":"거위털 비율 37.6% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합","total":null,"listed":138000,"pmax":138000,"level":"unverified","date":"2026-12-30","fatal":2,"search":"labellefit-goose-down-belted-short-padding 의류·패션 라벨르핏 루벨르구스다운숏패딩벨티드패딩 탈락 탈락 (거위털 37.6% — ks k 2620 구스다운 기준 80% 이상 미달, 조성 표시 누락·표시사항 부적합) 거위털 비율 37.6% — ks k 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 충전재 조성혼합률(솜털/깃털) 표시 누락 — 시험 결과 42.4/57.6로 표시기준 부적합 온라인에서 '구스다운'으로 표시·판매 — 시험 결과 거위털 37.6%로 ks k 2620 구스다운 기준(80% 이상) 부적합 조성혼합률(솜털/깃털 비율) 표시 없음 — 시험 결과 42.4/57.6"},{"i":6,"id":"hipfly-twinkle-foxfur-belt-long-padding","fig":"FIG 07","cat":"의류·패션","verdict":"탈락","vclass":"v-reject","name":"트윙클폭스퍼벨트롱패딩","con":"거위털 비율 6.6% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 — 7종 중 최저","total":null,"listed":179000,"pmax":179000,"level":"unverified","date":"2026-12-30","fatal":2,"search":"hipfly-twinkle-foxfur-belt-long-padding 의류·패션 힙플리 트윙클폭스퍼벨트롱패딩 탈락 탈락 (거위털 6.6% — ks k 2620 구스다운 기준 80% 이상 미달, 7종 중 최저·조성 표시 누락·표시사항 부적합) 거위털 비율 6.6% — ks k 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 — 7종 중 최저 충전재 조성혼합률(솜털/깃털) 표시 누락 — 시험 결과 51.8/48.2로 표시기준 부적합 온라인에서 '구스다운'으로 표시·판매 — 시험 결과 거위털 6.6%로 ks k 2620 구스다운 기준(80% 이상) 부적합 조성혼합률(솜털/깃털 비율) 표시 없음 — 시험 결과 51.8/48.2"},{"i":7,"id":"clicknfanny-wars-light-padding-jumper","fig":"FIG 08","cat":"의류·패션","verdict":"탈락","vclass":"v-reject","name":"워즈경량패딩점퍼","con":"거위털 비율 57.1% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 — 5종 중 최고","total":null,"listed":49900,"pmax":49900,"level":"unverified","date":"2026-12-30","fatal":1,"search":"clicknfanny-wars-light-padding-jumper 의류·패션 클릭앤퍼니 워즈경량패딩점퍼 탈락 탈락 (거위털 57.1% — ks k 2620 구스다운 기준 80% 이상 미달·표시사항 부적합) 거위털 비율 57.1% — ks k 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 — 5종 중 최고 온라인에서 '구스다운'으로 표시·판매 — 시험 결과 거위털 57.1%로 ks k 2620 구스다운 기준(80% 이상) 부적합"},{"i":8,"id":"fromuse-goose-down-saga-foxfur-short-padding","fig":"FIG 09","cat":"의류·패션","verdict":"탈락","vclass":"v-reject","name":"구스다운사가폭스퍼숏패딩","con":"거위털 비율 51.0% — KS K 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합","total":null,"listed":259600,"pmax":259600,"level":"unverified","date":"2026-12-30","fatal":2,"search":"fromuse-goose-down-saga-foxfur-short-padding 의류·패션 프롬유즈 구스다운사가폭스퍼숏패딩 탈락 탈락 (거위털 51.0% — ks k 2620 구스다운 기준 80% 이상 미달, 솜털 비율 표시치 미달·표시사항 부적합) 거위털 비율 51.0% — ks k 2620 구스다운 기준(충전재 중 거위털 80% 이상) 부적합 조성혼합률(솜털/깃털) 표시 90/10 vs 시험 71.0/29.0 — 솜털 비율이 표시치보다 낮아 표시기준 부적합 온라인에서 '구스다운'으로 표시·판매 — 시험 결과 거위털 51.0%로 ks k 2620 구스다운 기준(80% 이상) 부적합 조성혼합률 표시 90/10(솜털/깃털) vs 시험 결과 71.0/29.0 — 솜털 비율이 표시치보다 낮음"},{"i":9,"id":"belia-007-series-premium-goose-down-knit-padding","fig":"FIG 10","cat":"의류·패션","verdict":"탈락","vclass":"v-reject","name":"007시리즈프리미엄구스다운니트패딩","con":"온라인 판매 정보는 '구스(거위)'이나 실제 제품 표시는 '덕(오리)' — 온라인·실물 표시 불일치","total":null,"listed":89000,"pmax":89000,"level":"unverified","date":"2026-12-30","fatal":2,"search":"belia-007-series-premium-goose-down-knit-padding 의류·패션 벨리아 007시리즈프리미엄구스다운니트패딩 탈락 탈락 (온라인 '구스' 표기 vs 실제 라벨 '덕(오리)' 표시 불일치 — 실제 거위털 4.7%, 표시사항 부적합) 온라인 판매 정보는 '구스(거위)'이나 실제 제품 표시는 '덕(오리)' — 온라인·실물 표시 불일치 실제 거위털 비율 4.7% — ks k 2620 구스다운 기준(거위털 80% 이상) 미달, 사실상 덕다운 제품 온라인 상품 페이지에 '구스(거위)'로 표기해 판매 — 실제 제품 라벨은 '덕(오리)' 표시, 실제 거위털 비율 4.7%"},{"i":10,"id":"zenahre-real-fox-goose-down-light-short-padding","fig":"FIG 11","cat":"의류·패션","verdict":"탈락","vclass":"v-reject","name":"리얼폭스구스다운거위털경량숏패딩","con":"온라인 판매 정보는 '구스(거위)'이나 실제 제품 표시는 '덕(오리)' — 온라인·실물 표시 불일치","total":null,"listed":118000,"pmax":118000,"level":"unverified","date":"2026-12-30","fatal":3,"search":"zenahre-real-fox-goose-down-light-short-padding 의류·패션 젠아흐레 리얼폭스구스다운거위털경량숏패딩 탈락 탈락 (온라인 '구스' 표기 vs 실제 라벨 '덕(오리)' 표시 불일치 — 실제 거위털 1.9%, 조성 표시 누락·표시사항 부적합) 온라인 판매 정보는 '구스(거위)'이나 실제 제품 표시는 '덕(오리)' — 온라인·실물 표시 불일치 실제 거위털 비율 1.9% — ks k 2620 구스다운 기준(거위털 80% 이상) 미달, 사실상 덕다운 제품(7종 중 최저) 충전재 조성혼합률(솜털/깃털) 표시 누락 — 시험 결과 45.4/54.6로 표시기준 부적합 온라인 상품 페이지에 '구스(거위)'로 표기해 판매 — 실제 제품 라벨은 '덕(오리)' 표시, 실제 거위털 비율 1.9% 조성혼합률(솜털/깃털 비율) 표시 없음 — 시험 결과 45.4/54.6"},{"i":11,"id":"drg-vita-clear-sun-serum","fig":"FIG 12","cat":"화장품·뷰티","verdict":"주의","vclass":"v-warn","name":"닥터지 비타 클리어 선 세럼","con":"식약처 행정처분(광고업무정지 3개월): 기능성화장품 심사결과와 다른 내용으로 광고 — 2026-03-04 처분, 2026-03-06~2026-06-05","total":null,"listed":null,"pmax":null,"level":"unverified","date":"2026-12-30","fatal":3,"search":"drg-vita-clear-sun-serum 화장품·뷰티 닥터지(고운세상코스메틱) 닥터지 비타 클리어 선 세럼 주의 주의 (식약처 행정처분(광고업무정지 3개월) — 기능성화장품 심사결과와 다른 내용으로 광고. 제품 안전성·품질 결함 처분 아님) 식약처 행정처분(광고업무정지 3개월): 기능성화장품 심사결과와 다른 내용으로 광고 — 2026-03-04 처분, 2026-03-06~2026-06-05 화장품법 제13조(부당한 표시·광고 행위 등의 금지) 제1항 제2호(기능성화장품 심사결과와 다른 내용의 표시·광고) 문언에 해당하는 사유 — 처분문 원문의 조항 인용은 [미확인] 처분 기간 종료 후 현재 광고 문구 시정 여부·현재 판매가·리뷰 신호 [미확인] 식약처 행정처분 사유: 기능성심사결과와 다른 광고 (2026-03-04 처분, 해당 품목 광고업무정지 3개월 2026-03-06~2026-06-05) 처분 기간 종료(2026-06-05) 후 현재 광고 문구가 시정됐는지는 [미확인]"},{"i":12,"id":"medicube-one-day-exosome-pore-ampoule-2000-7500","fig":"FIG 13","cat":"화장품·뷰티","verdict":"주의","vclass":"v-warn","name":"메디큐브 원데이 엑소좀 샷 모공 앰플 2000·7500","con":"식약처 행정처분(광고업무정지 4개월): 의약품 오인 광고 및 화장품의 범위를 벗어나는 광고 — 2026-01-23 처분, 2026-02-09~2026-06-08","total":null,"listed":null,"pmax":null,"level":"unverified","date":"2026-12-30","fatal":3,"search":"medicube-one-day-exosome-pore-ampoule-2000-7500 화장품·뷰티 메디큐브(에이피알) 메디큐브 원데이 엑소좀 샷 모공 앰플 2000·7500 주의 주의 (식약처 행정처분(광고업무정지 4개월) — 의약품 오인 광고 및 화장품의 범위를 벗어나는 광고. 제품 안전성·품질 결함 처분 아님) 식약처 행정처분(광고업무정지 4개월): 의약품 오인 광고 및 화장품의 범위를 벗어나는 광고 — 2026-01-23 처분, 2026-02-09~2026-06-08 대상 품목 2종: '메디큐브 원데이 엑소좀 샷 모공 앰플 2000', '메디큐브 원데이 엑소좀 샷 모공 앰플 7500' (뉴스1 표기: '원데이 엑소좀 모공 앰플 2000', '원데이 엑소좀 샷 모공 앰플 7500') 화장품법 제13조(부당한 표시·광고 행위 등의 금지) 제1항 제1호(의약품으로 잘못 인식할 우려가 있는 표시·광고) 및 시행규칙 별표 5 2.자(화장품의 범위를 벗어나는 표시·광고) 문언에 해당하는 사유 — 처분문 원문 조항 인용은 [미확인] 식약처 행정처분 사유: 의약품 오인 광고 및 화장품의 범위를 벗어나는 광고 (2026-01-23 처분, 광고업무정지 4개월 2026-02-09~2026-06-08) 처분 기간 종료(2026-06-08) 후 현재 광고 문구 시정 여부 [미확인]"},{"i":13,"id":"dr-melaxin-neckline-phalt-neck-cream","fig":"FIG 14","cat":"화장품·뷰티","verdict":"탈락","vclass":"v-reject","name":"닥터멜락신 넥라인 팔트넥 크림","con":"식약처 행정처분(광고업무정지 4개월): 의약품 오인 우려 광고·소비자 오인 우려 광고·화장품의 범위를 벗어나는 광고 — 2025-12-03 처분, 2025-12-05~2026-04-04","total":null,"listed":null,"pmax":null,"level":"unverified","date":"2026-12-30","fatal":3,"search":"dr-melaxin-neckline-phalt-neck-cream 화장품·뷰티 닥터멜락신(브랜드501) 닥터멜락신 넥라인 팔트넥 크림 탈락 탈락 (식약처 행정처분(광고업무정지 4개월) — 의약품 오인 우려·소비자 오인 우려·화장품의 범위를 벗어나는 광고. 운영사 브랜드501은 반복 처분 이력) 식약처 행정처분(광고업무정지 4개월): 의약품 오인 우려 광고·소비자 오인 우려 광고·화장품의 범위를 벗어나는 광고 — 2025-12-03 처분, 2025-12-05~2026-04-04 운영사 브랜드501은 같은 날 다른 품목 2건도 처분 — '닥터멜락신 사이아노 핑크 스피큘 크림' 4개월(2025-12-05~2026-04-04), '닥터멜락신 리피노 젤 클렌저' 2개월(2025-12-05~2026-02-04) 브랜드501 반복 처분 — 2026-09-19에도 '닥터 멜락신 티엑스 크림' 2개월(2026-10-06~2026-12-05), '닥터멜락신 필 샷 각질케어 코직애씨드 터메릭 세럼' 3개월(2026-10-06~2027-01-05) 광고업무정지 (식약처 의약품안전나라 행정처분정보 확인) 식약처 행정처분 사유: 의약품 오인 우려 광고, 소비자 오인 우려 광고 및 법 제2조제1호에 따른 화장품의 범위를 벗어나는 광고 (2025-12-03 처분, 광고업무정지 4개월 2025-12-05~2026-04-04) 처분 기간 종료(2026-04-04) 후 현재 광고 문구 시정 여부 [미확인]"},{"i":14,"id":"dr-melaxin-cyano-pink-spicule-cream","fig":"FIG 15","cat":"화장품·뷰티","verdict":"탈락","vclass":"v-reject","name":"닥터멜락신 사이아노 핑크 스피큘 크림","con":"식약처 행정처분(광고업무정지 4개월): 의약품 오인 우려 광고·화장품의 범위를 벗어나는 광고 — 2025-12-03 처분, 2025-12-05~2026-04-04","total":null,"listed":null,"pmax":null,"level":"unverified","date":"2026-12-30","fatal":3,"search":"dr-melaxin-cyano-pink-spicule-cream 화장품·뷰티 닥터멜락신(브랜드501) 닥터멜락신 사이아노 핑크 스피큘 크림 탈락 탈락 (식약처 행정처분(광고업무정지 4개월) — 의약품 오인 우려·화장품의 범위를 벗어나는 광고. 운영사 브랜드501은 반복 처분 이력) 식약처 행정처분(광고업무정지 4개월): 의약품 오인 우려 광고·화장품의 범위를 벗어나는 광고 — 2025-12-03 처분, 2025-12-05~2026-04-04 운영사 브랜드501은 같은 날 다른 품목 2건도 처분 — '닥터멜락신 넥라인 팔트넥 크림' 4개월(2025-12-05~2026-04-04), '닥터멜락신 리피노 젤 클렌저' 2개월(2025-12-05~2026-02-04) 브랜드501 반복 처분 — 2026-09-19에도 '닥터 멜락신 티엑스 크림' 2개월(2026-10-06~2026-12-05), '닥터멜락신 필 샷 각질케어 코직애씨드 터메릭 세럼' 3개월(2026-10-06~2027-01-05) 광고업무정지 (식약처 의약품안전나라 행정처분정보 확인) 식약처 행정처분 사유: 의약품 오인 우려 광고 및 법 제2조제1호에 따른 화장품의 범위를 벗어나는 광고 (2025-12-03 처분, 광고업무정지 4개월 2025-12-05~2026-04-04) 처분 기간 종료(2026-04-04) 후 현재 광고 문구 시정 여부 [미확인]"}]</script>
 <script>
 (function(){
-  var rows=[].slice.call(document.querySelectorAll('#idx tbody tr'));
-  var countEl=document.getElementById('visibleCount'), emptyEl=document.getElementById('emptyState');
-  var input=document.getElementById('searchInput');
-  var category='all';
-  function apply(){
-    var q=(input&&input.value||'').trim().toLowerCase(), vis=0;
-    rows.forEach(function(row){
-      var ok=(category==='all'||row.dataset.category===category) && (!q || (row.dataset.search||'').indexOf(q)!==-1);
-      row.hidden=!ok; if(ok)vis++;
-    });
-    if(countEl)countEl.textContent=String(vis);
-    if(emptyEl)emptyEl.hidden=vis!==0;
+  var dataEl=document.getElementById('review-data');
+  if(!dataEl) return;
+  var DATA=JSON.parse(dataEl.textContent||'[]');
+  var grid=document.getElementById('grid'), emptyEl=document.getElementById('empty'),
+      countEl=document.getElementById('count'), qEl=document.getElementById('q'), sortEl=document.getElementById('sort');
+  var catBtns=[].slice.call(document.querySelectorAll('.chip[data-cat]'));
+  var verBtns=[].slice.call(document.querySelectorAll('.chip[data-verdict]'));
+  var state={q:'',cat:'all',verdict:'all',sort:'recent'};
+  var reduced=!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var LEVEL={low:'광고 신호 낮음',medium:'광고 신호 중간',high:'광고 신호 높음',unverified:'광고 신호 미확인'};
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function fmt(n){return Number(n).toLocaleString('ko-KR');}
+  function cardHtml(it){
+    var total=it.total!=null?'<b class="num">'+fmt(it.total)+'원</b>':'<b class="num unk">미확인</b>';
+    var listed=it.listed!=null?'<b class="num dim">'+fmt(it.listed)+'원</b>':'<b class="num unk">미확인</b>';
+    return '<article class="card'+(reduced?'':' enter')+'" data-cat="'+esc(it.cat)+'" data-verdict="'+esc(it.verdict)+'">'
+      +'<a href="./p/'+esc(it.id)+'.html">'
+      +'<div class="c-top"><span class="fig">'+esc(it.fig)+'</span>'
+      +'<span class="badge '+esc(it.vclass)+'">'+esc(it.verdict)+'</span>'
+      +'<span class="cat">'+esc(it.cat)+'</span>'
+      +'<time class="date">'+esc(it.date)+'</time></div>'
+      +'<h2 class="c-title">'+esc(it.name)+'</h2>'
+      +'<p class="c-con" title="'+esc(it.con)+'">'+esc(it.con)+'</p>'
+      +'<div class="c-bottom"><div class="c-prices">'
+      +'<span class="p"><span class="k">실결제</span> '+total+'</span>'
+      +'<span class="p"><span class="k">조사 구입가</span> '+listed+'</span>'
+      +'</div><span class="adsig lv-'+esc(it.level)+'">'+esc(LEVEL[it.level]||it.level)+'</span></div>'
+      +'</a></article>';
   }
-  var chips=[].slice.call(document.querySelectorAll('.chip[data-filter-category]'));
-  chips.forEach(function(btn){btn.addEventListener('click',function(){
-    category=btn.getAttribute('data-filter-category');
-    chips.forEach(function(b){var on=b===btn;b.classList.toggle('is-active',on);b.setAttribute('aria-pressed',on?'true':'false');});
-    apply();
+  function current(){
+    var q=state.q.trim().toLowerCase();
+    var list=DATA.filter(function(it){
+      if(state.cat!=='all'&&it.cat!==state.cat) return false;
+      if(state.verdict!=='all'&&it.verdict!==state.verdict) return false;
+      if(q&&String(it.search||'').indexOf(q)===-1) return false;
+      return true;
+    });
+    if(state.sort==='fatal') list.sort(function(a,b){return (b.fatal-a.fatal)||(a.i-b.i);});
+    else if(state.sort==='price') list.sort(function(a,b){var pa=a.pmax==null?-1:a.pmax,pb=b.pmax==null?-1:b.pmax;return (pb-pa)||(a.i-b.i);});
+    else list.sort(function(a,b){return String(b.date).localeCompare(String(a.date))||(a.i-b.i);});
+    return list;
+  }
+  function render(){
+    var list=current();
+    grid.innerHTML=list.map(cardHtml).join('');
+    if(countEl) countEl.textContent=list.length+'건';
+    if(emptyEl) emptyEl.hidden=list.length!==0;
+    if(!reduced){
+      var entering=grid.querySelectorAll('.card.enter');
+      requestAnimationFrame(function(){requestAnimationFrame(function(){
+        [].forEach.call(entering,function(el){el.classList.remove('enter');});
+      });});
+    }
+  }
+  if(qEl) qEl.addEventListener('input',function(){state.q=qEl.value||'';render();});
+  if(sortEl) sortEl.addEventListener('change',function(){state.sort=sortEl.value;render();});
+  catBtns.forEach(function(btn){btn.addEventListener('click',function(){
+    state.cat=btn.getAttribute('data-cat');
+    catBtns.forEach(function(b){var on=b===btn;b.classList.toggle('is-active',on);b.setAttribute('aria-pressed',on?'true':'false');});
+    render();
   });});
-  if(input)input.addEventListener('input',apply);
-  rows.forEach(function(row){row.addEventListener('click',function(e){
-    if(e.target&&e.target.tagName==='A')return;
-    var href=row.getAttribute('data-href'); if(href)location.href=href;
+  verBtns.forEach(function(btn){btn.addEventListener('click',function(){
+    state.verdict=btn.getAttribute('data-verdict');
+    verBtns.forEach(function(b){var on=b===btn;b.classList.toggle('is-active',on);b.setAttribute('aria-pressed',on?'true':'false');});
+    render();
   });});
-  apply();
-
-(function(){
-  var root=document.documentElement, btn=document.getElementById('themeToggle');
-  function isDark(){var t=root.getAttribute('data-theme');if(t==='dark')return true;if(t==='light')return false;
-    return window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;}
-  function upd(){if(!btn)return;btn.textContent=isDark()?'[theme:dark]':'[theme:light]';}
-  try{var s=localStorage.getItem('fuck-ad-theme');if(s==='dark'||s==='light')root.setAttribute('data-theme',s);}catch(e){}
-  upd();
-  if(btn)btn.addEventListener('click',function(){var n=isDark()?'light':'dark';root.setAttribute('data-theme',n);
-    try{localStorage.setItem('fuck-ad-theme',n);}catch(e){}upd();});
-})();
-
+  var resetBtn=document.getElementById('reset');
+  if(resetBtn) resetBtn.addEventListener('click',function(){
+    state={q:'',cat:'all',verdict:'all',sort:'recent'};
+    if(qEl) qEl.value=''; if(sortEl) sortEl.value='recent';
+    catBtns.forEach(function(b){var on=b.getAttribute('data-cat')==='all';b.classList.toggle('is-active',on);b.setAttribute('aria-pressed',on?'true':'false');});
+    verBtns.forEach(function(b){var on=b.getAttribute('data-verdict')==='all';b.classList.toggle('is-active',on);b.setAttribute('aria-pressed',on?'true':'false');});
+    render();
+  });
+  [].slice.call(document.querySelectorAll('.k-val[data-count]')).forEach(function(el){
+    var target=parseInt(el.getAttribute('data-count'),10)||0;
+    var pre=el.getAttribute('data-prefix')||'', suf=el.getAttribute('data-suffix')||'';
+    if(reduced){el.textContent=pre+fmt(target)+suf;return;}
+    var t0=null, dur=450;
+    function step(ts){
+      if(t0===null) t0=ts;
+      var p=Math.min(1,(ts-t0)/dur), e=1-Math.pow(1-p,3), v=Math.round(target*e);
+      el.textContent=pre+fmt(v)+suf;
+      if(p<1) requestAnimationFrame(step);
+    }
+    el.textContent=pre+'0'+suf;
+    requestAnimationFrame(step);
+  });
 })();
 </script>
 </body>

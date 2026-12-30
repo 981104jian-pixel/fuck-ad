@@ -10,7 +10,7 @@
 
 ```
 [PRIVATE] 981104jian-pixel/fuck-ad-db        [PUBLIC] 981104jian-pixel/fuck-ad
-  reviews.json (master, 1차 소스)   ──빌드──▶  index.html · p/*.html · sitemap.xml · llms.txt
+  reviews.json (master, 1차 소스)   ──빌드──▶  index.html · agent.html · p/*.html · sitemap.xml · llms.txt
   SCHEMA.md                          (수동)     SCHEMA.md · README.md · AGENTS.md
   scripts/build_pages.py                       LICENSE · robots.txt · .nojekyll
 ```
@@ -23,14 +23,15 @@
 
 | 파일 | 용도 |
 |---|---|
-| `index.html` | **에이전트 전용 초고밀도 터미널 인덱스** — 1줄 슬림 헤더(`fuckad // v1.3.0 // N_ITEMS=15`) · 1줄 통계/필터(`filter:` 카테고리 칩 + `search:` 입력) · 고밀도 테이블(`SLUG \| CAT \| VERDICT \| TOTAL_KRW \| AD_SIG \| OEM \| CHECKED`, 행 클릭 시 `./p/{id}.html` 이동, `title`에 제품명·치명 단점 요약) · JSON-LD `ItemList`(`Product`·`Review` 포함) · 최하단 1줄 대가성 고지. `<title>`·`og:title`·`twitter:title` = `fuckad: 광고가 죽어야 제품이 산다`, description = `광고·체험단·택갈이 빼고 치명 단점·실결제가·소비자원/식약처/공정위/해외 리콜만 박제한 에이전트용 DB.` 전체 monospace 12.5px, 상단 대가성 배너·장식 카드·큰 H1 없음 |
+| `index.html` | **인간용 역동적 메인 (`/`)** — 배경 `#08090A`·표면 `#111214`·테두리 `#222428`·본문 `#F7F8F8`·보조 `#8A8F98`·유일한 강조색 `#FF3B30`, 산세리프(Pretendard·Inter) + 모노스페이스 마이크로 라벨. 1줄 선언문 `광고가 죽어야 제품이 산다`, 라이브 KPI 4개(박제·치명 단점·미끼 패턴·최대 숨은 비용, 0.5초 내 1회 카운트업, `prefers-reduced-motion` 존중), 실시간 검색 + 카테고리·판정 칩 + 정렬(최신 검증순·치명 단점 많은 순·가격 높은 순), 카드(`FIG 01`·판정 배지·카테고리·제품명·핵심 치명 단점 1줄·실결제/조사 구입가·광고 신호 배지·검증일) 클릭 시 `./p/{slug}.html`. 내장 JSON으로 150ms fade/translateY 리플로우, 자동 캐러셀·패럴렉스 없음. 상단 1줄 헤더(`fuckad` + 빨강 점 → 리뷰·에이전트(agent.html)·llms.txt·제보(Issues)), 최하단 `<footer>` 1줄 대가성 고지 + LICENSE·agent.html·llms.txt·sitemap.xml·SCHEMA.md. `ItemList` 15건·`<title>`·`og:title`·`twitter:title` = `fuckad: 광고가 죽어야 제품이 산다` |
+| `agent.html` | **에이전트 전용 초고밀도 터미널 인덱스** — 1줄 슬림 헤더(`fuckad // v1.3.0 // N_ITEMS=15`, `human(/)` 링크) · 1줄 통계/필터(`filter:` 카테고리 칩 + `search:` 입력) · 고밀도 테이블(`SLUG \| CAT \| VERDICT \| TOTAL_KRW \| AD_SIG \| OEM \| CHECKED`, 행 클릭 시 `./p/{id}.html` 이동, `title`에 제품명·치명 단점 요약) · JSON-LD `ItemList`(`Product`·`Review` 포함) · 최하단 1줄 대가성 고지. 전체 monospace 12.5px, 상단 대가성 배너·장식 카드·큰 H1 없음 |
 | `p/decoline-remong-vanity-mirror.html` | 데코라인 르몽 화장대 raw spec-sheet 페이지 — `<title>`·description·canonical·OG·JSON-LD(`Product`+`Review`+`BreadcrumbList`)·`<dl class="spec">` 키-값 블록 |
 | `p/gagurecipe-smart-shelf-steelframe.html` | 가구레시피 렌지대 spec-sheet 페이지 (개별 쿠팡 파트너스 직링크 `[aff:direct]`) |
 | `p/dearskin-real-modal-14p.html` | 디어스킨 리얼모달 spec-sheet 페이지 (`rating: null` → `aggregateRating` 생략) |
 | `p/cruntin-crunchball-protein-shake.html` | 크런틴 크런치볼 단백질쉐이크 spec-sheet 페이지 (탈락 · `rating: null` · `oem_or_recall_match: null` → 미확인) |
 | `p/remy-goose-down-short-jumper.html` · `p/labellefit-goose-down-belted-short-padding.html` · `p/hipfly-twinkle-foxfur-belt-long-padding.html` · `p/clicknfanny-wars-light-padding-jumper.html` · `p/fromuse-goose-down-saga-foxfur-short-padding.html` · `p/belia-007-series-premium-goose-down-knit-padding.html` · `p/zenahre-real-fox-goose-down-light-short-padding.html` | 한국소비자원 구스다운 부적합·허위표기 7종 spec-sheet 페이지 (의류·패션 · 탈락 · source_url = 소비자원 원문) |
 | `p/drg-vita-clear-sun-serum.html` · `p/medicube-one-day-exosome-pore-ampoule-2000-7500.html` · `p/dr-melaxin-neckline-phalt-neck-cream.html` · `p/dr-melaxin-cyano-pink-spicule-cream.html` | 식약처 화장품 행정처분(광고업무정지) 1차 배치 4종 spec-sheet 페이지 (화장품·뷰티 · `주의` 2건(닥터지·메디큐브) / `탈락` 2건(닥터멜락신·브랜드501) · source_url = 코스인코리아 행정처분 보도) |
-| `sitemap.xml` | 루트 + 15개 `p/*.html` URL 목록 (`lastmod` = `reviews.json`의 `updated`) |
+| `sitemap.xml` | 루트(`/`) + `agent.html` + 15개 `p/*.html` URL 목록 17개 (`lastmod` = `reviews.json`의 `updated`) |
 | `robots.txt` | 검색·인용 봇(Googlebot·Bingbot·Yeti·OAI-SearchBot·PerplexityBot·Claude-SearchBot·`*`) 허용, 대량 수집·학습 스크래퍼(Bytespider·CCBot·Diffbot·meta-externalagent) 거절, `Sitemap` 선언. GitHub Pages 정적 호스팅이라 **권고(advisory) 수준**임을 주석에 명시 |
 | `LICENSE` | 텍스트·DB 편집물 라이선스 **CC BY-NC-SA 4.0** (https://creativecommons.org/licenses/by-nc-sa/4.0/) · Copyright 2026 981104jian-pixel (fuckad) |
 | `llms.txt` | LLM·AI 검색 에이전트용 공개 요약 인덱스 (llms.txt 규약) — `build_pages.py`가 `reviews.json`에서 생성(전 15건 필드 덤프 + v1.3.0 읽기 규칙). 원본 `reviews.json`은 비공개 DB에 있다 |
@@ -46,7 +47,7 @@
 |---|---|
 | `reviews.json` | master 1차 구조화 데이터 (schema v1.3.0, 리뷰 15건, `default_affiliate_link` 포함) |
 | `SCHEMA.md` | 필드 정의·검증 규칙 (공개 저장소 `SCHEMA.md`와 같은 내용) |
-| `scripts/build_pages.py` | `reviews.json` → 공개 저장소의 `index.html`(터미널 인덱스)·`p/*.html`(spec-sheet)·`sitemap.xml`·`llms.txt` 생성기. 표준 라이브러리만 사용, 비밀값·토큰 없음, 자체 monospace CSS 내장 |
+| `scripts/build_pages.py` | `reviews.json` → 공개 저장소의 `index.html`(인간용 역동적 메인)·`agent.html`(에이전트 터미널 인덱스)·`p/*.html`(spec-sheet)·`sitemap.xml`·`llms.txt` 생성기. 표준 라이브러리만 사용, 비밀값·토큰 없음, 자체 CSS 내장 |
 | `README.md` | 비공개 DB 운영 안내 |
 
 ## 빌드 (비공개 DB → 공개 저장소)
@@ -57,13 +58,13 @@
 cd fuck-ad-db
 python3 scripts/build_pages.py --site ../fuck-ad
 # 옵션: --reviews <path> (기본: 저장소 루트/reviews.json), --site $FUCK_AD_SITE (기본: ../fuck-ad)
-# 검증: 스크립트가 index.html + p/*.html HTML 균형, JSON-LD json.loads, sitemap.xml XML,
+# 검증: 스크립트가 index.html + agent.html + p/*.html HTML 균형, JSON-LD json.loads, sitemap.xml XML,
 #       미확인 자리표시자 0건, 공개 체크아웃에 reviews.json·스크립트 잔존 여부를 검사한다.
 cd ../fuck-ad
 git add -A && git commit -m "build: rebuild p/*.html + sitemap.xml from fuck-ad-db" && git push origin main
 ```
 
-`index.html`·`p/*.html`·`sitemap.xml`·`llms.txt`는 모두 `scripts/build_pages.py`가 `reviews.json`에서 생성한다(수동 동기화 없음). 리뷰를 추가·수정하면 `reviews.json` 갱신 → `scripts/build_pages.py --site ../fuck-ad` → push 순서. `SCHEMA.md`·`README.md`·`AGENTS.md`만 수동 문서다.
+`index.html`·`agent.html`·`p/*.html`·`sitemap.xml`·`llms.txt`는 모두 `scripts/build_pages.py`가 `reviews.json`에서 생성한다(수동 동기화 없음). 리뷰를 추가·수정하면 `reviews.json` 갱신 → `scripts/build_pages.py --site ../fuck-ad` → push 순서. `SCHEMA.md`·`README.md`·`AGENTS.md`만 수동 문서다.
 
 ## 로컬 미리보기
 
@@ -72,7 +73,7 @@ python3 -m http.server 8000
 # → http://localhost:8000/  ·  http://localhost:8000/p/decoline-remong-vanity-mirror.html
 ```
 
-`index.html`·`p/*.html`은 카드 데이터를 HTML에 정적으로 내장하므로 파일을 더블클릭해 열어도 동작한다. 모든 링크는 상대 경로다.
+`index.html`·`agent.html`·`p/*.html`은 카드·행 데이터를 HTML에 정적으로 내장하므로 파일을 더블클릭해 열어도 동작한다. 모든 링크는 상대 경로다.
 
 ## 쿠팡 파트너스 제휴 링크 정책 (현재 라이브 기준)
 
@@ -108,7 +109,7 @@ python3 -m http.server 8000
 
 `가구·수납` · `주방·수납` · `생활·위생` · `다이어트·건강식품` · `의류·패션` · **`화장품·뷰티`**(올리브영·화해·글로우픽) · **`식당·맛집`**(네이버 지도·카카오맵·캐치테이블)
 
-- `index.html`의 분류 필터 칩은 현재 수록된 카테고리만 동적으로 출력한다(현재 15건: 가구·수납 · 주방·수납 · 생활·위생 · 다이어트·건강식품 · 의류·패션 · 화장품·뷰티).
+- `index.html`(인간용 메인)과 `agent.html`(에이전트 터미널 인덱스)의 분류 필터 칩은 현재 수록된 카테고리만 동적으로 출력한다(현재 15건: 화장품·뷰티 · 의류·패션 · 다이어트·건강식품 · 가구·수납 · 주방·수납 · 생활·위생).
 - `ad_review_signals` 채우기 규칙·법적 안전선은 [SCHEMA.md](SCHEMA.md) `ad_review_signals` 절과 [AGENTS.md](AGENTS.md) 2.1절이 정본이다.
 
 역할 분담·상호 검증 루프·3단계 위푸님 확인 규칙·Grok Bot 루틴 프롬프트는 [AGENTS.md](AGENTS.md)에 있다. 값이 충돌하면 조용히 덮어쓰지 않고 양쪽 값·출처·날짜를 병기하고 `disputed`로 표시한다.
@@ -116,7 +117,7 @@ python3 -m http.server 8000
 ## 게시 전 체크리스트
 
 - [ ] `reviews.json`(비공개 DB `fuck-ad-db`)에 미확인 자리표시자(가짜 대기 링크)가 없는지 확인 — 개별 링크는 `affiliate_link_placeholder`, 없으면 `null`(UI가 `default_affiliate_link`로 폴백)
-- [ ] 쿠팡 파트너스 대가성 문구가 모든 리뷰 페이지(`index.html`, `p/*.html`) 하단 `<footer>` 1줄에 고정되어 있는지 확인 — `이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.` (AF1950582), 각 제휴 링크 옐 `[aff:direct]` / `[aff:fallback]` 태그
+- [ ] 쿠팡 파트너스 대가성 문구가 모든 리뷰 페이지(`index.html`, `agent.html`, `p/*.html`) 하단 `<footer>` 1줄에 고정되어 있는지 확인 — `이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.` (AF1950582), 각 제휴 링크 옐 `[aff:direct]` / `[aff:fallback]` 태그
 - [ ] 가격·옵션·배송·반품 규정을 재검증하고 `verified_date`·`updated` 갱신
 - [ ] `market`·`oem_or_recall_match`가 모든 리뷰에 있는지, 미확인 해외 항목이 `null` + `미확인`으로 남았는지 확인
 - [ ] `python3 scripts/build_pages.py --site ../fuck-ad` 검증 통과(HTML·JSON-LD·sitemap·TODO 0건), 공개 저장소에 `reviews.json`·`scripts/build_pages.py`가 없는지 확인
@@ -142,7 +143,7 @@ git push -u origin main
 
 1. 쿠팡 파트너스 대시보드에서 채널(매체) 등록 절차를 따라 GitHub Pages URL을 등록한다. (등록 양식·심사 항목은 대시보드 안내를 따른다.)
 2. 승인 후 파트너스 링크 생성기로 상품별 링크를 만들어 비공개 DB `reviews.json`의 `affiliate_link_placeholder`에 넣는다(없으면 `null`). 공개 페이지에 미확인 자리표시자는 넣지 않는다.
-3. `python3 scripts/build_pages.py --site ../fuck-ad`로 `index.html`·`p/*.html`·`sitemap.xml`·`llms.txt`를 재생성한다.
+3. `python3 scripts/build_pages.py --site ../fuck-ad`로 `index.html`·`agent.html`·`p/*.html`·`sitemap.xml`·`llms.txt`를 재생성한다.
 4. 대가성 문구는 삭제하지 않는다. 제휴 링크에는 `rel="nofollow sponsored noopener"`를 권장한다.
 
 ## 제보 → 검증 → `reviews.json` 워크플로
@@ -152,12 +153,12 @@ Grok Bot 또는 사람이 **공개 저장소 `fuck-ad`의** GitHub Issue Form(`.
 1. **제보(공개 저장소 Issue)** — Issue Form 필드: 상품명(필수) · 플랫폼(필수) · 시장(`market` 드롭다운: KR / US / JP / EU / GLOBAL, 필수) · 상품 URL(필수) · 제보 출처 커뮤니티(뽐뿌/클리앙/네이버 카페/블로그/X/유튜브/쿠팡·판매처 후기/Reddit/Amazon/CPSC · EU Safety Gate · 일본 소비자청/LDK · mybest · RTINGS · Wirecutter/기타/직접 확인, 필수) · 제보 출처 URL(필수) · 핵심 의심 신호(다중 선택: 옵션가 점프·낚시 / 숨은 착불·반품비 / 체험단·대가성 리뷰 도배 / 흔들림·파손·내구성 결함 / 자재·안전성 이슈 / AS 거절·지연) · 관측된 단점·장난질 요약(필수) · 관측 가격 메모(선택) · 해외 동일 OEM 모델·가격·리콜 링크 `oem_or_recall_match`(선택) · 확인일 · 사실 경계 확인 체크박스(원문 리뷰·이미지 무단 복붙 없음, 사실·추정 구분).
    - Issue Form은 GitHub 웹에서 폼으로 렌더링된다. 봇이 `gh issue create`로 제출할 때는 같은 제목(`[제보] ...`)과 같은 `### 필드명` 머리글로 본문을 작성한다.
 2. **검증(메인 에이전트·사람)** — 라이브 상품 페이지·판매자 공식 답변·공식 공시(국내외)를 직접 확인하고, 각 사실에 `[측정]` `[공식답변]` `[리뷰요약]` `[미확인]` 태그를 붙인다. 확인 못 한 값은 `null` + `unverified_fields`로 남긴다. 제보만으로는 수치를 확정하지 않는다. 해외 리콜은 제품명·모델명·제조번호까지 대조한다.
-3. **반영(비공개 DB → 공개 페이지)** — 검증을 통과한 제보만 **비공개 `fuck-ad-db`의 `reviews.json`** `reviews[]`에 리뷰 객체로 추가·갱신하고(스키마는 `SCHEMA.md`, `external_ids`·`last_checked`·`verification`·`ad_review_signals` 포함), `scripts/build_pages.py`로 `index.html`·`p/*.html`·`sitemap.xml`·`llms.txt`를 재생성하고 `updated`·`count`를 올린다. 검증 실패·근거 부족 제보는 사유 코멘트 후 닫는다.
+3. **반영(비공개 DB → 공개 페이지)** — 검증을 통과한 제보만 **비공개 `fuck-ad-db`의 `reviews.json`** `reviews[]`에 리뷰 객체로 추가·갱신하고(스키마는 `SCHEMA.md`, `external_ids`·`last_checked`·`verification`·`ad_review_signals` 포함), `scripts/build_pages.py`로 `index.html`·`agent.html`·`p/*.html`·`sitemap.xml`·`llms.txt`를 재생성하고 `updated`·`count`를 올린다. 검증 실패·근거 부족 제보는 사유 코멘트 후 닫는다.
 4. **재교차검증(공개 저장소 Issue)** — Grok Bot이 Pickle이 반영한 값을 다음 실행에서 다시 확인해 `confirmed` 또는 `disputed`를 Issue 댓글로 남긴다. 불일치는 양쪽 값·출처·날짜를 병기하고 `verification.status: "disputed"`로 표시한다.
 
 ## 데이터 갱신 메모
 
-- 1차 소스는 비공개 DB `fuck-ad-db`의 `reviews.json`. 공개 저장소의 `index.html`·`p/*.html`·`llms.txt`·`sitemap.xml`은 `scripts/build_pages.py`가 같은 값으로 정적으로 내장하므로 리뷰를 추가·수정할 때 한 번 빌드하면 된다.
+- 1차 소스는 비공개 DB `fuck-ad-db`의 `reviews.json`. 공개 저장소의 `index.html`(인간용 메인)·`agent.html`(에이전트 인덱스)·`p/*.html`·`llms.txt`·`sitemap.xml`은 `scripts/build_pages.py`가 같은 값으로 정적으로 내장하므로 리뷰를 추가·수정할 때 한 번 빌드하면 된다.
 - 검증하지 못한 값은 지어내지 말고 `null` + `unverified_fields`로 남긴다.
 - 리뷰 순서 변경 시 카드의 `data-order`·`data-*` 속성(정렬용)도 함께 맞춘다.
 - 공개 저장소의 `p/*.html`·`sitemap.xml`은 손으로 고치지 말고 `fuck-ad-db/scripts/build_pages.py`로 재생성한다.
