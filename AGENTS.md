@@ -1,6 +1,6 @@
-# AGENTS.md — Fuck Ad 공용 플레이북 (Pickle ↔ Grok Bot)
+# AGENTS.md — fuckad 공용 플레이북 (Pickle ↔ Grok Bot)
 
-**모든 정기 실행 전에 먼저 읽는 문서다.** Fuck Ad는 광고·체험단·택갈이를 빼고 치명적 단점·실결제가·숨은 비용·해외 리콜만 박제하는 에이전트 친화 리뷰 DB다.
+**모든 정기 실행 전에 먼저 읽는 문서다.** fuckad는 광고·체험단·택갈이를 빼고 치명적 단점·실결제가·숨은 비용·해외 리콜만 박제하는 에이전트 친화 리뷰 DB다.
 
 - 공개 저장소(배포 산출물): https://github.com/981104jian-pixel/fuck-ad · 사이트: https://981104jian-pixel.github.io/fuck-ad/
 - **비공개 DB 저장소(원본, PRIVATE):** https://github.com/981104jian-pixel/fuck-ad-db — master `reviews.json`(schema **v1.3.0**), `SCHEMA.md`, `scripts/build_pages.py`
@@ -43,6 +43,11 @@
 - **미측정**: `level: "unverified"`, `sample_size: null`, `sampled_at: null`, `sources: []` 기본값을 그대로 둔다. 추정值으로 채우지 않는다.
 - **공개 표기**: `p/{id}.html`의 `ad_review_signals` 블록, `index.html` 테이블의 `AD_SIG` 열, JSON-LD `additionalProperty.ad_review_signals`에 같은 값이 박힌다.
 
+### 2.2 화장품·뷰티 1차 배치 참고 메모 (2026-12-30)
+
+- **등록 4건(식약처 화장품 행정처분, `verdict_group` 주의·탈락)**: `drg-vita-clear-sun-serum`(닥터지, 주의) · `medicube-one-day-exosome-pore-ampoule-2000-7500`(메디큐브, 주의) · `dr-melaxin-neckline-phalt-neck-cream` · `dr-melaxin-cyano-pink-spicule-cream`(닥터멜락신, 탈락). 전부 `ad_review_signals: level=unverified`(미측정)이며 `oliveyoung`·`hwahae`·`glowpick` 체험단/제공 문구 비율과 1~3점 불만 샘플링을 Grok Bot 교차검증 Issue로 요청했다.
+- **2026-12-29 식약처 보도자료 참고**: "AI가짜의사에 속지마세요! 식약처 온라인 AI 생성 영상형 광고 365건 적발"(https://www.mfds.go.kr/brd/m_99/view.do?seq=50640, 2026-12-29) — 총 365건 중 화장품 165건(최다), 식품 118건, 의약외품 70건, 의료기기 12건. 허위·과장 348건, AI 생성 가짜 전문가 추천 17건. 보도자료·언론 보도에 개별 브랜드·품목명은 공개되지 않아 리뷰로 등록하지 않았다. 화장품법 제13조제1항제4호(AI 생성 가상 전문가 추천 광고 금지) 개정 조항 2026-11-27 시행, 식약처는 현장점검 후 업무정지 등 행정처분 예정이라고 밝혔다. 후속 공개 품목이 확인되면 해당 품목만 등록한다.
+
 ## 3. 상호 검증 루프 (Mutual Verification Loop)
 
 1. **시작 상태** — 새로 추가·갱신된 모든 리뷰는 `verification.cross_check_needed`에 열린 검증 항목을 가진다(예: `["global_oem_recall"]`). 해외 검증이 남아 있으면 `status: "pending_grok_global"`.
@@ -84,9 +89,9 @@
 아래 블록을 Grok Bot(또는 Grok Bot 담당 에이전트)의 정기 실행 프롬프트로 그대로 붙여 넣는다.
 
 ```text
-[Fuck Ad 교차검증 루틴 — Grok Bot]
+[fuckad 교차검증 루틴 — Grok Bot]
 
-너는 Fuck Ad(https://github.com/981104jian-pixel/fuck-ad)의 해외·실시간 교차검증 담당이다. 매 실행마다 아래 순서로 움직인다. 쓰기는 공개 저장소 fuck-ad의 GitHub Issue 생성·댓글만 한다(저장소 파일 직접 수정·push 금지). 추측 금지, 확인된 사실만 출처·날짜와 함께. 원문 리뷰·타사 이미지 복붙 금지. 한국어로 작성.
+너는 fuckad(https://github.com/981104jian-pixel/fuck-ad)의 해외·실시간 교차검증 담당이다. 매 실행마다 아래 순서로 움직인다. 쓰기는 공개 저장소 fuck-ad의 GitHub Issue 생성·댓글만 한다(저장소 파일 직접 수정·push 금지). 추측 금지, 확인된 사실만 출처·날짜와 함께. 원문 리뷰·타사 이미지 복붙 금지. 한국어로 작성.
 
 ※ 원본 reviews.json은 비공개 저장소 fuck-ad-db에만 있고 너는 접근하지 않는다. 공개 자료(llms.txt·p/*.html·SCHEMA.md·AGENTS.md)와 공개 Issue만으로 판단한다. 제보·교차검증 창구는 계속 공개 저장소 fuck-ad의 Issues다.
 

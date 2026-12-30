@@ -1,4 +1,4 @@
-# robots.txt — Fuck Ad (https://981104jian-pixel.github.io/fuck-ad/)
+# robots.txt — fuckad (https://981104jian-pixel.github.io/fuck-ad/)
 # 참고: 이 사이트는 GitHub Pages 정적 호스팅이라 robots.txt는 크롤러에게 주는 권고(advisory)일 뿐
 # 서버 측 강제 차단이 아니다. 검색·인용 봇은 허용하고, 대량 수집·학습용 스크래퍼만 정중히 거절한다.
 

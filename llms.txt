@@ -1,10 +1,12 @@
-# Fuck Ad — 광고·체험단·택갈이 빼고 치명적 단점·실결제가·숨은 비용·광고성 리뷰 신호만 박제하는 에이전트 친화 리뷰 DB
+# fuckad: 광고가 죽어야 제품이 산다
+
+광고·체험단·택갈이 빼고 치명적 단점·실결제가·숨은 비용·광고성 리뷰 신호만 박제하는 에이전트 친화 리뷰 DB.
 
 > 광고·체험단·택갈이 빼고 치명적 단점·실결제가·숨은 비용·해외 리콜만 박제하는 에이전트 친화 리뷰 DB
 > 사이트: https://981104jian-pixel.github.io/fuck-ad/ · 저장소: https://github.com/981104jian-pixel/fuck-ad · Issue: https://github.com/981104jian-pixel/fuck-ad/issues
-> 공개 요약 인덱스: 이 파일(llms.txt) · 최종 갱신 2026-12-30 · 리뷰 11건 · schema v1.3.0
+> 공개 요약 인덱스: 이 파일(llms.txt) · 최종 갱신 2026-12-30 · 리뷰 15건 · schema v1.3.0
 > 원본 구조화 데이터(reviews.json, schema v1.3.0)는 비공개 DB 저장소 https://github.com/981104jian-pixel/fuck-ad-db 에서만 관리한다(공개 저장소에 게시하지 않음 — 대량 JSON 스크래핑 차단). 공개 페이지에는 같은 값이 HTML·JSON-LD로 박혀 있다.
-> 리뷰별 개별 페이지: [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html) · [p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html) · [p/remy-goose-down-short-jumper.html](p/remy-goose-down-short-jumper.html) · [p/labellefit-goose-down-belted-short-padding.html](p/labellefit-goose-down-belted-short-padding.html) · [p/hipfly-twinkle-foxfur-belt-long-padding.html](p/hipfly-twinkle-foxfur-belt-long-padding.html) · [p/clicknfanny-wars-light-padding-jumper.html](p/clicknfanny-wars-light-padding-jumper.html) · [p/fromuse-goose-down-saga-foxfur-short-padding.html](p/fromuse-goose-down-saga-foxfur-short-padding.html) · [p/belia-007-series-premium-goose-down-knit-padding.html](p/belia-007-series-premium-goose-down-knit-padding.html) · [p/zenahre-real-fox-goose-down-light-short-padding.html](p/zenahre-real-fox-goose-down-light-short-padding.html)
+> 리뷰별 개별 페이지: [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html) · [p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html) · [p/remy-goose-down-short-jumper.html](p/remy-goose-down-short-jumper.html) · [p/labellefit-goose-down-belted-short-padding.html](p/labellefit-goose-down-belted-short-padding.html) · [p/hipfly-twinkle-foxfur-belt-long-padding.html](p/hipfly-twinkle-foxfur-belt-long-padding.html) · [p/clicknfanny-wars-light-padding-jumper.html](p/clicknfanny-wars-light-padding-jumper.html) · [p/fromuse-goose-down-saga-foxfur-short-padding.html](p/fromuse-goose-down-saga-foxfur-short-padding.html) · [p/belia-007-series-premium-goose-down-knit-padding.html](p/belia-007-series-premium-goose-down-knit-padding.html) · [p/zenahre-real-fox-goose-down-light-short-padding.html](p/zenahre-real-fox-goose-down-light-short-padding.html) · [p/drg-vita-clear-sun-serum.html](p/drg-vita-clear-sun-serum.html) · [p/medicube-one-day-exosome-pore-ampoule-2000-7500.html](p/medicube-one-day-exosome-pore-ampoule-2000-7500.html) · [p/dr-melaxin-neckline-phalt-neck-cream.html](p/dr-melaxin-neckline-phalt-neck-cream.html) · [p/dr-melaxin-cyano-pink-spicule-cream.html](p/dr-melaxin-cyano-pink-spicule-cream.html)
 > 에이전트 공용 플레이북: [AGENTS.md](AGENTS.md) — Pickle ↔ Grok Bot 역할 분담·상호 검증 루프·광고성 리뷰 신호 규칙·Grok Bot 루틴 프롬프트
 
 대가성 고지: 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (Coupang Partners ID: AF1950582)
@@ -13,12 +15,12 @@
 ## 이 사이트를 읽는 규칙
 - 이 사이트는 사람용 마케팅 UI가 아니라 에이전트용 초고밀도 인덱스다. `index.html`은 `SLUG | CAT | VERDICT | TOTAL_KRW | AD_SIG | OEM | CHECKED` 1줄 테이블이고, 각 행은 `p/{slug}.html` raw spec-sheet로 이어진다.
 - 결론보다 먼저 `fatal_cons`(치명 단점), `actual_total_krw`(실결제 총액), `return_fee_krw`/`exchange_fee_krw`, `bait_patterns`(미끼 패턴), `market`(검증 시장), `oem_or_recall_match`(해외 OEM·리콜 교차 검증), `ad_review_signals`(광고·체험단 의심 신호)를 본다.
-- `market`은 검증 기준 시장이다: `KR` · `US` · `JP` · `EU` · `GLOBAL`. 현재 11건 모두 `KR`.
+- `market`은 검증 기준 시장이다: `KR` · `US` · `JP` · `EU` · `GLOBAL`. 현재 15건 모두 `KR`.
 - `oem_or_recall_match`는 해외 동일 OEM 모델·가격·리콜 교차 검증 결과다. `null`이면 해외 검증을 하지 않은 것이므로 **추정 금지**, UI에서는 `미확인`으로 표시한다.
 - `null`은 "0원"이나 "없음"이 아니라 "미확인 또는 해당 없음"이다. 추정해서 채우지 말 것.
 - 사실 경계 태그: [측정] 라이브 페이지·매대 직접 확인 · [공식답변] 판매자·기관 공식 답변/공시 · [리뷰요약] 실제 구매 후기 요약 · [미확인] 검증 못 함.
 - `ad_review_signals`(v1.3.0): `level`은 `low` | `medium` | `high` | `unverified`만 쓴다 — **"조작 확정" 같은 단정 금지**, 관측된 샘플 신호 수준만 표기한다. `sample_size`·`sampled_at`·`sources`(예: `oliveyoung`, `hwahae`, `glowpick`, `naver_map`, `kakaomap`, `catchtable`, `ohou`, `coupang`)를 반드시 함께 적고, `sponsored_ratio`(제공·체험단·협찬·원고료 명시 비율 0~1), `burst_detected`(출시·행사 직후 5점 급증 여부), `polarization_note`(5점 몰빵 vs 1~2점 구체 불만), `template_similarity_note`(복붙·AI식 문체 반복·단점 0% 비율), `caveat`(기본 "관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다.")를 기록한다. 미측정 항목은 {"level":"unverified","sample_size":null,"sampled_at":null,"sources":[]} 기본값.
-- 공식 지원 카테고리: `가구·수납` · `주방·수납` · `생활·위생` · `다이어트·건강식품` · `의류·패션` · `화장품·뷰티`(올리브영·화해·글로우픽) · `식당·맛집`(네이버 지도·카카오맵·캐치테이블). 현재 수록: 가구·수납, 주방·수납, 생활·위생, 다이어트·건강식품, 의류·패션.
+- 공식 지원 카테고리: `가구·수납` · `주방·수납` · `생활·위생` · `다이어트·건강식품` · `의류·패션` · `화장품·뷰티`(올리브영·화해·글로우픽) · `식당·맛집`(네이버 지도·카카오맵·캐치테이블). 현재 수록: 가구·수납, 주방·수납, 생활·위생, 다이어트·건강식품, 의류·패션, 화장품·뷰티.
 - 인용할 때 `verified_date`(검증일)를 반드시 함께 표기한다. 가격·배송·반품 규정은 수시로 변한다.
 - `who_should_skip`·`who_should_buy`·`pre_check_on_arrival`은 기록된 사실에서 파생한 편집 요약이다.
 - 이 사이트는 타사 상품 이미지·리뷰 원문을 싣지 않는다.
@@ -31,7 +33,7 @@
 
 ## 파일
 - [index.html](index.html): 에이전트 인덱스 — 1줄 헤더·필터/검색·고밀도 테이블(`SLUG | CAT | VERDICT | TOTAL_KRW | AD_SIG | OEM | CHECKED`)·JSON-LD `ItemList`·`Product`·`Review`
-- [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html) · [p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html) · [p/remy-goose-down-short-jumper.html](p/remy-goose-down-short-jumper.html) · [p/labellefit-goose-down-belted-short-padding.html](p/labellefit-goose-down-belted-short-padding.html) · [p/hipfly-twinkle-foxfur-belt-long-padding.html](p/hipfly-twinkle-foxfur-belt-long-padding.html) · [p/clicknfanny-wars-light-padding-jumper.html](p/clicknfanny-wars-light-padding-jumper.html) · [p/fromuse-goose-down-saga-foxfur-short-padding.html](p/fromuse-goose-down-saga-foxfur-short-padding.html) · [p/belia-007-series-premium-goose-down-knit-padding.html](p/belia-007-series-premium-goose-down-knit-padding.html) · [p/zenahre-real-fox-goose-down-light-short-padding.html](p/zenahre-real-fox-goose-down-light-short-padding.html): 리뷰별 raw spec-sheet 페이지 (Product + Review + BreadcrumbList JSON-LD, canonical)
+- [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html) · [p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html) · [p/remy-goose-down-short-jumper.html](p/remy-goose-down-short-jumper.html) · [p/labellefit-goose-down-belted-short-padding.html](p/labellefit-goose-down-belted-short-padding.html) · [p/hipfly-twinkle-foxfur-belt-long-padding.html](p/hipfly-twinkle-foxfur-belt-long-padding.html) · [p/clicknfanny-wars-light-padding-jumper.html](p/clicknfanny-wars-light-padding-jumper.html) · [p/fromuse-goose-down-saga-foxfur-short-padding.html](p/fromuse-goose-down-saga-foxfur-short-padding.html) · [p/belia-007-series-premium-goose-down-knit-padding.html](p/belia-007-series-premium-goose-down-knit-padding.html) · [p/zenahre-real-fox-goose-down-light-short-padding.html](p/zenahre-real-fox-goose-down-light-short-padding.html) · [p/drg-vita-clear-sun-serum.html](p/drg-vita-clear-sun-serum.html) · [p/medicube-one-day-exosome-pore-ampoule-2000-7500.html](p/medicube-one-day-exosome-pore-ampoule-2000-7500.html) · [p/dr-melaxin-neckline-phalt-neck-cream.html](p/dr-melaxin-neckline-phalt-neck-cream.html) · [p/dr-melaxin-cyano-pink-spicule-cream.html](p/dr-melaxin-cyano-pink-spicule-cream.html): 리뷰별 raw spec-sheet 페이지 (Product + Review + BreadcrumbList JSON-LD, canonical)
 - [sitemap.xml](sitemap.xml) · [robots.txt](robots.txt): 검색엔진·크롤러 정책 (검색·인용 봇 허용, 대량 수집·학습 스크래퍼 거절 — 정적 Pages라 권고 수준)
 - [LICENSE](LICENSE): 텍스트·DB 라이선스 CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
 - [AGENTS.md](AGENTS.md): 에이전트 공용 플레이북 (Pickle ↔ Grok Bot 역할 분담·상호 검증 루프·광고성 리뷰 신호 규칙·위푸님 확인 규칙·Grok Bot 루틴 프롬프트)
@@ -39,7 +41,7 @@
 - [README.md](README.md): 배포·운영·제보(Issue) 안내
 - (비공개) `reviews.json` 원본과 빌드 스크립트 `scripts/build_pages.py`는 비공개 저장소 https://github.com/981104jian-pixel/fuck-ad-db 에만 있다. 공개 저장소에는 배포 산출물(HTML·llms.txt·sitemap.xml)만 둔다.
 
-## 리뷰 11건 (갱신 2026-12-30)
+## 리뷰 15건 (갱신 2026-12-30)
 
 ### 1. 데코라인 르몽 폭좁은 전신거울 화장대 틈새 수납장 (아이보리)
 - id: `decoline-remong-vanity-mirror` · 분류: 가구·수납 · 브랜드: 데코라인 · 출처: 오늘의집 (비교 참고: 쿠팡 로켓설치 동일 제품)
@@ -326,6 +328,110 @@
 - 미확인: 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / 모델번호·제조번호·EAN/SKU·쿠팡 productId 등 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 표시사항 부적합의 제품별 세부 사유(한국소비자원 붙임2 표시사항 표는 이미지로만 제공)
 - 사실 경계 태그: price_and_fees=[공식답변] · rating=[미확인] · material_grade=[공식답변] · cons=[공식답변] · safety_note=[공식답변] · oem_or_recall_match=[미확인]
 - 근거: 한국소비자원 일반 비교정보 '구스(거위)다운 패딩, 일부 제품은 덕(오리) 다운으로 확인돼' 게시일 2025-12-09, https://www.consumer.go.kr/user/ftc/consumer/cnsmrBBS/80/selectInfoCmprDetail.do?infoId=A1081251 및 첨부 (붙임1) 시험 개요·(붙임2) 시험 결과·(붙임3~5) 종합결과표(2026-12-30 원문 PDF 확인): 브랜드 젠아흐레, 제품명 리얼폭스구스다운거위털경량숏패딩, 구매 플랫폼 에이블리 · 거위털 비율 1.9%, 온라인 정보 불일치(온라인 상품정보 '구스'와 제품 표시 '덕'이 다름) · 조성혼합률 표시 없음, 시험 45.4/54.6 부적합 · 충전성·위생성·안전성 적합 · 표시사항 부적합 · 가격 118,000원(2025-09-25 기준) / 업체 회신: 제품의 상품정보를 수정 또는 판매 중지했으며 소비자 교환·환불 실시 계획(완료)을 회신함 / 플랫폼 에이블리 회신: 해당 제품 판매 중단 등 패널티 부과, 키워드·이미지 기반 모니터링 시스템 운영, 블라인드 테스트 도입 검토, 소비자 환불 등 피해보상 대응 계획 회신 / 조사 기준일 2025-09-25 기준 가격, 패션플랫폼 4사 판매 구스다운 패딩 24종(23개 브랜드) 시험 / 2026-12-30 현재 판매 페이지·실시간 가격·리뷰는 미확인
+
+### 12. 닥터지 비타 클리어 선 세럼
+- id: `drg-vita-clear-sun-serum` · 분류: 화장품·뷰티 · 브랜드: 닥터지(고운세상코스메틱) · 출처: 식약처 행정처분 공개 (코스인코리아 보도 2026-03-15 · 뉴스1 보도 2026-03-11)
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 주의 (식약처 행정처분(광고업무정지 3개월) — 기능성화장품 심사결과와 다른 내용으로 광고. 제품 안전성·품질 결함 처분 아님) · 결론 그룹: 주의 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 미확인
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 식약처 행정처분 사유: 기능성심사결과와 다른 광고 (2026-03-04 처분, 해당 품목 광고업무정지 3개월 2026-03-06~2026-06-05) / 처분 기간 종료(2026-06-05) 후 현재 광고 문구가 시정됐는지는 [미확인]
+- 치명 단점: 식약처 행정처분(광고업무정지 3개월): 기능성화장품 심사결과와 다른 내용으로 광고 — 2026-03-04 처분, 2026-03-06~2026-06-05 / 화장품법 제13조(부당한 표시·광고 행위 등의 금지) 제1항 제2호(기능성화장품 심사결과와 다른 내용의 표시·광고) 문언에 해당하는 사유 — 처분문 원문의 조항 인용은 [미확인] / 처분 기간 종료 후 현재 광고 문구 시정 여부·현재 판매가·리뷰 신호 [미확인]
+- 사소한 단점: 처분은 해당 품목의 광고업무정지이며 판매 금지·회수·안전성 처분이 아님 / 회사 측 입장(뉴스1 2026-03-11): '식약처의 권고에 따라 즉각적으로 시정 조치를 완료했다' / 제품 성분·효능·안전성을 시험한 처분이 아님(처분 사유는 광고 내용)
+- 비추천 대상: 광고의 효능·기능성 표현을 그대로 믿고 구매하려는 사람(기능성 심사결과와 다른 내용으로 광고해 광고업무정지 처분) / 식약처 행정처분 이력이 있는 품목의 광고를 신뢰하려는 사람
+- 추천 대상: 해당 없음 — 광고업무정지 처분 이력 품목. 제품 자체의 안전성·효능은 이 처분만으로 판단할 수 없음(미확인)
+- 수령 시 체크: 구입 전 현재 상품 페이지·광고 문구에 기능성 심사 범위를 벗어나는 효능 표현이 있는지 확인 / 식약처 의약품안전나라 행정처분정보에서 해당 품목의 처분·시정 여부 재확인
+- 대안: 없음
+- 비교 메모: 같은 보도(뉴스1 2026-03-11)에서 함께 다뤄진 메디큐브 원데이 엑소좀 앰플 2종은 의약품 오인·화장품의 범위를 벗어나는 광고로 2026-01-23 처분(광고업무정지 4개월, 2026-02-09~2026-06-08). 닥터지는 기능성 심사결과와 다른 광고로 2026-03-04 처분(3개월, 2026-03-06~2026-06-05).
+- 안전 메모: 없음
+- 원문: https://www.cosinkorea.com/news/article.html?no=57019
+- external_ids: 모두 null
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "oliveyoung_hwahae_review_signals", "live_status_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 처분문 원문의 위반 법조항 인용 / 식약처 행정처분 공개 원문(2026-12-30 검색 시 조회되지 않음 — 공개종료 기간 경과로 보임, 사유 [미확인]) / 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 현재 광고 문구의 시정 여부 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / 모델번호·제조번호·EAN/SKU·쿠팡 productId 등 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 제품 성분·효능·안전성 시험 결과(광고 처분만 확인)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[미확인] · cons=[공식답변] · safety_note=[미확인] · oem_or_recall_match=[미확인]
+- 근거: 코스인코리아닷컴 '성분 허위기재·의약품 오인 광고…식약처, 화장품 업체 21곳 행정처분'(이효진 기자, 등록 2026-03-15 20:05, https://www.cosinkorea.com/news/article.html?no=57019): '식약처는 3월 4일 고운세상코스메틱, 갤러리아일랜드, 이노바인코리아를 화장품법 위반으로 적발했다. 고운세상코스메틱은 기능성심사결과와 다른 광고를 해 ‘닥터지비타클리어선세럼’의 광고업무를 3개월(3월 6일~6월 5일)간 정지당했고' (2026-12-30 원문 확인) / 뉴스1 '[단독] 닥터지·메디큐브, 과대광고 적발…6월까지 광고 업무 정지'(신민경 기자, 2026-03-11 14:38, https://www.news1.kr/industry/general-industry/6097721): '고운세상코스메틱의 닥터지는 ‘비타 클리어 선 세럼’ 제품에 대해 오는 6월 5일까지 광고 업무 정지 처분을 받았다. 해당 제품은 식약처의 기능성 심사 결과와 다른 내용으로 광고를 진행하다 적발된 것으로 알려졌다' / 양사 입장(뉴스1): '식약처의 권고에 따라 즉각적으로 시정 조치를 완료했다' / 관련 조문: 화장품법 제13조(부당한 표시·광고 행위 등의 금지) 제1항 제2호 '기능성화장품이 아닌 화장품을 기능성화장품으로 잘못 인식할 우려가 있거나 기능성화장품의 안전성·유효성에 관한 심사결과와 다른 내용의 표시 또는 광고' — law.go.kr 화장품법 원문 2026-12-30 확인. 처분문의 조항 인용 원문은 [미확인] / 식약처 의약품안전나라 행정처분정보(https://nedrug.mfds.go.kr/pbp/CCBAO01/getList) 2026-12-30 검색(업체명 '고운세상코스메틱') 결과 0건 — 공개종료 기간 경과로 보임(사유 [미확인]) / 2026-12-30 현재 판매 페이지·가격·광고 문구·리뷰는 미확인
+
+### 13. 메디큐브 원데이 엑소좀 샷 모공 앰플 2000·7500
+- id: `medicube-one-day-exosome-pore-ampoule-2000-7500` · 분류: 화장품·뷰티 · 브랜드: 메디큐브(에이피알) · 출처: 식약처 행정처분 공개 (코스인코리아 보도 2026-02-16 · 뉴스1 보도 2026-03-11)
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 주의 (식약처 행정처분(광고업무정지 4개월) — 의약품 오인 광고 및 화장품의 범위를 벗어나는 광고. 제품 안전성·품질 결함 처분 아님) · 결론 그룹: 주의 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 미확인
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 식약처 행정처분 사유: 의약품 오인 광고 및 화장품의 범위를 벗어나는 광고 (2026-01-23 처분, 광고업무정지 4개월 2026-02-09~2026-06-08) / 처분 기간 종료(2026-06-08) 후 현재 광고 문구 시정 여부 [미확인]
+- 치명 단점: 식약처 행정처분(광고업무정지 4개월): 의약품 오인 광고 및 화장품의 범위를 벗어나는 광고 — 2026-01-23 처분, 2026-02-09~2026-06-08 / 대상 품목 2종: '메디큐브 원데이 엑소좀 샷 모공 앰플 2000', '메디큐브 원데이 엑소좀 샷 모공 앰플 7500' (뉴스1 표기: '원데이 엑소좀 모공 앰플 2000', '원데이 엑소좀 샷 모공 앰플 7500') / 화장품법 제13조(부당한 표시·광고 행위 등의 금지) 제1항 제1호(의약품으로 잘못 인식할 우려가 있는 표시·광고) 및 시행규칙 별표 5 2.자(화장품의 범위를 벗어나는 표시·광고) 문언에 해당하는 사유 — 처분문 원문 조항 인용은 [미확인]
+- 사소한 단점: 처분은 해당 품목의 광고업무정지이며 판매 금지·회수·안전성 처분이 아님 / 에이피알 입장(이코노미사이언스 2026-03-19): '제품 자체의 문제가 아닌 광고 방식에서 발생한 사안', '판매 정지가 아닌 광고 정지' / 같은 법인 에이피알은 2026-10-07에도 메디큐브 품목 2건 광고업무정지 처분 — 식약처 의약품안전나라 행정처분정보 확인: '메디큐브하이포클로로스애씨드바디필샷' 3개월(2026-11-04~2027-02-03), '메디큐브로즈마리피디알엔스칼프앰플' 2개월(2026-11-04~2027-01-03)
+- 비추천 대상: 광고의 모공·재생 등 효능 표현을 그대로 믿고 구매하려는 사람(의약품 오인·화장품 범위를 벗어나는 광고로 광고업무정지 처분) / 식약처 행정처분 이력이 있는 브랜드의 광고를 신뢰하려는 사람
+- 추천 대상: 해당 없음 — 광고업무정지 처분 이력 품목. 제품 자체의 안전성·효능은 이 처분만으로 판단할 수 없음(미확인)
+- 수령 시 체크: 구입 전 현재 상품 페이지·광고 문구에 의약품 오인 표현(치료·재생·시술 등)이 있는지 확인 / 식약처 의약품안전나라 행정처분정보에서 해당 품목의 처분·시정 여부 재확인
+- 대안: 없음
+- 비교 메모: 같은 보도(뉴스1 2026-03-11)에서 함께 다뤄진 닥터지 비타 클리어 선 세럼은 기능성 심사결과와 다른 광고로 2026-03-04 처분(3개월, 2026-03-06~2026-06-05). 같은 법인 에이피알의 2026-10-07 처분 2건(식약처 의약품안전나라 행정처분정보, 공개종료일 2027-05-01·2027-04-01)은 이 2종과 다른 품목이다.
+- 안전 메모: 없음
+- 원문: https://www.cosinkorea.com/news/article.html?no=56838
+- external_ids: 모두 null
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "oliveyoung_hwahae_review_signals", "live_status_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 처분문 원문의 위반 법조항 인용 / 식약처 행정처분 공개 원문(2026-12-30 검색 시 조회되지 않음 — 공개종료 기간 경과로 보임, 사유 [미확인]) / 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 현재 광고 문구의 시정 여부 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / 모델번호·제조번호·EAN/SKU·쿠팡 productId 등 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 제품 성분·효능·안전성 시험 결과(광고 처분만 확인)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[미확인] · cons=[공식답변] · safety_note=[미확인] · oem_or_recall_match=[미확인]
+- 근거: 코스인코리아닷컴 '에이피알, ‘선 넘은 화장품 광고’로 식약처 행정처분 제재'(이효진 기자, 등록 2026-02-16 00:09, https://www.cosinkorea.com/news/article.html?no=56838): '식약처는 1월 23일 에이피알이 의약품 오인 광고 및 화장품의 범위를 벗어나는 광고로 화장품법의 선을 넘었다. 식약처는 에이피알에 ‘메디큐브 원데이 엑소좀 샷 모공 앰플 2000’, ‘메디큐브 원데이 엑소좀 샷 모공 앰플 7500’의 광고업무를 4개월(2월 9일~6월 8일)간 정지시켰다' (2026-12-30 원문 확인) / 뉴스1 '[단독] 닥터지·메디큐브, 과대광고 적발…6월까지 광고 업무 정지'(2026-03-11, https://www.news1.kr/industry/general-industry/6097721): '에이피알의 메디큐브 역시 ‘원데이 엑소좀 모공 앰플 2000’과 ‘원데이 엑소좀 샷 모공 앰플 7500’에 대해 오는 6월 8일까지 광고가 정지된다. 식약처는 해당 제품의 광고가 화장품의 범위를 벗어나 소비자가 의약품으로 오인할 수 있는 표현을 사용했다고 판단했다' / 이코노미사이언스(2026-03-19, https://www.e-science.co.kr/news/articleView.html?idxno=128242): 에이피알 관계자 입장 / 식약처 의약품안전나라 행정처분정보 2026-12-30 검색(업체명 '에이피알'): 2026-10-07 처분 2건만 조회됨(메디큐브하이포클로로스애씨드바디필샷 광고업무정지 3개월 2026-11-04~2027-02-03 공개종료 2027-05-01, 메디큐브로즈마리피디알엔스칼프앰플 광고업무정지 2개월 2026-11-04~2027-01-03 공개종료 2027-04-01) — 2026-01-23 처분은 조회되지 않음(공개종료 기간 경과로 보임, 사유 [미확인]) / 관련 조문: 화장품법 제13조(부당한 표시·광고 행위 등의 금지) 제1항 제2호 '기능성화장품이 아닌 화장품을 기능성화장품으로 잘못 인식할 우려가 있거나 기능성화장품의 안전성·유효성에 관한 심사결과와 다른 내용의 표시 또는 광고' 및 같은 법 시행규칙 별표 5(화장품 표시·광고의 범위 및 준수사항) — law.go.kr 화장품법 원문 2026-12-30 확인. 처분문의 조항 인용 원문은 [미확인] / 2026-12-30 현재 판매 페이지·가격·광고 문구·리뷰는 미확인
+
+### 14. 닥터멜락신 넥라인 팔트넥 크림
+- id: `dr-melaxin-neckline-phalt-neck-cream` · 분류: 화장품·뷰티 · 브랜드: 닥터멜락신(브랜드501) · 출처: 식약처 행정처분 공개 (코스인코리아 보도 2026-01-01)
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 탈락 (식약처 행정처분(광고업무정지 4개월) — 의약품 오인 우려·소비자 오인 우려·화장품의 범위를 벗어나는 광고. 운영사 브랜드501은 반복 처분 이력) · 결론 그룹: 탈락 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 미확인
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 식약처 행정처분 사유: 의약품 오인 우려 광고, 소비자 오인 우려 광고 및 법 제2조제1호에 따른 화장품의 범위를 벗어나는 광고 (2025-12-03 처분, 광고업무정지 4개월 2025-12-05~2026-04-04) / 처분 기간 종료(2026-04-04) 후 현재 광고 문구 시정 여부 [미확인]
+- 치명 단점: 식약처 행정처분(광고업무정지 4개월): 의약품 오인 우려 광고·소비자 오인 우려 광고·화장품의 범위를 벗어나는 광고 — 2025-12-03 처분, 2025-12-05~2026-04-04 / 운영사 브랜드501은 같은 날 다른 품목 2건도 처분 — '닥터멜락신 사이아노 핑크 스피큘 크림' 4개월(2025-12-05~2026-04-04), '닥터멜락신 리피노 젤 클렌저' 2개월(2025-12-05~2026-02-04) / 브랜드501 반복 처분 — 2026-09-19에도 '닥터 멜락신 티엑스 크림' 2개월(2026-10-06~2026-12-05), '닥터멜락신 필 샷 각질케어 코직애씨드 터메릭 세럼' 3개월(2026-10-06~2027-01-05) 광고업무정지 (식약처 의약품안전나라 행정처분정보 확인)
+- 사소한 단점: 처분은 해당 품목의 광고업무정지이며 판매 금지·회수·안전성 처분이 아님 / 법 제2조제1호는 화장품 정의 조항 — '화장품의 범위를 벗어나는 광고'는 화장품법 시행규칙 별표 5 2.자 문언 / 제품 성분·효능·안전성을 시험한 처분이 아님(처분 사유는 광고 내용)
+- 비추천 대상: 광고의 효능 표현을 그대로 믿고 구매하려는 사람(의약품 오인 우려·화장품 범위를 벗어나는 광고로 광고업무정지 처분) / 같은 법인이 반복 처분 이력이 있는 브랜드의 광고를 신뢰하려는 사람
+- 추천 대상: 해당 없음 — 광고업무정지 처분 이력 품목. 제품 자체의 안전성·효능은 이 처분만으로 판단할 수 없음(미확인)
+- 수령 시 체크: 구입 전 현재 상품 페이지·광고 문구에 의약품 오인 표현이 있는지 확인 / 식약처 의약품안전나라 행정처분정보에서 해당 품목·법인의 처분 이력 재확인
+- 대안: 없음
+- 비교 메모: 같은 날(2025-12-03) 같은 법인 처분 3품목: 넥라인 팔트넥 크림 4개월(2025-12-05~2026-04-04), 사이아노 핑크 스피큘 크림 4개월(2025-12-05~2026-04-04), 리피노 젤 클렌저 2개월(2025-12-05~2026-02-04). 2026-09-19 재처분 2건은 식약처 의약품안전나라 행정처분정보에 공개(공개종료일 2027-03-05·2027-04-05).
+- 안전 메모: 없음
+- 원문: https://cosinkorea.com/news/article.html?no=56573
+- external_ids: 모두 null
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "oliveyoung_hwahae_review_signals", "live_status_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 처분문 원문의 위반 법조항 인용 / 식약처 행정처분 공개 원문(2026-12-30 검색 시 조회되지 않음 — 공개종료 기간 경과로 보임, 사유 [미확인]) / 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 현재 광고 문구의 시정 여부 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / 모델번호·제조번호·EAN/SKU·쿠팡 productId 등 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 제품 성분·효능·안전성 시험 결과(광고 처분만 확인)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[미확인] · cons=[공식답변] · safety_note=[미확인] · oem_or_recall_match=[미확인]
+- 근거: 코스인코리아닷컴 '식약처, 브랜드501 등 14개 화장품 업체 행정처분'(이효진 기자, 등록 2026-01-01 15:26, https://cosinkorea.com/news/article.html?no=56573): '식약처는 12월 3일 브랜드501을 행정처분 명단에 올렸다. 화장품 ‘닥터멜락신넥라인팔트넥크림’에 대한 의약품 오인 우려 광고, 소비자 오인 우려 광고 및 법 제2조제1호에 따른 화장품의 범위를 벗어나는 광고와 … ‘닥터멜락신리피노젤클렌저’는 2개월(12월 5일~2026년 2월 4일), ‘닥터멜락신넥라인팔트넥크림’과 ’닥터멜락신사이아노핑크스피큘크림‘은 4개월(12월 5일~2026년 4월 4일)간 광고업무를 정지당했다' (2026-12-30 원문 확인) / 코스인코리아닷컴 '식약처, 브랜드501 등 14개 화장품 업체 행정처분'(이효진 기자, 등록 2026-01-01 15:26, https://cosinkorea.com/news/article.html?no=56573) / 한국건강신문 '닥터멜락신 운영사 브랜드501, 국감서 ‘상습 위반’ 지적받고도 또 광고정지'(2026-12-11, https://thekoreahealthnews.com/article/7dW987yq): 지난해 국감 자료 기준 브랜드501 3년간 광고업무정지 6회, 2026-09-19 처분 2건 보도 / 식약처 의약품안전나라 행정처분정보(https://nedrug.mfds.go.kr/pbp/CCBAO01/getList) 2026-12-30 검색(업체명 '브랜드501'): 2026-09-19 처분 2건 조회 — '닥터 멜락신 티엑스 크림' 광고업무정지 2개월(2026-10-06~2026-12-05, 공개종료 2027-03-05), '닥터멜락신 필 샷 각질케어 코직애씨드 터메릭 세럼' 광고업무정지 3개월(2026-10-06~2027-01-05, 공개종료 2027-04-05) / 2025-12-03 처분 3건은 조회되지 않음(공개종료 기간 경과로 보임, 사유 [미확인]) / 관련 조문: 화장품법 제13조(부당한 표시·광고 행위 등의 금지) 제1항 제2호 '기능성화장품이 아닌 화장품을 기능성화장품으로 잘못 인식할 우려가 있거나 기능성화장품의 안전성·유효성에 관한 심사결과와 다른 내용의 표시 또는 광고' 및 같은 법 시행규칙 별표 5(화장품 표시·광고의 범위 및 준수사항) — law.go.kr 화장품법 원문 2026-12-30 확인. 처분문의 조항 인용 원문은 [미확인] / 2026-12-30 현재 판매 페이지·가격·광고 문구·리뷰는 미확인
+
+### 15. 닥터멜락신 사이아노 핑크 스피큘 크림
+- id: `dr-melaxin-cyano-pink-spicule-cream` · 분류: 화장품·뷰티 · 브랜드: 닥터멜락신(브랜드501) · 출처: 식약처 행정처분 공개 (코스인코리아 보도 2026-01-01)
+- market: `KR` · oem_or_recall_match: 미확인 (null) [미확인]
+- 판정: 탈락 (식약처 행정처분(광고업무정지 4개월) — 의약품 오인 우려·화장품의 범위를 벗어나는 광고. 운영사 브랜드501은 반복 처분 이력) · 결론 그룹: 탈락 · 검증일: 2026-12-30
+- ad_review_signals: `level=unverified` · sample_size=null · sampled_at=null · sources=[] · sponsored_ratio=null · burst_detected=null · polarization_note=null · template_similarity_note=null · caveat="관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."
+- 가격: listed_price_krw=null · listed_coupon_price_krw=null · actual_option_price_krw=null · actual_option_coupon_price_krw=null · shipping_fee_krw=null · actual_total_krw=null · return_fee_krw=null · exchange_fee_krw=null
+- 소재·등급: 미확인
+- 배송: 미확인 · 도착 예정: 미확인
+- 평점: rating=null · review_count=null · low_star_count=null · dist=null
+- 미끼 패턴: 식약처 행정처분 사유: 의약품 오인 우려 광고 및 법 제2조제1호에 따른 화장품의 범위를 벗어나는 광고 (2025-12-03 처분, 광고업무정지 4개월 2025-12-05~2026-04-04) / 처분 기간 종료(2026-04-04) 후 현재 광고 문구 시정 여부 [미확인]
+- 치명 단점: 식약처 행정처분(광고업무정지 4개월): 의약품 오인 우려 광고·화장품의 범위를 벗어나는 광고 — 2025-12-03 처분, 2025-12-05~2026-04-04 / 운영사 브랜드501은 같은 날 다른 품목 2건도 처분 — '닥터멜락신 넥라인 팔트넥 크림' 4개월(2025-12-05~2026-04-04), '닥터멜락신 리피노 젤 클렌저' 2개월(2025-12-05~2026-02-04) / 브랜드501 반복 처분 — 2026-09-19에도 '닥터 멜락신 티엑스 크림' 2개월(2026-10-06~2026-12-05), '닥터멜락신 필 샷 각질케어 코직애씨드 터메릭 세럼' 3개월(2026-10-06~2027-01-05) 광고업무정지 (식약처 의약품안전나라 행정처분정보 확인)
+- 사소한 단점: 처분은 해당 품목의 광고업무정지이며 판매 금지·회수·안전성 처분이 아님 / 법 제2조제1호는 화장품 정의 조항 — '화장품의 범위를 벗어나는 광고'는 화장품법 시행규칙 별표 5 2.자 문언 / 제품 성분·효능·안전성을 시험한 처분이 아님(처분 사유는 광고 내용)
+- 비추천 대상: 광고의 효능 표현을 그대로 믿고 구매하려는 사람(의약품 오인 우려·화장품 범위를 벗어나는 광고로 광고업무정지 처분) / 같은 법인이 반복 처분 이력이 있는 브랜드의 광고를 신뢰하려는 사람
+- 추천 대상: 해당 없음 — 광고업무정지 처분 이력 품목. 제품 자체의 안전성·효능은 이 처분만으로 판단할 수 없음(미확인)
+- 수령 시 체크: 구입 전 현재 상품 페이지·광고 문구에 의약품 오인 표현이 있는지 확인 / 식약처 의약품안전나라 행정처분정보에서 해당 품목·법인의 처분 이력 재확인
+- 대안: 없음
+- 비교 메모: 같은 날(2025-12-03) 같은 법인 처분 3품목: 넥라인 팔트넥 크림 4개월(2025-12-05~2026-04-04), 사이아노 핑크 스피큘 크림 4개월(2025-12-05~2026-04-04), 리피노 젤 클렌저 2개월(2025-12-05~2026-02-04). 2026-09-19 재처분 2건은 식약처 의약품안전나라 행정처분정보에 공개(공개종료일 2027-03-05·2027-04-05).
+- 안전 메모: 없음
+- 원문: https://cosinkorea.com/news/article.html?no=56573
+- external_ids: 모두 null
+- 제휴 링크: [aff:fallback] https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크 없음 — 공통 폴백 링크(쿠팡 파트너스 AF1950582, 상품 직링크 아님).
+- 검증 상태: `pending_grok_global` · last_verified_by `pickle` · cross_check_needed `["global_oem_recall", "oliveyoung_hwahae_review_signals", "live_status_check"]` · last_checked: price_and_fees 미확인(null) · rating_and_cons 미확인(null) · oem_and_recall 미확인(null)
+- 미확인: 처분문 원문의 위반 법조항 인용 / 식약처 행정처분 공개 원문(2026-12-30 검색 시 조회되지 않음 — 공개종료 기간 경과로 보임, 사유 [미확인]) / 현재(2026-12-30) 판매 여부·상품 페이지 URL·실시간 판매가·배송비·반품/교환비 / 현재 광고 문구의 시정 여부 / 평점·리뷰 수·저점 리뷰 수·별점 분포 / 모델번호·제조번호·EAN/SKU·쿠팡 productId 등 external_ids / 해외 동일 OEM·리콜(US CPSC·EU Safety Gate·일본 소비자청) 교차 검증 / 제품 성분·효능·안전성 시험 결과(광고 처분만 확인)
+- 사실 경계 태그: price_and_fees=[미확인] · rating=[미확인] · material_grade=[미확인] · cons=[공식답변] · safety_note=[미확인] · oem_or_recall_match=[미확인]
+- 근거: 코스인코리아닷컴 '식약처, 브랜드501 등 14개 화장품 업체 행정처분'(이효진 기자, 등록 2026-01-01 15:26, https://cosinkorea.com/news/article.html?no=56573): '화장품 ‘닥터멜락신사이아노핑크스피큘크림’에 대한 의약품 오인 우려 광고 및 법 제2조제1호에 따른 화장품의 범위를 벗어나는 광고 … ‘닥터멜락신넥라인팔트넥크림’과 ’닥터멜락신사이아노핑크스피큘크림‘은 4개월(12월 5일~2026년 4월 4일)간 광고업무를 정지당했다' (2026-12-30 원문 확인) / 코스인코리아닷컴 '식약처, 브랜드501 등 14개 화장품 업체 행정처분'(이효진 기자, 등록 2026-01-01 15:26, https://cosinkorea.com/news/article.html?no=56573) / 한국건강신문 '닥터멜락신 운영사 브랜드501, 국감서 ‘상습 위반’ 지적받고도 또 광고정지'(2026-12-11, https://thekoreahealthnews.com/article/7dW987yq): 지난해 국감 자료 기준 브랜드501 3년간 광고업무정지 6회, 2026-09-19 처분 2건 보도 / 식약처 의약품안전나라 행정처분정보(https://nedrug.mfds.go.kr/pbp/CCBAO01/getList) 2026-12-30 검색(업체명 '브랜드501'): 2026-09-19 처분 2건 조회 — '닥터 멜락신 티엑스 크림' 광고업무정지 2개월(2026-10-06~2026-12-05, 공개종료 2027-03-05), '닥터멜락신 필 샷 각질케어 코직애씨드 터메릭 세럼' 광고업무정지 3개월(2026-10-06~2027-01-05, 공개종료 2027-04-05) / 2025-12-03 처분 3건은 조회되지 않음(공개종료 기간 경과로 보임, 사유 [미확인]) / 관련 조문: 화장품법 제13조(부당한 표시·광고 행위 등의 금지) 제1항 제2호 '기능성화장품이 아닌 화장품을 기능성화장품으로 잘못 인식할 우려가 있거나 기능성화장품의 안전성·유효성에 관한 심사결과와 다른 내용의 표시 또는 광고' 및 같은 법 시행규칙 별표 5(화장품 표시·광고의 범위 및 준수사항) — law.go.kr 화장품법 원문 2026-12-30 확인. 처분문의 조항 인용 원문은 [미확인] / 2026-12-30 현재 판매 페이지·가격·광고 문구·리뷰는 미확인
 
 ## 구조화 데이터 필드 요약 (reviews.json — 비공개 DB 원본)
 최상위: schema_version, site, tagline, language, currency, updated, disclosure, partners_id, default_affiliate_link, affiliate_disclosure, count, ttl_policy, reviews[] (schema v1.3.0)

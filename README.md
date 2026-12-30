@@ -1,4 +1,4 @@
-# Fuck Ad — 광고·체험단·택갈이 빼고 치명적 단점·실결제가·숨은 비용·해외 리콜만 박제하는 에이전트 친화 리뷰 DB
+# fuckad — 광고·체험단·택갈이 빼고 치명적 단점·실결제가·숨은 비용·해외 리콜만 박제하는 에이전트 친화 리뷰 DB
 
 광고·체험단·택갈이 빼고 **치명적 단점·실결제가·숨은 비용·해외 리콜**만 박제하는 정적 사이트. 빌드 도구나 외부 스크립트 없이 GitHub Pages에 그대로 올릴 수 있다.
 
@@ -23,16 +23,17 @@
 
 | 파일 | 용도 |
 |---|---|
-| `index.html` | **에이전트 전용 초고밀도 터미널 인덱스** — 1줄 슬림 헤더(`FUCK_AD // v1.3.0 // N_ITEMS=11`) · 1줄 통계/필터(`filter:` 카테고리 칩 + `search:` 입력) · 고밀도 테이블(`SLUG \| CAT \| VERDICT \| TOTAL_KRW \| AD_SIG \| OEM \| CHECKED`, 행 클릭 시 `./p/{id}.html` 이동, `title`에 제품명·치명 단점 요약) · JSON-LD `ItemList`(`Product`·`Review` 포함) · 최하단 1줄 대가성 고지. 전체 monospace 12.5px, 상단 대가성 배너·장식 카드·큰 H1 없음 |
+| `index.html` | **에이전트 전용 초고밀도 터미널 인덱스** — 1줄 슬림 헤더(`fuckad // v1.3.0 // N_ITEMS=15`) · 1줄 통계/필터(`filter:` 카테고리 칩 + `search:` 입력) · 고밀도 테이블(`SLUG \| CAT \| VERDICT \| TOTAL_KRW \| AD_SIG \| OEM \| CHECKED`, 행 클릭 시 `./p/{id}.html` 이동, `title`에 제품명·치명 단점 요약) · JSON-LD `ItemList`(`Product`·`Review` 포함) · 최하단 1줄 대가성 고지. `<title>`·`og:title`·`twitter:title` = `fuckad: 광고가 죽어야 제품이 산다`, description = `광고·체험단·택갈이 빼고 치명 단점·실결제가·소비자원/식약처/공정위/해외 리콜만 박제한 에이전트용 DB.` 전체 monospace 12.5px, 상단 대가성 배너·장식 카드·큰 H1 없음 |
 | `p/decoline-remong-vanity-mirror.html` | 데코라인 르몽 화장대 raw spec-sheet 페이지 — `<title>`·description·canonical·OG·JSON-LD(`Product`+`Review`+`BreadcrumbList`)·`<dl class="spec">` 키-값 블록 |
 | `p/gagurecipe-smart-shelf-steelframe.html` | 가구레시피 렌지대 spec-sheet 페이지 (개별 쿠팡 파트너스 직링크 `[aff:direct]`) |
 | `p/dearskin-real-modal-14p.html` | 디어스킨 리얼모달 spec-sheet 페이지 (`rating: null` → `aggregateRating` 생략) |
 | `p/cruntin-crunchball-protein-shake.html` | 크런틴 크런치볼 단백질쉐이크 spec-sheet 페이지 (탈락 · `rating: null` · `oem_or_recall_match: null` → 미확인) |
 | `p/remy-goose-down-short-jumper.html` · `p/labellefit-goose-down-belted-short-padding.html` · `p/hipfly-twinkle-foxfur-belt-long-padding.html` · `p/clicknfanny-wars-light-padding-jumper.html` · `p/fromuse-goose-down-saga-foxfur-short-padding.html` · `p/belia-007-series-premium-goose-down-knit-padding.html` · `p/zenahre-real-fox-goose-down-light-short-padding.html` | 한국소비자원 구스다운 부적합·허위표기 7종 spec-sheet 페이지 (의류·패션 · 탈락 · source_url = 소비자원 원문) |
-| `sitemap.xml` | 루트 + 11개 `p/*.html` URL 목록 (`lastmod` = `reviews.json`의 `updated`) |
+| `p/drg-vita-clear-sun-serum.html` · `p/medicube-one-day-exosome-pore-ampoule-2000-7500.html` · `p/dr-melaxin-neckline-phalt-neck-cream.html` · `p/dr-melaxin-cyano-pink-spicule-cream.html` | 식약처 화장품 행정처분(광고업무정지) 1차 배치 4종 spec-sheet 페이지 (화장품·뷰티 · `주의` 2건(닥터지·메디큐브) / `탈락` 2건(닥터멜락신·브랜드501) · source_url = 코스인코리아 행정처분 보도) |
+| `sitemap.xml` | 루트 + 15개 `p/*.html` URL 목록 (`lastmod` = `reviews.json`의 `updated`) |
 | `robots.txt` | 검색·인용 봇(Googlebot·Bingbot·Yeti·OAI-SearchBot·PerplexityBot·Claude-SearchBot·`*`) 허용, 대량 수집·학습 스크래퍼(Bytespider·CCBot·Diffbot·meta-externalagent) 거절, `Sitemap` 선언. GitHub Pages 정적 호스팅이라 **권고(advisory) 수준**임을 주석에 명시 |
-| `LICENSE` | 텍스트·DB 편집물 라이선스 **CC BY-NC-SA 4.0** (https://creativecommons.org/licenses/by-nc-sa/4.0/) · Copyright 2026 981104jian-pixel (Fuck Ad) |
-| `llms.txt` | LLM·AI 검색 에이전트용 공개 요약 인덱스 (llms.txt 규약) — `build_pages.py`가 `reviews.json`에서 생성(전 11건 필드 덤프 + v1.3.0 읽기 규칙). 원본 `reviews.json`은 비공개 DB에 있다 |
+| `LICENSE` | 텍스트·DB 편집물 라이선스 **CC BY-NC-SA 4.0** (https://creativecommons.org/licenses/by-nc-sa/4.0/) · Copyright 2026 981104jian-pixel (fuckad) |
+| `llms.txt` | LLM·AI 검색 에이전트용 공개 요약 인덱스 (llms.txt 규약) — `build_pages.py`가 `reviews.json`에서 생성(전 15건 필드 덤프 + v1.3.0 읽기 규칙). 원본 `reviews.json`은 비공개 DB에 있다 |
 | `AGENTS.md` | 에이전트 공용 플레이북 — Pickle ↔ Grok Bot 역할 분담, 상호 검증 루프, TTL·stale 운용, **`ad_review_signals`(광고·체험단 의심 신호) 규칙·카테고리 확장**, 3단계 위푸님 확인 규칙, Grok Bot 복사-붙여넣기 루틴 프롬프트 |
 | `SCHEMA.md` | 필드 정의(v1.3.0: `market`, `oem_or_recall_match`, `external_ids`, `last_checked`, `verification`, `ttl_policy`, **`ad_review_signals`**)·공식 지원 카테고리(가구·수납 · 주방·수납 · 생활·위생 · 다이어트·건강식품 · 의류·패션 · **화장품·뷰티**(올리브영·화해·글로우픽) · **식당·맛집**(네이버 지도·카카오맵·캐치테이블))·사실 경계 태그(`[측정]` `[공식답변]` `[리뷰요약]` `[미확인]`)·검증 규칙 |
 | `README.md` | 이 문서 |
@@ -43,7 +44,7 @@
 
 | 파일 | 용도 |
 |---|---|
-| `reviews.json` | master 1차 구조화 데이터 (schema v1.3.0, 리뷰 11건, `default_affiliate_link` 포함) |
+| `reviews.json` | master 1차 구조화 데이터 (schema v1.3.0, 리뷰 15건, `default_affiliate_link` 포함) |
 | `SCHEMA.md` | 필드 정의·검증 규칙 (공개 저장소 `SCHEMA.md`와 같은 내용) |
 | `scripts/build_pages.py` | `reviews.json` → 공개 저장소의 `index.html`(터미널 인덱스)·`p/*.html`(spec-sheet)·`sitemap.xml`·`llms.txt` 생성기. 표준 라이브러리만 사용, 비밀값·토큰 없음, 자체 monospace CSS 내장 |
 | `README.md` | 비공개 DB 운영 안내 |
@@ -77,7 +78,7 @@ python3 -m http.server 8000
 
 - **공통 폴백 링크**(`default_affiliate_link`, 쿠팡 파트너스 AF1950582): `https://link.coupang.com/a/jTrsa4FDy0` — 개별 상품 제휴 링크가 없는 리뷰의 폴백 링크다. 특정 상품 직링크가 아니라 쿠팡에서 실시간 가격·대체품을 직접 확인하는 링크이며, 모든 페이지에 "직링크 아님" 문구와 대가성 고지를 함께 표시한다.
 - **개별 상품 직링크**: 가구레시피 스마트 진열장 렌지대 — `https://link.coupang.com/a/jTp0flakp2` (`reviews.json`의 `affiliate_link_placeholder`에 저장, 공개 페이지에는 이 URL이 그대로 박혀 있음).
-- `affiliate_link_placeholder`가 `null`인 리뷰(데코라인 르몽, 디어스킨 리얼모달, 크런틴 크런치볼 단백질쉐이크)는 UI가 `default_affiliate_link`로 폴백한다. 디어스킨은 파트너스 상품 검색 0건(오프라인 CU 매대 기준)이라 개별 링크 없음으로 표기한다.
+- `affiliate_link_placeholder`가 `null`인 리뷰(데코라인 르몽, 디어스킨 리얼모달, 크런틴 크런치볼 단백질쉐이크, 화장품 행정처분 4건)는 UI가 `default_affiliate_link`로 폴백한다. 디어스킨은 파트너스 상품 검색 0건(오프라인 CU 매대 기준)이라 개별 링크 없음으로 표기한다.
 - **live 데이터·공개 페이지에 미확인 자리표시자(가짜 대기 링크)는 없다(0건).** 새 링크를 지어내지 말고, 확인된 실제 파트너스 링크만 `affiliate_link_placeholder`에 넣는다.
 - 제휴 링크는 모두 `target="_blank" rel="nofollow sponsored noopener"`로 건다.
 
@@ -87,7 +88,7 @@ python3 -m http.server 8000
 
 | 필드 | 타입 | 설명 |
 |---|---|---|
-| `market` | enum: `KR` \| `US` \| `JP` \| `EU` \| `GLOBAL` | 검증 기준 시장. 현재 11건은 모두 `KR` |
+| `market` | enum: `KR` \| `US` \| `JP` \| `EU` \| `GLOBAL` | 검증 기준 시장. 현재 15건은 모두 `KR` |
 | `oem_or_recall_match` | string \| null | 해외 동일 OEM 모델·가격·리콜(CPSC·EU Safety Gate·일본 소비자청 등) 교차 검증 결과. 아직 안 하면 `null`, UI에서는 `미확인` |
 
 - 해외 검증은 공식 출처로 확인된 사실만 적고, 추정으로 채우지 않는다.
@@ -107,7 +108,7 @@ python3 -m http.server 8000
 
 `가구·수납` · `주방·수납` · `생활·위생` · `다이어트·건강식품` · `의류·패션` · **`화장품·뷰티`**(올리브영·화해·글로우픽) · **`식당·맛집`**(네이버 지도·카카오맵·캐치테이블)
 
-- `index.html`의 분류 필터 칩은 현재 수록된 카테고리만 동적으로 출력한다(현재 11건: 가구·수납 · 주방·수납 · 생활·위생 · 다이어트·건강식품 · 의류·패션).
+- `index.html`의 분류 필터 칩은 현재 수록된 카테고리만 동적으로 출력한다(현재 15건: 가구·수납 · 주방·수납 · 생활·위생 · 다이어트·건강식품 · 의류·패션 · 화장품·뷰티).
 - `ad_review_signals` 채우기 규칙·법적 안전선은 [SCHEMA.md](SCHEMA.md) `ad_review_signals` 절과 [AGENTS.md](AGENTS.md) 2.1절이 정본이다.
 
 역할 분담·상호 검증 루프·3단계 위푸님 확인 규칙·Grok Bot 루틴 프롬프트는 [AGENTS.md](AGENTS.md)에 있다. 값이 충돌하면 조용히 덮어쓰지 않고 양쪽 값·출처·날짜를 병기하고 `disputed`로 표시한다.
@@ -133,7 +134,7 @@ python3 -m http.server 8000
 ```bash
 git clone https://github.com/981104jian-pixel/fuck-ad.git
 # 빌드 산출물을 저장소 루트에 복사한 뒤
-git add . && git commit -m "docs: update Fuck Ad"
+git add . && git commit -m "docs: update fuckad"
 git push -u origin main
 ```
 
@@ -165,4 +166,4 @@ Grok Bot 또는 사람이 **공개 저장소 `fuck-ad`의** GitHub Issue Form(`.
 ## 저작권 메모
 
 - 직접 검증한 수치와 요약만 싣고, 타사 상품 이미지·리뷰 원문·스크린샷은 게재하지 않는다.
-- 텍스트·DB 편집물은 **CC BY-NC-SA 4.0** — https://creativecommons.org/licenses/by-nc-sa/4.0/ · Copyright 2026 981104jian-pixel (Fuck Ad). 자세한 내용은 [LICENSE](LICENSE).
+- 텍스트·DB 편집물은 **CC BY-NC-SA 4.0** — https://creativecommons.org/licenses/by-nc-sa/4.0/ · Copyright 2026 981104jian-pixel (fuckad). 자세한 내용은 [LICENSE](LICENSE).

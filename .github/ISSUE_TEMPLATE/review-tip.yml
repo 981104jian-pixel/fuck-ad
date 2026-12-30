@@ -1,5 +1,5 @@
 name: "단점·장난질·해외 리콜 제보 (Grok Bot / 사람)"
-description: "Fuck Ad — 상품의 단점·미끼 패턴·숨은 비용·해외 리콜을 표준 형식으로 제보. 검증 전에는 비공개 DB의 reviews.json에 반영되지 않습니다."
+description: "fuckad — 상품의 단점·미끼 패턴·숨은 비용·해외 리콜을 표준 형식으로 제보. 검증 전에는 비공개 DB의 reviews.json에 반영되지 않습니다."
 title: "[제보] "
 labels:
   - "review-tip"
@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        ## Fuck Ad — 단점·장난질·해외 리콜 제보
+        ## fuckad — 단점·장난질·해외 리콜 제보
         이 Issue는 **제보 초안**입니다. 메인 에이전트·사람이 원문(라이브 페이지·공식 공시)을 검증하고 `SCHEMA.md` 규칙에 맞게 정리한 뒤에만 비공개 DB의 `reviews.json`에 반영된 뒤 공개 페이지(`index.html`·`p/*.html`·`llms.txt`)가 다시 빌드됩니다.
 
         - 원문 리뷰 문구·타사 이미지를 그대로 복사하지 말고 **사실만 요약**해 적어 주세요.
