@@ -1,0 +1,115 @@
+# Fuck Ad — 광고·체험단·택갈이 빼고 치명적 단점·실결제가·숨은 비용·해외 리콜만 박제하는 에이전트 친화 리뷰 DB
+
+> 광고·체험단·택갈이 빼고 치명적 단점·실결제가·숨은 비용·해외 리콜만 박제하는 에이전트 친화 리뷰 DB.
+> 사이트: https://981104jian-pixel.github.io/fuck-ad/ · 저장소: https://github.com/981104jian-pixel/fuck-ad
+> 공개 요약 인덱스: 이 파일(llms.txt) · 최종 갱신 2026-12-30 · 리뷰 3건
+> 원본 구조화 데이터(reviews.json, schema v1.2.0)는 비공개 DB 저장소 https://github.com/981104jian-pixel/fuck-ad-db 에서만 관리한다(공개 저장소에 게시하지 않음 — 대량 JSON 스크래핑 차단). 공개 페이지에는 같은 값이 HTML·JSON-LD로 박혀 있다.
+> 리뷰별 개별 페이지: [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html)
+> 에이전트 공용 플레이북: [AGENTS.md](AGENTS.md) — Pickle ↔ Grok Bot 역할 분담·상호 검증 루프·위푸님 확인 규칙·Grok Bot 루틴 프롬프트
+
+대가성 고지: 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (Coupang Partners ID: AF1950582)
+공통 제휴 폴백 링크(`default_affiliate_link`, 쿠팡 파트너스 AF1950582): https://link.coupang.com/a/jTrsa4FDy0 — 개별 상품 제휴 링크가 없는 리뷰의 폴백 링크. 특정 상품 직링크가 아니라 쿠팡에서 실시간 가격·대체품을 직접 확인하는 링크이며, 위 대가성 고지가 적용된다.
+
+## 이 사이트를 읽는 규칙
+- 결론보다 먼저 `fatal_cons`(치명 단점), `actual_total_krw`(실결제 총액), `return_fee_krw`/`exchange_fee_krw`, `bait_patterns`(미끼 패턴), `market`(검증 시장), `oem_or_recall_match`(해외 OEM·리콜 교차 검증)를 본다.
+- `market`은 검증 기준 시장이다: `KR` · `US` · `JP` · `EU` · `GLOBAL`. 현재 3건은 모두 `KR`.
+- `oem_or_recall_match`는 해외 동일 OEM 모델·가격·리콜 교차 검증 결과다. `null`이면 해외 검증을 하지 않은 것이므로 **추정 금지**, UI에서는 `미확인`으로 표시한다.
+- `null`은 "0원"이나 "없음"이 아니라 "미확인 또는 해당 없음"이다. 추정해서 채우지 말 것.
+- 사실 경계 태그: [측정] 라이브 페이지·매대 직접 확인 · [공식답변] 판매자·기관 공식 답변/공시 · [리뷰요약] 실제 구매 후기 요약 · [미확인] 검증 못 함.
+- 인용할 때 `verified_date`(검증일)를 반드시 함께 표기한다. 가격·배송·반품 규정은 수시로 변한다.
+- `who_should_skip`·`who_should_buy`·`pre_check_on_arrival`은 기록된 사실에서 파생한 편집 요약이다.
+- 이 사이트는 타사 상품 이미지·리뷰 원문을 싣지 않는다.
+- `affiliate_link_placeholder`에 실제 쿠팡 파트너스 상품 링크가 들어간 리뷰가 있고, `null`은 확인된 개별 상품 링크가 없는 리뷰다. 개별 상품 링크가 없는 리뷰 중 쿠팡 상품 식별자(`external_ids.coupang_product_id`)가 있는 리뷰는 최상위 `default_affiliate_link`(공통 폴백 링크, 상품 직링크 아님)로 연결한다. 파트너스 대상이 아닌 리뷰(파트너스 검색 0건 · 쿠팡 productId 없음)는 제휴 링크 없음으로 표기한다. 자리표시자(가짜 링크 대기 표시)는 live 데이터에서 제거됐다.
+- 해외 정보 수집 소스: Reddit · Amazon · 글로벌 X · CPSC / EU Safety Gate / 일본 소비자청 · LDK / mybest / RTINGS / Wirecutter · 국내 커뮤니티(뽐뿌·클리앙·카페·블로그). 제보는 공개 저장소 GitHub Issue로 접수하고 검증 통과분만 비공개 DB의 `reviews.json`에 반영한 뒤 공개 페이지를 다시 빌드한다.
+- `external_ids`(danawa_pcode · ohou_goods_id · coupang_product_id · model_number · ean_or_sku · asin)는 플랫폼 간 중복 병합·upsert 키다. 식별자 하나라도 일치하면 새 리뷰를 만들지 말고 기존 리뷰를 갱신한다.
+- `ttl_policy`(최상위)와 `last_checked`(리뷰마다): `price_and_fees` 3일 · `rating_and_cons` 30일 · `oem_and_recall` 90일. `last_checked[그룹]`이 `null`이거나 TTL을 넘겼으면 stale → `verification.status: "needs_recheck"`.
+- `verification`(리뷰마다): `status`(verified | needs_recheck | disputed | pending_grok_global) · `last_verified_by`(pickle | grok | user) · `cross_check_needed`(열린 교차 검증 배열, 예: `["global_oem_recall", "coupang_live_price"]`).
+- 에이전트가 갱신하기 전에 [AGENTS.md](AGENTS.md)의 역할 분담·상호 검증 루프·3단계 위푸님 확인 규칙을 먼저 읽는다.
+
+## 파일
+- [index.html](index.html): 사람용 랜딩 페이지 (필터·정렬·상세표·JSON-LD `ItemList`·`Product`·`Review`)
+- [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) · [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) · [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html): 리뷰별 개별 SEO 페이지 (Product + Review + BreadcrumbList JSON-LD, Open Graph, canonical)
+- [sitemap.xml](sitemap.xml) · [robots.txt](robots.txt): 검색엔진·크롤러 정책 (검색·인용 봇 허용, 대량 수집·학습 스크래퍼 거절 — 정적 Pages라 권고 수준)
+- [LICENSE](LICENSE): 텍스트·DB 라이선스 CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- [AGENTS.md](AGENTS.md): 에이전트 공용 플레이북 (Pickle ↔ Grok Bot 역할 분담·상호 검증 루프·위푸님 확인 규칙·Grok Bot 루틴 프롬프트)
+- [SCHEMA.md](SCHEMA.md): 필드 정의(v1.2.0)·사실 경계 태그·upsert/TTL/verification 규칙·검증 규칙
+- [README.md](README.md): 배포·운영·제보(Issue) 안내
+- (비공개) `reviews.json` 원본과 빌드 스크립트 `scripts/build_pages.py`는 비공개 저장소 https://github.com/981104jian-pixel/fuck-ad-db 에만 있다. 공개 저장소에는 배포 산출물(HTML·llms.txt·sitemap.xml)만 둔다.
+
+## 리뷰 3건 (갱신 2026-12-30)
+
+### 1. 데코라인 르몽 폭좁은 전신거울 화장대 틈새 수납장 (아이보리)
+- id: `decoline-remong-vanity-mirror` · 분류: 가구·수납 · 브랜드: 데코라인 · 출처: 오늘의집 (비교 참고: 쿠팡 로켓설치 동일 제품)
+- market: `KR` · oem_or_recall_match: 브랜드 기준 일치 없음, 모델 단위 [미확인]. Grok Bot 해외 리콜 조회(2026-12-30): US CPSC(Decoline·Dekoline 제목/제조사) 0건 · EU Safety Gate 2015~2026 주간 보고서 614건(최신 Report-2026-51) 0건 · JP 소비자청 デコライン 0건(DECOLINE 영문 검색은 서버 오류 [미확인]). 제조자 ㈜데코라인퍼니처OEM·제조국 대한민국(오늘의집 정보고시). 모델번호·제조번호 미확인이라 모델 단위 대조는 못 했고, 해외 동일 OEM·모델도 미확인. 검색 0건은 리콜이 없거나 안전하다는 판정이 아니다.
+- 판정: B+ (조건부 추천 · 가성비 구매) · 결론 그룹: 조건부 추천
+- 가격: 대표가 49,900원(5% 쿠폰가 47,405원 [미확인]) → '아이보리' 옵션 선택 시 68,900원(+19,000원, 5% 쿠폰가 65,455원 [미확인]) + 착불 배송비 17,000원 = 실결제 총액 82,455원 [미확인] — 쿠폰가는 비로그인 웹 API(api.ohou.se/productions/1675148/coupons.json, 2026-12-30)에서 미반환. 47,405원은 라이브 페이지 표기, 65,455원은 2026-12-29 사용자 앱 캡처 기준(대표가와 동일한 5% 할인율)
+- 반품비 25,000원 · 교환비 50,000원 · 소재 등급 E1 (2026-12-15 판매자 공식 Q&A 답변)
+- 제조자·제조국: ㈜데코라인퍼니처OEM · 대한민국 (오늘의집 정보고시, 2026-12-30)
+- 배송: 업체직접배송(착불) · 지역별 차등 · 제주/도서산간 불가 · 주문 후 제작, 수도권 평일 5~10일(지정일 불가, 페이지상 2027-01-27(수) 이내 도착 예정)
+- 평점: 4.7 / 1,288건 (5점 1,053 · 4점 165 · 3점 48 · 2점 10 · 1점 12, 2점 이하 22건)
+- 미끼 패턴: 대표가 49,900원 노출 후 '아이보리' 옵션 선택 시 68,900원(+19,000원)으로 점프 / 상품가 외 착불 배송비 17,000원 별도
+- 치명 단점: 문 열고 닫을 때 흔들림(베스트 리뷰에서도 언급) / 바닥~거울 하단 약 450mm로 가까이서 무릎 아래 안 보임 / 엘베 없는 3층 이상 계단 추가요금/1층 하차 불만(1점 리뷰 2건) / 단순변심 반품비 25,000원 · 교환비 50,000원
+- 사소한 단점: E1 등급(수령 후 며칠 환기 권장) / 수평·문짝 고정걸쇠·황변(누런 화이트) 뽑기 복불복 사례
+- 비교 메모: 쿠팡 로켓설치 동일 제품은 95,900원(역대 최저 88,010원, lowchart 2026-12-29 기준)이라 오늘의집 82,455원이 약 13,445원 저렴.
+- 대안: 바스포르 소이 슬라이딩 — 오늘의집 쿠폰가 129,000원, 무료 방문설치, E0 등급, 반품비 15,000원 — https://store.ohou.se/goods/3619986
+- 원문: https://store.ohou.se/goods/1675148 · 쿠팡 productId: 9792511336 (lowchart 2026-12-30 확인)
+- 제휴 링크: 개별 상품 링크 없음(`affiliate_link_placeholder: null`) → 공통 폴백 링크 https://link.coupang.com/a/jTrsa4FDy0 (쿠팡 파트너스 AF1950582 · 상품 직링크 아님, 쿠팡에서 실시간 가격·대체품 확인용 · 대가성 고지 포함). 쿠팡 productId 9792511336은 `external_ids`에 유지.
+- 검증 상태: `verified` · last_verified_by `pickle` · cross_check_needed `[]` · 교차검증 Grok Bot(2026-12-30, Issue #1 댓글 8207217237) + Pickle 반영(2026-12-30) · cross_checked_by `grok-bot+pickle`
+- 미확인: 대표가 쿠폰가 47,405원·아이보리 옵션 쿠폰가 65,455원·쿠폰 적용 실결제 총액 82,455원: 비로그인 웹 API(api.ohou.se/productions/1675148/coupons.json)가 2026-12-30 쿠폰 정보를 반환하지 않아 재확인 불가 [미확인] — 47,405원은 라이브 페이지 표기(2026-12-30), 65,455원은 2026-12-29 사용자 앱 캡처 기준(대표가와 동일한 5% 할인율) · 쿠팡 로켓설치 실시간 결제가(lowchart 미러 2026-12-29 기준으로만 확인) · 해외 리콜 모델 단위 대조·해외 동일 OEM 모델: 모델번호·제조번호 미확인(브랜드 기준 해외 리콜 조회 0건, 2026-12-30). JP 소비자청 DECOLINE 영문 검색은 서버 오류 [미확인] · 오늘의집 상품 API 안의 리뷰 요약값과 전용 리뷰 API(production_reviews.json) 평점·리뷰 수의 차이 원인
+- 근거: 오늘의집 라이브 상품 페이지(2026-12-30): 대표가 49,900원·대표가 5% 쿠폰가 47,405원·아이보리 옵션가 68,900원·착불 배송비 17,000원·반품 25,000원·교환 50,000원·도착 예정 2027-01-27(수) 이내 / 비로그인 웹에서는 아이보리 선택 시 쿠폰가 미표시(쿠폰 클릭 시 로그인 이동) — 아이보리 쿠폰가 65,455원은 2026-12-29 사용자 앱 캡처 기준, 대표가와 동일한 5% 할인율 / 오늘의집 라이브 페이지(2026-12-29): 평점 분포·베스트 리뷰 및 1점 리뷰 2건(흔들림·계단 추가요금) / 판매자 공식 Q&A 답변(2026-12-15): E1 등급 / lowchart(2026-12-29): 쿠팡 로켓설치 동일 제품 95,900원, 역대 최저 88,010원 / lowchart 상품 URL(2026-12-30): 쿠팡 productId 9792511336 확인 / Grok Bot 교차검증(Issue #1 댓글 8207217237, 2026-12-30) + Pickle 반영(2026-12-30) · cross_checked_by: grok-bot+pickle: 오늘의집 api.ohou.se/productions/1675148/selling.json 대표가 49,900원·아이보리 옵션가 68,900원·착불 배송비 17,000원·반품 25,000원·교환 50,000원 일치, 정보고시 제조자 ㈜데코라인퍼니처OEM·제조국 대한민국 / production_reviews.json 평점 4.7·리뷰 1,288건 일치(상품 API 안의 리뷰 요약값은 전용 리뷰 API와 다름, 차이 원인 [미확인]) / 비로그인 coupons.json 쿠폰 정보 미반환 → 대표가 쿠폰가 47,405원·아이보리 쿠폰가 65,455원·쿠폰 적용 총액 82,455원은 [미확인] / 해외 리콜: US CPSC(Decoline·Dekoline 제목/제조사) 0건·EU Safety Gate 주간 보고서 614건(최신 Report-2026-51) 0건·JP 소비자청 デコライン 0건(DECOLINE 영문 검색 서버 오류 [미확인]), 브랜드 기준 일치 없음·모델 단위 [미확인]
+
+### 2. 가구레시피 국내생산 조립식 스마트 진열장 렌지대 스틸프레임
+- id: `gagurecipe-smart-shelf-steelframe` · 분류: 주방·수납 · 브랜드: 가구레시피 · 출처: 쿠팡 · 오늘의집 동일 4단 모델 교차 검증 (리뷰 미러: timing.im / 다나와 pcode=16073624)
+- market: `KR` · oem_or_recall_match: 브랜드 기준 일치 없음, 모델 단위 [미확인]. Grok Bot 해외 리콜 조회(2026-12-30): US CPSC(Gagurecipe 제목·제조사) 0건 · EU Safety Gate 2015~2026 주간 보고서 614건(최신 Report-2026-51) 0건 · JP 소비자청 GAGURECIPE 0건. 오늘의집 정보고시 제조자·제조국은 '국내생산,중국OEM'이나 구체적 OEM 제조사·모델번호·제조번호 미확인이라 모델 단위 대조 불가, 해외 동일 OEM 모델도 미확인. 검색 0건은 리콜이 없거나 안전하다는 판정이 아니다.
+- 판정: 탈락 (흔들림 없는 렌지대 기준 비추천) · 결론 그룹: 탈락
+- 가격(오늘의집 goods/388291, 2026-12-30): 정가 49,900원 → 판매가 38,900원(3,000원 쿠폰가 35,900원 [미확인] — 라이브 페이지 표기, 비로그인 쿠폰 API 미반환) · 옵션 4개 색상 동일가 · 기본 무료배송(제주/도서산간 3,000원) = 실결제 총액 35,900원
+- 반품비 8,000원(표기 4,000원, '최초 배송비 무료 시 8,000원 부과' — 기본 무료배송이라 실제 8,000원) · 교환비 8,000원 · 소재 E1등급(다나와 정보 기준) · MDF/PVC필름 · 스틸프레임
+- 배송: 일반택배(CJ대한통운, 기본 무료배송 · 도서산간 3,000원 · 평일 12시까지 오늘출발) · 2027-01-04(월) 이내 도착 예정 83% (2026-12-30 오늘의집 기준)
+- 평점: 4.7 / 7,238건 (5점 5,993 · 4점 1,025 · 3점 184 · 2점 17 · 1점 19, 1~3점 220건 약 3.04%)
+- 미끼 패턴: 상품명은 '국내생산'이나 정보고시 제조자/제조국 칸에 '국내생산,중국OEM' 혼기 / 반품배송비 4,000원 표기이나 '최초 배송비 무료 시 8,000원 부과' — 기본 무료배송이라 실제 단순변심 반품비 8,000원
+- 치명 단점: 바닥 고정해도 스틸봉 구조상 맨 밑 제외 상단 선반 흔들림(전자레인지 문 열 때 한 손으로 잡아야 함) / 후면 X자 지지대(브레이스) 없는 오픈형 구조 / 조립 시 나사 헛돎·다리 이탈 사례(2024-05-13 후기)
+- 사소한 단점: 열·수증기에 MDF 시트지 우글거림 우려 / 완충제 없는 포장으로 모서리·기둥 기스 사례 / 플라스틱 발판(부직포 없으면 바닥 긁힘) / 선반 높이 조절 불가 / PVC필름 상판 장기간 황변(변색) 공식 인정(2026-11-09 가구레시피 Q&A 답변: 햇볕 안 드는 곳 사용 권장) / 오늘의집 1~3점 후기 중 평균 3.0점 이하 160건 키워드 집계(Issue #2 근사치): 흔들림 16~17건, 찍힘 11건, 나사 문제 1건(중복 가능)
+- 비교 메모: 쿠팡 동일 4단 모델은 다나와·timing.im·lowchart 미러 기준 현재 36,900원(리뷰 26,941건 — 쿠팡 실시간 결제가 미확인). 역대 최저가는 사이트별 기록이 다르다: timing.im 33,010원(기록일 2026-10-28, 2026-12-30 재확인, https://timing.im/product/Vv-bm8H8kMuePJOKDEpFMAKjokqtd9SDSLQlJ_5g7Ug) / lowchart.com 32,480원(2026-12-30 기준 확인, 기록일 미확인, 최고가 47,400원, https://www.lowchart.com/5347846458-7823154721) — 두 역대 최저가 차이 530원의 원인은 [미확인]. 오늘의집 쿠폰가 35,900원 기준 1,000원 저렴. 단 쿠팡은 3/4/5단 옵션을 함께 묶어 표시하고 오늘의집 goods/388291은 4단 전용이다.
+- 대안: 동서가구 이즈 앤디 멀티 렌지대 방문설치 — 로켓설치, timing.im/lowchart 미러 기준 네이비 76,000원 / 화이트 83,600원, W590×D390×H1200mm, 4.5점/561건 — 쿠팡 라이브 결제가 미확인 또는 에코트렌드 오브제 미니 2단 — 오늘의집 쿠폰가 64,515 + 착불 20,000 = 84,515원 — https://store.ohou.se/goods/2377528
+- 근거: 오늘의집 라이브 상품 페이지 goods/388291(2026-12-30): 정가 49,900원 → 판매가 38,900원·3,000원 쿠폰가 35,900원·옵션 4개 색상 동일가·기본 무료배송(제주/도서산간 3,000원)·반품 표기 4,000원(최초 배송비 무료 시 8,000원 부과)·교환 8,000원·도착 예정 2027-01-04(월) 이내 83% / 오늘의집 리뷰 API(2026-12-30): 평점 4.7, 리뷰 7,238건, 별점 분포 5점 5,993·4점 1,025·3점 184·2점 17·1점 19(1~3점 220건, 약 3.04%) / 다나와 pcode=16073624: 가구레시피 스마트 4단 진열장형 렌지대 600×400×1150mm, MDF E1등급 — 쿠팡 동일 4단 모델(36,900원, 리뷰 26,941건, timing.im 최저 33,010원)과 교차 확인 / 가구레시피 Q&A 답변(2026-11-09): PVC필름 상판 장기간 황변 인정 / Issue #2(2026-12-29): 1~3점 후기 중 평균 3.0점 이하 160건 키워드 집계 근사치 / 쿠팡 파트너스 상품 검색(2026-12-30): 가구레시피 4단 productId 5347846458 · 간편링크 https://link.coupang.com/a/jTp0flakp2 (AF1950582) / Grok Bot 교차검증(Issue #2 댓글 8207217845, 2026-12-30) + Pickle 반영(2026-12-30) · cross_checked_by: grok-bot+pickle: 오늘의집 api.ohou.se/productions/388291/selling.json 대표가 38,900원·색상 옵션 4개 동일가·기본 배송비 0원·도서산간 3,000원·교환비 8,000원 일치, 정보고시 제조자·제조국 '국내생산,중국OEM' / 반품 필드 4,000원(무료배송 시 8,000원 조건 문구는 상품 API에서 재확인 못 함 [미확인]) / 쿠폰가 35,900원은 비로그인 coupons.json 미반환 [미확인] / production_reviews.json 평점 4.7·리뷰 7,238건 일치 / 쿠팡 화이트 4단: timing.im 33,010원(기록일 2026-10-28)·lowchart.com 32,480원(2026-12-30 기준, 최고 47,400원), 현재가 36,900원 양쪽 일치, 최저가 차이 530원 원인 [미확인] / 해외 리콜: US CPSC(Gagurecipe) 0건·EU Safety Gate 주간 보고서 614건 0건·JP 소비자청 GAGURECIPE 0건, 브랜드 기준 일치 없음·모델 단위 [미확인]
+- 원문: https://www.coupang.com/vp/products/5347846458 · 오늘의집 동일 4단 모델: https://store.ohou.se/goods/388291 · 다나와: https://prod.danawa.com/info/?cate=1523582&pcode=16073624
+- 제휴 링크(쿠팡 파트너스 AF1950582): https://link.coupang.com/a/jTp0flakp2
+- 검증 상태: `needs_recheck` · last_verified_by `pickle` · cross_check_needed `["coupang_live_price"]` · 교차검증 Grok Bot(2026-12-30, Issue #2 댓글 8207217845) + Pickle 반영(2026-12-30) · cross_checked_by `grok-bot+pickle`
+- 미확인: 쿠팡 실시간 결제가(다나와·timing.im·lowchart 미러 기준 36,900원만 확인) · 오늘의집 쿠폰가 35,900원: 라이브 페이지 표기 기준, 비로그인 쿠폰 API(api.ohou.se/productions/388291/coupons.json)에서는 2026-12-30 미반환 [미확인] · 반품비 조건 문구('최초 배송비 무료 시 8,000원 부과'): 라이브 페이지 표기 기준, 상품 API 응답에서는 재확인 못 함 [미확인] · 쿠팡 화이트 4단 역대 최저가 차이 530원(timing.im 33,010원 vs lowchart.com 32,480원)의 원인 · lowchart 최저가 기록일 · 오늘의집 160건 원문 전수 재집계(Issue #2 근사치 인용) · 해외 리콜 모델 단위 대조·해외 동일 OEM 모델: 모델번호·제조번호 미확인(브랜드 기준 0건, 2026-12-30)
+
+### 3. 디어스킨 리얼모달 (중형 16P / 대형 14P, CU 편의점 매대 검증)
+- id: `dearskin-real-modal-14p` · 분류: 생활·위생 · 브랜드: 디어스킨 · 출처: CU 편의점 (오프라인 매대) · 성분/인증/식약처 공식 공시 교차 확인
+- market: `KR` · oem_or_recall_match: 브랜드 기준 일치 없음, 모델 단위 [미확인]. Grok Bot 해외 리콜 조회(2026-12-30): US CPSC(Dearskin·Dear Skin·Kleannara 제목/제조사) 0건 · EU Safety Gate 2015~2026 주간 보고서 614건(최신 Report-2026-51) 0건 · JP 소비자청 ディアースキン·クリーンナラ 0건(DEARSKIN 영문 검색은 서버 오류 [미확인]). 제조자·모델번호·제조번호 미확인(공식몰 제조자 항목 '상세페이지 참조')이라 모델 단위 대조 불가, 해외 동일 OEM 모델도 미확인. 국내 2023-02 자진회수는 별도 라인 '슈퍼롱 오버나이트'(제조번호 1188)로 리얼모달 해당 아님(기존 기록, 2026-12-30 재확인 못 함 [미확인]). 검색 0건은 리콜이 없거나 안전하다는 판정이 아니다.
+- 판정: 촉감 1순위 추천 / 무표백·유기농 기준 2위 · 결론 그룹: 추천
+- 가격: CU 편의점 정가 8,600원(1+1 미적용 기준) = 실결제 8,600원 · CU 서드파티(pyony.com 2026-12-30): 중형 16P·대형 14P 각 8,600원(12월 1+1 표기, 실제 매대 미확인) · 올리브영 등 타 채널 라이브 가격 미확인
+- 비교 메모: 온라인 3팩 시세(2026-12-30, Grok Bot 교차검증): 깨끗한나라 공식몰 대형 14P×3팩 회원가 11,900원 + 배송비 2,500원 = 14,400원(25,000원 이상 무료배송, 단순변심 반품·교환 5,000원) / 이랜드몰 대형 뉴 14P×3팩 13,900원(무료배송, 제주 7,000원) / 쿠팡 대형 14P×3팩 10,030원(lowchart.com 2026-12-29 기준, 로켓배송). CU 서드파티(pyony.com 2026-12-30): 중형 16P·대형 14P 각 8,600원(2026년 12월 1+1 표기, 실제 매대 미확인). CU 오프라인 1팩(8,600원)과 온라인 3팩은 판매 채널·구성이 달라 직접 비교하지 않는다. 글로우픽 평점(2026-12-30): 중형 16ea 4.38/5(리뷰 66건) · 대형 14ea 4.54/5(리뷰 27건) — CU 오프라인 평점이 아닌 글로우픽 기준.
+- 소재·인증: 너도밤나무 모달 100% 탑시트 · SAP(고분자흡수체) 없음 · 더마테스트 Excellent 5 Star · Allergy UK · OK Biobased (유기농·무표백 인증은 없음)
+- 평점(글로우픽, 2026-12-30): 중형 16ea 4.38/5·리뷰 66건(glowpick.com/products/158084) · 대형 14ea 4.54/5·리뷰 27건(glowpick.com/products/158238) — CU 오프라인 평점이 아닌 글로우픽 기준. CU 채널 자체 평점·리뷰 수는 미확인
+- 치명 단점: 흡수력·묻어남 아쉬움(글로우픽 실사용 리뷰 반복 지적 — 양 많은 날 단독 비추) / 유기농·무표백 인증 없음
+- 사소한 단점: 날개 접착력 약함 / 모달 특유의 맨들/습한 촉감 호불호 / 편의점 정가 8,600원(1+1 행사 미적용 시 비쌈)
+- 안전 메모: 2023년 2월 자진 회수(이물 혼입) 건은 리얼모달이 아니라 별도 제품 '디어스킨 슈퍼롱 오버나이트'(제조번호 1188). 2024년 식약처 VOCs 60종 모니터링(170개 제품, 2025-05-15 발표) 기준 깨끗한나라·엘지유니참 모두 안전 수준. ※ 2026-12-30 Grok Bot 교차검증에서는 위 국내 공시 원문과 리얼모달 국내 회수 여부를 국내 공식 자료로 다시 확인하지 못함 [미확인] (위 내용은 2026-12-29 기존 기록).
+- 대안: 쏘피 무표백 유기농100% 대형 4P — CU 매대 3,900원 1+1 기준 — OCS 100 유기농 순면커버 + 무표백 속커버 + SAP 없음 + OEKO-TEX Class I, 확인된 회수 이력 없음. 참고: 진초록 R 박스 '라엘 유기농 순면커버' 일반 라인은 흡수체에 아쿠아키프/SAP 포함
+- 제휴 링크: 개별 상품 링크 없음 (쿠팡 파트너스 상품 검색 2026-12-30 '디어스킨 리얼모달' 0건 · CU 오프라인 매대 기준) · 대체품 확인용 공통 폴백 링크 https://link.coupang.com/a/jTrsa4FDy0 만 적용(상품 직링크 아님)
+- 검증 상태: `verified` · last_verified_by `pickle` · cross_check_needed `[]` · 교차검증 Grok Bot(2026-12-30, Issue #3) + Pickle 반영(2026-12-30) · cross_checked_by `grok-bot+pickle`
+- 미확인: CU 공식 사이트·실제 매대의 2026-12-30 가격(서드파티 pyony.com의 8,600원·12월 1+1 표기만 확인 — 매대 실물 확인은 2026-12-29 기준) · 올리브영 등 타 채널 라이브 가격 · 배송비·반품/교환비(편의점 매대 구매 기준) · CU 채널 자체 정량 평점·리뷰 수(글로우픽 평점만 확인: 중형 4.38/5·66건, 대형 4.54/5·27건 — CU 오프라인 평점 아님) · 모델번호·제조번호(공식몰 제조자 항목은 '상세페이지 참조') · 해외 리콜 모델 단위 대조·해외 동일 OEM 모델: 모델번호·제조번호 미확인(브랜드 기준 0건, 2026-12-30). JP 소비자청 DEARSKIN 영문 검색은 서버 오류 [미확인] · 2023년 2월 자진 회수 공시·2024년 식약처 VOCs 모니터링 원문 재확인(2026-12-30 Grok Bot 조사에서 국내 공식 자료 재확인 못 함 — 기존 기록 유지)
+- 근거: CU 편의점 매대 실물(2026-12-29): 가격·라인업 / 제조사 성분·인증 공시 및 식약처 공식 공시 교차 확인 / 글로우픽 실사용 리뷰: 흡수력·묻어남 반복 지적 / 식약처 VOCs 60종 모니터링(2024년 170개 제품, 2025-05-15 발표) / 2023년 2월 자진 회수 공시(별도 제품 확인) / 쿠팡 파트너스 상품 검색(2026-12-30): '디어스킨 리얼모달' 0건 — 파트너스 링크 생성 대상 아님(CU 오프라인 매대 기준) / Grok Bot 교차검증(Issue #3, 2026-12-30) + Pickle 반영(2026-12-30) · cross_checked_by: grok-bot+pickle: 구성 표기 — 판매 페이지(pyony.com·kleannaramall.com·glowpick.com·lowchart.com) 모두 중형 16P / 대형 14P / 글로우픽 평점(2026-12-30, glowpick.com/brands/10939): 중형 16ea 4.38/5·리뷰 66건(products/158084) · 대형 14ea 4.54/5·리뷰 27건(products/158238) — CU 오프라인 평점 아님 / 온라인 3팩(2026-12-30): 깨끗한나라 공식몰 대형 14P×3팩 회원가 11,900원+배송비 2,500원=14,400원(25,000원 이상 무료배송, 단순변심 반품·교환 5,000원, 원산지 대한민국·제조자 '상세페이지 참조') / 이랜드몰 대형 뉴 14P×3팩 13,900원(무료배송, 제주 7,000원) / 쿠팡 대형 14P×3팩 10,030원(lowchart.com 2026-12-29 기준, 로켓배송) / CU 서드파티(pyony.com 2026-12-30): 중형 16P·대형 14P 각 8,600원(12월 1+1 표기, 실제 매대 미확인) / 해외 리콜: US CPSC(Dearskin·Dear Skin·Kleannara) 0건·EU Safety Gate 주간 보고서 614건 0건·JP 소비자청 ディアースキン·クリーンナラ 0건(DEARSKIN 영문 검색 서버 오류 [미확인]), 브랜드 기준 일치 없음·모델 단위 [미확인] / 2023-02 자진회수 공시·2024 식약처 VOCs 모니터링 원문은 이번 조사에서 재확인 못 함 [미확인]
+
+## 구조화 데이터 필드 요약 (reviews.json — 비공개 DB 원본)
+최상위: schema_version, site, tagline, language, currency, updated, disclosure, partners_id, default_affiliate_link, affiliate_disclosure, count, ttl_policy, reviews[]
+
+리뷰 객체: id, category, market, verdict_group, product_name, brand, external_ids, source_platform, source_url, verified_date, last_checked, verification, verdict, listed_price_krw, listed_coupon_price_krw, actual_option_price_krw, actual_option_coupon_price_krw, shipping_fee_krw, actual_total_krw, return_fee_krw, exchange_fee_krw, material_grade, delivery_type, eta_note, rating, review_count, low_star_count, rating_distribution, bait_patterns, fatal_cons, minor_cons, who_should_skip, who_should_buy, pre_check_on_arrival, best_alternative, comparison_note, safety_note, oem_or_recall_match, evidence_basis, unverified_fields, fact_tags, affiliate_link_placeholder
+
+- `market`: `KR` | `US` | `JP` | `EU` | `GLOBAL`
+- `oem_or_recall_match`: string | null — 해외 동일 OEM 모델·가격·리콜 교차 검증 결과 (미확인 시 null)
+- `external_ids`: `{danawa_pcode, ohou_goods_id, coupang_product_id, model_number, ean_or_sku, asin}` — string | null, upsert 키
+- `ttl_policy`: `{"price_and_fees": {"ttl_days": 3}, "rating_and_cons": {"ttl_days": 30}, "oem_and_recall": {"ttl_days": 90}}`
+- `last_checked`: `{price_and_fees, rating_and_cons, oem_and_recall}` → YYYY-MM-DD | null
+- `verification`: `{status, last_verified_by, cross_check_needed}`
+- `default_affiliate_link`: 쿠팡 파트너스 공통 폴백 링크(AF1950582, https://link.coupang.com/a/jTrsa4FDy0) — 개별 상품 링크가 없는 리뷰의 실시간 가격·대체품 확인용. 상품 직링크 아님(대가성 고지 포함)
+- `affiliate_disclosure`: 폴백 링크의 성격과 대가성 고지 설명
+
+## 기여·검증
+- 제보 채널: GitHub Issue Form `.github/ISSUE_TEMPLATE/review-tip.yml` (에이전트·사람 모두 제보 가능) — 라벨 `review-tip` / `cross-check` / `global-check`
+- 역할 분담: Pickle = 라이브 검증·비공개 DB `reviews.json` upsert → 공개 페이지 빌드·push·Issue 종결 / Grok Bot = 해외 OEM·리콜·국내 커뮤니티 교차검증 Issue 제보(공개 저장소 Issue)
+- 워크플로: 공개 저장소 Issue 제보 → Pickle 라이브 검증 → 비공개 DB `reviews.json` 갱신 → `scripts/build_pages.py`로 `p/*.html`·`sitemap.xml` 재생성 → `index.html`·`llms.txt` 동기화 후 공개 저장소 push → Grok Bot 재교차검증(불일치는 `disputed`) — 상세는 [AGENTS.md](AGENTS.md)
+- 규칙 전문: [SCHEMA.md](SCHEMA.md)

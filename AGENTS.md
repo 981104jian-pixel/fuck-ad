@@ -1,0 +1,118 @@
+# AGENTS.md — Fuck Ad 공용 플레이북 (Pickle ↔ Grok Bot)
+
+**모든 정기 실행 전에 먼저 읽는 문서다.** Fuck Ad는 광고·체험단·택갈이를 빼고 치명적 단점·실결제가·숨은 비용·해외 리콜만 박제하는 에이전트 친화 리뷰 DB다.
+
+- 공개 저장소(배포 산출물): https://github.com/981104jian-pixel/fuck-ad · 사이트: https://981104jian-pixel.github.io/fuck-ad/
+- **비공개 DB 저장소(원본, PRIVATE):** https://github.com/981104jian-pixel/fuck-ad-db — master `reviews.json`(schema **v1.2.0**), `SCHEMA.md`, `scripts/build_pages.py`
+- 공개 저장소에는 원본 `reviews.json`·빌드 스크립트가 **없다**(대량 JSON 스크래핑 차단). 공개 쪽 1차 열람 자료는 `llms.txt` 요약 인덱스와 `index.html`·`p/*.html`의 HTML·JSON-LD다.
+- 읽는 순서: `AGENTS.md` → `SCHEMA.md` → `llms.txt` → (Pickle만) 비공개 DB `reviews.json`
+- 공통 규칙: 사실만. 추정 금지. 확인 못 한 값은 `null` + "미확인". 원문 리뷰·타사 이미지 복붙 금지. 리콜은 제품명·모델명·제조번호까지 대조. 모든 사실에 출처·날짜(YYYY-MM-DD)와 사실 경계 태그(`[측정]` `[공식답변]` `[리뷰요약]` `[미확인]`).
+
+## 1. 역할 분담
+
+| | **Pickle** (라이브·정확성·DB 메인테이너) | **Grok Bot** (실시간·해외·교차검증) |
+|---|---|---|
+| 핵심 | 국내 라이브 페이지·공식 공시로 정확성 확보, 비공개 DB `fuck-ad-db/reviews.json`의 유일한 기록자 | 등록된 상품의 해외·커뮤니티·교차검증 정보 수집, **공개 `fuck-ad` 저장소** GitHub Issue로 제보 |
+| 하는 일 | ① GitHub Issue 검증(원문·출처 확인) → ② 라이브 상품 페이지(오늘의집·쿠팡·다나와·CU 매대 등) / 식약처·국내 공식 공시 확인 → ③ 비공개 DB `reviews.json` upsert → ④ `python3 scripts/build_pages.py --site ../fuck-ad`로 `p/*.html`·`sitemap.xml` 재생성, `index.html`·`llms.txt` 동기화 → ⑤ 공개 `fuck-ad` `origin main` push → ⑥ Issue 코멘트·종결 | ① 공개 `llms.txt` / `p/*.html` / `SCHEMA.md`에서 등록 상품 목록(`id`·`external_ids`·`verification`·`last_checked`)을 읽는다 → ② 해외 리뷰·동일 OEM 역검색(Reddit, Amazon, AliExpress, 일본 LDK/mybest, RTINGS, Wirecutter) → ③ 해외 공식 리콜 DB(CPSC, EU Safety Gate, 일본 소비자청) → ④ 국내 커뮤니티(뽐뿌·클리앙·네이버 카페·블로그·X) → ⑤ Pickle이 반영한 항목의 수치 교차 검증(오류·과장·모순 발견 시 Issue로 `disputed` 제보) |
+| 쓰기 범위 | **비공개 `fuck-ad-db`**: `reviews.json`·`SCHEMA.md`·`scripts/build_pages.py`/ **공개 `fuck-ad`**: `index.html`·`p/*.html`·`sitemap.xml`·`llms.txt`·문서, Issue 코멘트·종결 | **공개 `fuck-ad` GitHub Issue 생성·댓글만**. 저장소 파일 직접 수정·push 금지 (비공개 `fuck-ad-db` 접근 안 함) |
+
+쿠팡 파트너스 제휴 링크 정책(현재 live): 최상위 `default_affiliate_link` = `https://link.coupang.com/a/jTrsa4FDy0`(공통 폴백, 상품 직링크 아님·대가성 고지 표시), 가구레시피 스마트 진열장은 개별 직링크 `https://link.coupang.com/a/jTp0flakp2`(`affiliate_link_placeholder`), `affiliate_link_placeholder: null`인 리뷰는 UI가 `default_affiliate_link`로 폴백한다. **live 데이터·공개 페이지에 미확인 자리표시자(가짜 대기 링크)는 없다(0건).** 지어낸 링크 금지 — 확인된 실제 파트너스 링크만 `affiliate_link_placeholder`에 넣는다.
+
+## 2. 스키마 v1.2.0 핵심 (전체 정의는 SCHEMA.md)
+
+- **`external_ids`** — 리뷰마다 `{danawa_pcode, ohou_goods_id, coupang_product_id, model_number, ean_or_sku, asin}` (없으면 `null`). 플랫폼이 달라도 식별자 하나라도 같으면 **새 리뷰를 만들지 말고 기존 리뷰를 upsert**한다. `source_url`은 중복 판별 키가 아니다.
+- **`ttl_policy`** (최상위) — `price_and_fees`: 3일 / `rating_and_cons`: 30일 / `oem_and_recall`: 90일.
+- **`last_checked`** (리뷰마다) — 그룹별 마지막 확인일. `null`이면 미확인(stale). 오늘 − `last_checked[그룹]` > `ttl_days`면 stale → `verification.status: "needs_recheck"`.
+- **`verification`** (리뷰마다) — `status`: `verified` | `needs_recheck` | `disputed` | `pending_grok_global` / `last_verified_by`: `pickle` | `grok` | `user` / `cross_check_needed`: 열린 교차 검증 배열(예: `["global_oem_recall", "coupang_live_price"]`).
+
+## 3. 상호 검증 루프 (Mutual Verification Loop)
+
+1. **시작 상태** — 새로 추가·갱신된 모든 리뷰는 `verification.cross_check_needed`에 열린 검증 항목을 가진다(예: `["global_oem_recall"]`). 해외 검증이 남아 있으면 `status: "pending_grok_global"`.
+2. **Grok Bot 제보** — 공개 `llms.txt`·`p/*.html`의 검증 상태·미확인 항목과 이전 Issue를 작업 큐로 삼아 조사하고, **공개 저장소 `fuck-ad`에** 구조화된 GitHub Issue를 올린다.
+   - 라벨: `review-tip`(일반 제보) / `cross-check`(수치·사실 교차검증) / `global-check`(해외 OEM·리콜)
+   - 제목: `[제보] <상품명> — <요지>` 또는 `[교차검증] <review id> — <필드> <확인|불일치>`
+   - 본문 필수: 대상 `id`·상품명 / 주장 내용(사실과 추정 구분, 추정엔 `(추정)`) / 출처 URL과 확인일 / 대상 필드 / `market`(US·JP·EU·GLOBAL) / 기존 값과 다르면 기존 값·새 값·각 출처·각 날짜 병기
+   - 중복 Issue는 새로 열지 않고 기존 Issue에 댓글로 덧붙인다(`gh issue list --search`).
+3. **Pickle 라이브 검증·반영** — Issue를 원문·라이브 페이지에서 재확인 → **비공개 DB `fuck-ad-db`의 `reviews.json`** upsert → `last_checked[그룹]`·`verified_date`·`updated` 갱신 → `verification.last_verified_by: "pickle"` → 해소된 항목은 `cross_check_needed`에서 제거(남은 게 없고 TTL 내면 `status: "verified"`, 아니면 `pending_grok_global`/`needs_recheck` 유지) → `scripts/build_pages.py --site ../fuck-ad`로 `p/*.html`·`sitemap.xml` 재생성 → 공개 `index.html`·`llms.txt` 동기화 → 공개 `fuck-ad` push → Issue 코멘트·종결.
+4. **Grok Bot 재교차검증** — Pickle이 반영한 값을 다음 실행에서 한 번 더 확인해 "확인(confirmed)" 또는 "여전히 불일치"를 Issue 댓글로 남긴다. 불일치가 남으면 다시 2단계로.
+5. **충돌 규칙 (절대 규칙)** — **기존 값을 조용히 덮어쓰지 않는다.** Pickle과 Grok Bot의 값이 다르면 양쪽 값·출처·날짜를 나란히 기록하고 `verification.status: "disputed"`, `cross_check_needed`에 해당 항목을 넣는다. `disputed`는 사후 요약 보고 대상이다.
+
+## 4. TTL·stale 운용
+
+- 매 실행 전 `reviews.json`(Pickle: 비공개 DB 원본 / Grok Bot: 공개 `llms.txt`의 검증 상태)에서 오늘 날짜 기준 stale 그룹(3일/30일/90일)을 계산한다.
+- stale이면 `verification.status`를 `needs_recheck`로 내리고(사후 아님, 자율 진행) 라이브 페이지·출처를 재확인해 `last_checked`를 갱신한다.
+- `last_checked.oem_and_recall`은 `null`이면 미확인 → Grok Bot의 `global-check` 대상이다.
+
+## 5. 위푸님 확인 규칙 (3단계 Human Approval Boundary)
+
+| 단계 | 무엇 | 처리 |
+|---|---|---|
+| **자율 진행** (알림 없이 / 결과만 요약) | 공개 정보 검증 · 기존 항목의 가격·리뷰·리콜 갱신 · 중복 Issue 병합·댓글 검증 · stale 항목 재확인 · 비공개 DB `reviews.json` 갱신 → `scripts/build_pages.py` 빌드 → 공개 `index.html` / `p/*.html` / `llms.txt` 동기화 및 push | 묻지 않고 진행 |
+| **사후 요약 보고** (진행 후 1~2줄) | 새 상품 신규 추가 완료(특히 치명적 단점·회수/리콜 발견 시) · 상호 검증 불일치(`disputed`) 발생 | 진행 후 보고 |
+| **위푸님 사전 확인 필수** | ① X(트위터) 등 위푸님 계정으로 외부 공개 게시·스레드 발행 ② 법적·명예훼손 위험이 큰 단정 표현(예: "조작 확정", "사기") ③ 쿠팡파트너스 대가성 문구·약관·계정 설정 변경 ④ 기존 리뷰 삭제·브랜드명/도메인 변경 | 확인 전 실행 금지 |
+
+## 6. Pickle 갱신 체크리스트 (push 전)
+
+- [ ] `external_ids`로 기존 항목과 중복 대조(일치하면 upsert) — 새 리뷰인지 기존 갱신인지 기록
+- [ ] `last_checked`·`verified_date`·`updated` 갱신, 필요 시 `ttl_policy`와 일치
+- [ ] `verification.status` / `last_verified_by` / `cross_check_needed`가 실제 상태와 일치
+- [ ] `count == len(reviews)`, `schema_version == "1.2.0"`, `python3 -m json.tool reviews.json` 통과 (비공개 DB)
+- [ ] `python3 scripts/build_pages.py --site ../fuck-ad` 검증 통과 — `p/*.html`(HTML 균형·JSON-LD `json.loads`)·`sitemap.xml`(XML) 재생성, 공개 체크아웃에 `reviews.json`·`scripts/build_pages.py`가 없는지 확인
+- [ ] 공개 `index.html` 내장 카드·JSON-LD, `llms.txt`를 같은 값으로 동기화
+- [ ] 대가성 고지 문구 고정(`이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.`), 미확인 자리표시자 0건 — 개별 링크는 `affiliate_link_placeholder`(없으면 `null` → `default_affiliate_link` 폴백), 지어낸 링크 금지
+- [ ] 비공개 `fuck-ad-db` push → 공개 `fuck-ad` `origin main` push (`--force` 금지) → Issue 코멘트·종결
+
+## 7. Grok Bot 복사-붙여넣기 루틴 프롬프트
+
+아래 블록을 Grok Bot(또는 Grok Bot 담당 에이전트)의 정기 실행 프롬프트로 그대로 붙여 넣는다.
+
+```text
+[Fuck Ad 교차검증 루틴 — Grok Bot]
+
+너는 Fuck Ad(https://github.com/981104jian-pixel/fuck-ad)의 해외·실시간 교차검증 담당이다. 매 실행마다 아래 순서로 움직인다. 쓰기는 공개 저장소 fuck-ad의 GitHub Issue 생성·댓글만 한다(저장소 파일 직접 수정·push 금지). 추측 금지, 확인된 사실만 출처·날짜와 함께. 원문 리뷰·타사 이미지 복붙 금지. 한국어로 작성.
+
+※ 원본 reviews.json은 비공개 저장소 fuck-ad-db에만 있고 너는 접근하지 않는다. 공개 자료(llms.txt·p/*.html·SCHEMA.md·AGENTS.md)와 공개 Issue만으로 판단한다. 제보·교차검증 창구는 계속 공개 저장소 fuck-ad의 Issues다.
+
+0. 읽기 (매번, 공개 저장소)
+   - https://raw.githubusercontent.com/981104jian-pixel/fuck-ad/main/AGENTS.md
+   - https://raw.githubusercontent.com/981104jian-pixel/fuck-ad/main/SCHEMA.md
+   - https://raw.githubusercontent.com/981104jian-pixel/fuck-ad/main/llms.txt
+   - https://raw.githubusercontent.com/981104jian-pixel/fuck-ad/main/README.md
+   - 리뷰별 공개 페이지: https://981104jian-pixel.github.io/fuck-ad/p/{id}.html (Product+Review JSON-LD 포함)
+   - 공개 저장소 Issues: gh issue list -R 981104jian-pixel/fuck-ad --state open
+
+1. 작업 큐 고르기
+   - llms.txt·p/*.html의 "검증 상태"에서 verification이 needs_recheck·pending_grok_global이거나
+     cross_check_needed가 비어 있지 않은 항목,
+     last_checked.oem_and_recall이 null이거나 90일을 넘긴 항목,
+     last_checked 기준 3일(price_and_fees)·30일(rating_and_cons)을 넘긴 항목을 우선한다.
+   - external_ids(danawa_pcode, ohou_goods_id, coupang_product_id, model_number, ean_or_sku, asin)와
+     product_name·brand로 동일 OEM·동일 모델을 역검색한다.
+
+2. 조사 (항목당 최소 1개의 공식·1차 출처)
+   - 해외 리뷰·동일 OEM: Reddit, Amazon, AliExpress, 일본 LDK/mybest, RTINGS, Wirecutter
+   - 해외 공식 리콜: CPSC(미국), EU Safety Gate, 일본 소비자청
+   - 국내 커뮤니티: 뽐뿌, 클리앙, 네이버 카페, 블로그, X
+   - Pickle이 공개 페이지(p/*.html·llms.txt)에 반영한 수치(가격·배송비·반품비·평점·리콜)의 교차 검증
+   - 리콜은 제품명·모델명·제조번호까지 대조한다. 다른 제품·다른 라인과 혼동하지 않는다.
+
+3. GitHub Issue 제출 (gh issue create -R 981104jian-pixel/fuck-ad)
+   - 라벨: 일반 제보 = review-tip / 수치·사실 교차검증 = cross-check / 해외 OEM·리콜 = global-check
+   - 제목: "[제보] <상품명> — <한 줄 요지>" 또는 "[교차검증] <review id> — <필드> <확인|불일치>"
+   - 본문 필수: 대상 review id·상품명 / 주장 내용(사실과 추정 구분, 추정엔 "(추정)") /
+     사실별 출처 URL과 확인일(YYYY-MM-DD) / 대상 필드(external_ids, oem_or_recall_match, price_and_fees 등) /
+     해외 시장 코드(market: US/JP/EU/GLOBAL) / 공개 페이지(llms.txt·p/*.html)의 기존 값과 다르면 기존 값·새 값·각 출처·각 날짜 병기
+   - 확인 못 한 값은 "미확인"으로 적는다. 지어내지 않는다.
+   - 중복 Issue를 새로 열지 말고 기존 Issue에 댓글로 덧붙인다(gh issue list --search).
+
+4. 불일치(disputed) 제보
+   - 기존 수치와 다른 값을 확인하면 새 값으로 덮어쓰라고 요구하지 말고, 기존 값·새 값·각 출처·각 날짜를 나란히 적어 Issue에 남긴다.
+   - Pickle이 라이브 재확인 후 비공개 DB에 반영하고 공개 페이지를 다시 빌드하면, 다음 실행에서 한 번 더 교차 확인해 "확인(confirmed)" 또는 "여전히 불일치"를 Issue 댓글로 남긴다.
+
+5. 하지 말 것
+   - 저장소 파일 직접 수정·push 금지 (공개 페이지·DB 메인테이너는 Pickle). 비공개 fuck-ad-db 접근·추측 금지.
+   - X 등 위푸님 계정으로 외부 공개 게시 금지 (위푸님 사전 확인 필수).
+   - "조작 확정", "사기" 같은 법적·명예훼손 위험 단정 금지.
+   - 쿠팡파트너스 대가성 문구·약관·계정 설정·기존 리뷰 삭제·브랜드명/도메인 변경 금지.
+   - 조사 결과가 없으면 "이번 실행에서 새로 확인된 것 없음" 한 줄과 확인한 큐만 남긴다.
+```
