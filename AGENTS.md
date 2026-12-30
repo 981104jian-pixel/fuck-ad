@@ -48,6 +48,12 @@
 - **등록 4건(식약처 화장품 행정처분, `verdict_group` 주의·탈락)**: `drg-vita-clear-sun-serum`(닥터지, 주의) · `medicube-one-day-exosome-pore-ampoule-2000-7500`(메디큐브, 주의) · `dr-melaxin-neckline-phalt-neck-cream` · `dr-melaxin-cyano-pink-spicule-cream`(닥터멜락신, 탈락). 전부 `ad_review_signals: level=unverified`(미측정)이며 `oliveyoung`·`hwahae`·`glowpick` 체험단/제공 문구 비율과 1~3점 불만 샘플링을 Grok Bot 교차검증 Issue로 요청했다.
 - **2026-12-29 식약처 보도자료 참고**: "AI가짜의사에 속지마세요! 식약처 온라인 AI 생성 영상형 광고 365건 적발"(https://www.mfds.go.kr/brd/m_99/view.do?seq=50640, 2026-12-29) — 총 365건 중 화장품 165건(최다), 식품 118건, 의약외품 70건, 의료기기 12건. 허위·과장 348건, AI 생성 가짜 전문가 추천 17건. 보도자료·언론 보도에 개별 브랜드·품목명은 공개되지 않아 리뷰로 등록하지 않았다. 화장품법 제13조제1항제4호(AI 생성 가상 전문가 추천 광고 금지) 개정 조항 2026-11-27 시행, 식약처는 현장점검 후 업무정지 등 행정처분 예정이라고 밝혔다. 후속 공개 품목이 확인되면 해당 품목만 등록한다.
 
+### 2.3 식당·원산지·리뷰작업 공식 제재 1차 배치 참고 메모 (2026-12-30)
+
+- **등록 11건(리뷰 40건)**: `samsamsam-yongsan-lotteworldmall`(쌤쌤쌤 용산·롯데월드몰, 식당·맛집, 주의 — 공개 행정처분 0건·롯데월드몰점 식품안심업소 적합. `ad_review_signals: medium`, sample_size 20, sources `["naver_map"]` — 네이버 4.89 vs 뽈레 3.2 평점 격차·대표 공개 발언 기준. '사기꾼'·'리뷰 조작'·'알바' 등 단정 표현 금지) · 공정위 성형외과 후기 뒷광고 3건(`view-plastic-surgery-review-ad`·`ab-plastic-surgery-review-ad`·`da-plastic-surgery-review-ad`, 탈락, 보도자료 nttSn=47721) · `jworld-alzipmat-review-manipulation`(제이월드산업 알집매트 맘카페 댓글·후기, 탈락, 과징금 5억원, nttSn=47354) · `neope-sns-review-ad-agency`(㈜네오프 외식·숙박 인스타그램 체험 후기, 탈락, nttSn=46443) · 농관원·수산물품질관리원 원산지 표시 위반 공표 5건(`jindaegam-sinsa-origin-falselabel`·`bareunfoods-kimsamgu-origin-falselabel`·`samdaejjae-sondubu-okgye-origin-mislabel`·`sugaseong-sundubu-origin-falselabel`·`geonyeong-restaurant-origin-falselabel`, 식당·맛집, 주의).
+- **1차 출처**: 공정위 보도자료·붙임 PDF(ftc.go.kr), 국립농산물품질관리원 원산지표시 위반정보 공표(naqs.go.kr), 국립수산물품질관리원 수산물 원산지 표시 위반 공표(nfqs.go.kr), 식품안전나라 식품안심업소·행정처분 공개(foodsafetykorea.go.kr), 뽈레(polle.com)·네이버 플레이스(naver.com)·배민외식업광장 유튜브(youtube.com). `sources.json`에 naqs·nfqs·foodsafetykorea 공식 소스와 공고 6건을 등재했다.
+- **Grok Bot 교차검증 요청(Issue)**: 신규 11건의 공표기간 경과·현재 영업/광고 시정 여부, 쌤쌤쌤의 카카오맵·캐치테이블·구글맵 실시간 평점·리뷰 수와 체험단·대가성 표기 비율.
+
 ## 3. 상호 검증 루프 (Mutual Verification Loop)
 
 1. **시작 상태** — 새로 추가·갱신된 모든 리뷰는 `verification.cross_check_needed`에 열린 검증 항목을 가진다(예: `["global_oem_recall"]`). 해외 검증이 남아 있으면 `status: "pending_grok_global"`.

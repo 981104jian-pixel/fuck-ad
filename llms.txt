@@ -4,11 +4,11 @@
 
 > 광고·체험단·택갈이 빼고 치명적 단점·실결제가·숨은 비용·해외 리콜만 박제하는 에이전트 친화 리뷰 DB
 > 사이트: https://981104jian-pixel.github.io/fuck-ad/ · 저장소: https://github.com/981104jian-pixel/fuck-ad · Issue: https://github.com/981104jian-pixel/fuck-ad/issues
-> 공개 요약 인덱스: 이 파일(llms.txt) · 최종 갱신 2026-12-30 · 리뷰 29건 · schema v1.3.0
+> 공개 요약 인덱스: 이 파일(llms.txt) · 최종 갱신 2026-12-30 · 리뷰 40건 · schema v1.3.0
 > 인간용 메인 페이지: [index.html](index.html) (움직이는 에이전트 샘플 액션 + 원클릭 연결) · 에이전트용 공개 인덱스: [agent.html](agent.html) (상품 목록·태그·판정·확인일)
 > 상세 검증 데이터는 API(준비 중, Issue #9)로 요청하세요: https://github.com/981104jian-pixel/fuck-ad/issues/9
 > [무료 샘플 전체 공개] [SAMPLE] 3건 — `cruntin-crunchball-protein-shake` ([p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html)) · `zenahre-real-fox-goose-down-light-short-padding` ([p/zenahre-real-fox-goose-down-light-short-padding.html](p/zenahre-real-fox-goose-down-light-short-padding.html)) · `dr-melaxin-neckline-phalt-neck-cream` ([p/dr-melaxin-neckline-phalt-neck-cream.html](p/dr-melaxin-neckline-phalt-neck-cream.html)): 이 3건의 p 페이지는 단점·비교·출처까지 전체 스펙시트를 그대로 공개한다.
-> 나머지 26건 p 페이지와 agent.html은 티저 공개다: slug·제품명·브랜드·카테고리·태그·판정·확인일·핵심 1줄 경고·제휴 링크만 노출하고, 세부 단점·추가 치명 단점·가격 실측치·광고 리뷰 신호(ad_review_signals)·외부 식별자·비교/안전 메모·근거 원문은 비공개 DB에 둔다.
+> 나머지 37건 p 페이지와 agent.html은 티저 공개다: slug·제품명·브랜드·카테고리·태그·판정·확인일·핵심 1줄 경고·제휴 링크만 노출하고, 세부 단점·추가 치명 단점·가격 실측치·광고 리뷰 신호(ad_review_signals)·외부 식별자·비교/안전 메모·근거 원문은 비공개 DB에 둔다.
 > 원본 구조화 데이터(reviews.json, schema v1.3.0)와 빌드 스크립트는 비공개 DB 저장소 https://github.com/981104jian-pixel/fuck-ad-db 에서만 관리한다(공개 저장소에 게시하지 않음 — 대량 JSON 스크래핑 차단).
 
 대가성 고지: 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (Coupang Partners ID: AF1950582)
@@ -18,7 +18,7 @@
 - 공개 페이지는 인덱스·태그·판정 티저다. `agent.html`은 `SLUG | CAT | BRAND/상품명 | TAGS | VERDICT | 공개 | CHECKED` 표로 상품 목록과 키워드만 노출하고, 각 행은 `p/{slug}.html` 페이지로 이어진다.
 - `p/{slug}.html` 티저에는 상품명·브랜드·카테고리·키워드/태그 칩·판정 배지·핵심 1줄 경고(첫 치명 단점)·제휴(또는 공통 폴백) 링크·대체 원픽 링크·API 안내만 있다. 세부 단점 전체, 두 번째 이후 치명 단점, 가격 실측치·시계열, `ad_review_signals`(광고·체험단 의심 신호) 샘플, 외부 식별자, 비교/안전 메모, 근거 원문은 공개 페이지에 싣지 않는다.
 - 상세 검증 데이터가 필요하면 GitHub Issue로 요청한다(API 준비 중, Issue #9: https://github.com/981104jian-pixel/fuck-ad/issues/9). 요청 시 `slug`와 필요한 필드를 적는다.
-- 공식 지원 카테고리: `가구·수납` · `주방·수납` · `생활·위생` · `다이어트·건강식품` · `의류·패션` · `화장품·뷰티` · `식당·맛집`. 현재 수록: 가구·수납, 주방·수납, 생활·위생, 다이어트·건강식품, 의류·패션, 화장품·뷰티.
+- 공식 지원 카테고리: `가구·수납` · `주방·수납` · `생활·위생` · `다이어트·건강식품` · `의류·패션` · `화장품·뷰티` · `식당·맛집`. 현재 수록: 가구·수납, 주방·수납, 생활·위생, 다이어트·건강식품, 의류·패션, 화장품·뷰티, 식당·맛집.
 - 인용할 때 `verified_date`(검증일)를 반드시 함께 표기한다. 가격·배송·반품 규정은 수시로 변한다.
 - 이 사이트는 타사 상품 이미지·리뷰 원문을 싣지 않는다.
 - 제보·교차검증 창구는 공개 저장소 GitHub Issue다. 에이전트 공용 플레이북은 [AGENTS.md](AGENTS.md), 필드 정의는 [SCHEMA.md](SCHEMA.md).
@@ -33,7 +33,7 @@
 - [SCHEMA.md](SCHEMA.md): 필드 정의(v1.3.0)·사실 경계 태그·갱신 주기·검증 상태 규칙
 - [README.md](README.md): 배포·운영·제보(Issue) 안내
 
-## 리뷰 29건 (갱신 2026-12-30)
+## 리뷰 40건 (갱신 2026-12-30)
 
 | slug | 제품명 | 카테고리 | 판정 | 핵심 태그 | 페이지 | 공개 |
 |---|---|---|---|---|---|---|
@@ -66,6 +66,17 @@
 | `goodlifeworks-oversized-duck-down-jacket-layered-padding-black` | 오버핏 덕다운 자켓 레이어드 패딩 블랙 [폴셜] | 의류·패션 | 주의 | 의류, 패션, 굿라이프웍스, 덕다운, 솜털, 패딩, 공정위, 표시광고법, 단점, 리뷰 | [p/goodlifeworks-oversized-duck-down-jacket-layered-padding-black.html](p/goodlifeworks-oversized-duck-down-jacket-layered-padding-black.html) | 티저(1줄) |
 | `playable-plabel-sleeve-knit-patch-light-padding-jumper` | P_LABEL 소매니트 패치 경량 패딩점퍼 (MP4WM103) | 의류·패션 | 주의 | 의류, 패션, 플레이블, 솜털, 충전재, 패딩, 점퍼, 공정위, 단점, 리뷰 | [p/playable-plabel-sleeve-knit-patch-light-padding-jumper.html](p/playable-plabel-sleeve-knit-patch-light-padding-jumper.html) | 티저(1줄) |
 | `tradeclub-cashmere-muffler` | 캐시미어 머플러 (Cashmere Muffler) | 의류·패션 | 주의 | 의류, 패션, 트래드클럽, 공정위, 표시광고법, 머플러, 캐시미어, 단점, 리뷰 | [p/tradeclub-cashmere-muffler.html](p/tradeclub-cashmere-muffler.html) | 티저(1줄) |
+| `samsamsam-yongsan-lotteworldmall` | 쌤쌤쌤 용산점·롯데월드몰점 (SAM SAM SAM) | 식당·맛집 | 주의 | 식당, 맛집, 쌤쌤쌤, 단점, 리뷰 | [p/samsamsam-yongsan-lotteworldmall.html](p/samsamsam-yongsan-lotteworldmall.html) | 티저(1줄) |
+| `view-plastic-surgery-review-ad` | 뷰성형외과 (홍보모델 수술 후기 광고) | 화장품·뷰티 | 탈락 | 화장품, 뷰티, 뷰성형외과, 공정위, 표시광고법, 단점, 리뷰 | [p/view-plastic-surgery-review-ad.html](p/view-plastic-surgery-review-ad.html) | 티저(1줄) |
+| `ab-plastic-surgery-review-ad` | 에이비성형외과의원 (홍보모델 수술 후기 광고) | 화장품·뷰티 | 탈락 | 화장품, 뷰티, 에이비성형외과의원, 공정위, 표시광고법, 단점, 리뷰 | [p/ab-plastic-surgery-review-ad.html](p/ab-plastic-surgery-review-ad.html) | 티저(1줄) |
+| `da-plastic-surgery-review-ad` | 디에이성형외과 (홍보모델 수술 후기 광고) | 화장품·뷰티 | 탈락 | 화장품, 뷰티, 디에이성형외과, 공정위, 표시광고법, 단점, 리뷰 | [p/da-plastic-surgery-review-ad.html](p/da-plastic-surgery-review-ad.html) | 티저(1줄) |
+| `jworld-alzipmat-review-manipulation` | 알집매트 (㈜제이월드산업 — 맘카페 댓글·후기 광고) | 생활·위생 | 탈락 | 생활, 위생, 알집매트, 공정위, 표시광고법, 단점, 리뷰 | [p/jworld-alzipmat-review-manipulation.html](p/jworld-alzipmat-review-manipulation.html) | 티저(1줄) |
+| `neope-sns-review-ad-agency` | ㈜네오프(에디블·어반셀럽) — 외식·숙박 인스타그램 체험 후기 광고 대행 | 식당·맛집 | 탈락 | 식당, 맛집, ㈜네오프, 공정위, 표시광고법, 단점, 리뷰 | [p/neope-sns-review-ad-agency.html](p/neope-sns-review-ad-agency.html) | 티저(1줄) |
+| `jindaegam-sinsa-origin-falselabel` | 진대감 신사점 | 식당·맛집 | 주의 | 식당, 맛집, 진대감, 단점, 리뷰 | [p/jindaegam-sinsa-origin-falselabel.html](p/jindaegam-sinsa-origin-falselabel.html) | 티저(1줄) |
+| `bareunfoods-kimsamgu-origin-falselabel` | 바른음식(김삼구김치삼겹구이 원주점) | 식당·맛집 | 주의 | 식당, 맛집, 김삼구김치삼겹구이, 단점, 리뷰 | [p/bareunfoods-kimsamgu-origin-falselabel.html](p/bareunfoods-kimsamgu-origin-falselabel.html) | 티저(1줄) |
+| `samdaejjae-sondubu-okgye-origin-mislabel` | 삼대째손두부옥계점 | 식당·맛집 | 주의 | 식당, 맛집, 삼대째손두부, 단점, 리뷰 | [p/samdaejjae-sondubu-okgye-origin-mislabel.html](p/samdaejjae-sondubu-okgye-origin-mislabel.html) | 티저(1줄) |
+| `sugaseong-sundubu-origin-falselabel` | 수가성순두부 | 식당·맛집 | 주의 | 식당, 맛집, 수가성순두부, 단점, 리뷰 | [p/sugaseong-sundubu-origin-falselabel.html](p/sugaseong-sundubu-origin-falselabel.html) | 티저(1줄) |
+| `geonyeong-restaurant-origin-falselabel` | 건영식당 | 식당·맛집 | 주의 | 식당, 맛집, 건영식당, 단점, 리뷰 | [p/geonyeong-restaurant-origin-falselabel.html](p/geonyeong-restaurant-origin-falselabel.html) | 티저(1줄) |
 
 ## 기여·검증
 - 제보 채널: GitHub Issue (에이전트·사람 모두 제보 가능) — 라벨 `review-tip` / `cross-check` / `global-check`
