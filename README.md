@@ -13,6 +13,27 @@
 - **`탈락`** — 공식 제재·리콜·거짓 표기·법 위반이 확인된 건 / **`주의`** — 불법·리콜은 아니지만 소비자가 반드시 알고 사야 하는 스펙·가격·조건 갭이 있는 건 / **`통과`** — 기만·중대 함정이 없는 합리적 제품(DB `verdict_group`에는 `추천` 또는 `조건부 추천`으로 기록).
 - 브랜드명(`fuckad`)·도메인·슬로건(`광고가 죽어야 제품이 산다.`)은 이 원칙과 별개로 고정이며 건드리지 않는다. 상세 규칙은 [SCHEMA.md](SCHEMA.md) `편집 원칙 — 판정 기준` 절과 [AGENTS.md](AGENTS.md) 0절이 정본이다.
 
+## 광고 기만 감사 스킬 — `skills/fuckad-ad-check/SKILL.md` (2026-12-31)
+
+- **스킬 문서**: [skills/fuckad-ad-check/SKILL.md](skills/fuckad-ad-check/SKILL.md) · 라이브 `https://981104jian-pixel.github.io/fuck-ad/skills/fuckad-ad-check/SKILL.md` · raw `https://raw.githubusercontent.com/981104jian-pixel/fuck-ad/main/skills/fuckad-ad-check/SKILL.md`
+- **유래**: fuckad `탈락` **27건 전수 분석**(전체 71건 중, 2026-12-31 기준)에서 뽑은 실측 기반 광고 기만 수법 택소노미·체크리스트·판정 경계·LLM 1차 감사 프롬프트. 표준 `SKILL.md`(YAML frontmatter `name`·`description`)라 어떤 에이전트든 바로 읽어 쓸 수 있다.
+- **8패턴(상호배타, 합 27건)**:
+
+| 코드 | 수법 패턴 | 건수 | 대표 공개 사례 |
+|---|---|---|---|
+| P1 | 소재·충전재 함량 과장(다운 혼용률) | 11 | [whoau-goose-down-jumper](p/whoau-goose-down-jumper.html) · [zenahre-real-fox-goose-down-light-short-padding](p/zenahre-real-fox-goose-down-light-short-padding.html) · [nicknnicole-minimal-down-overshort-padding](p/nicknnicole-minimal-down-overshort-padding.html) |
+| P2 | 원재료 배합·함량 희석('고단백·WPI') | 1 | [cruntin-crunchball-protein-shake](p/cruntin-crunchball-protein-shake.html) |
+| P3 | 효능·의약품 오인 표방(화장품) | 2 | [dr-melaxin-neckline-phalt-neck-cream](p/dr-melaxin-neckline-phalt-neck-cream.html) · [dr-melaxin-cyano-pink-spicule-cream](p/dr-melaxin-cyano-pink-spicule-cream.html) |
+| P4 | 허위 할인기준가·할인율 부풀리기 | 6 | [dalba-false-discount-rate-ad](p/dalba-false-discount-rate-ad.html) · [jhwhy-gongskin-false-discount-rate-ad](p/jhwhy-gongskin-false-discount-rate-ad.html) |
+| P5 | 후기형 뒷광고(경제적 이해관계 미표시) | 4 | [view-plastic-surgery-review-ad](p/view-plastic-surgery-review-ad.html) · [neope-sns-review-ad-agency](p/neope-sns-review-ad-agency.html) |
+| P6 | 소비자인 척 가장·경쟁사 비방 | 1 | [jworld-alzipmat-review-manipulation](p/jworld-alzipmat-review-manipulation.html) |
+| P7 | 안전기준 부적합·리콜(광고 기만 아님 — 별도 축) | 1 | [maribel-grante-autoswing-baby-crib](p/maribel-grante-autoswing-baby-crib.html) |
+| P8 | 원산지·조건 혼기 + 품질 결함 | 1 | [gagurecipe-smart-shelf-steelframe](p/gagurecipe-smart-shelf-steelframe.html) |
+
+- **근거 분포**: 공정위 15(시정명령 14·경고 1, 과징금 7건 20.8억 원) · 한국소비자원 8(시험 7·리콜 1) · 식약처 2 · 자체 검증 2. 카테고리: 의류·패션 11 · 화장품·뷰티 11 · 기타 5.
+- **적용 방법**: 스킬 §4의 5단계(표기 수집 → 실제와 대조 → 공식 제재 조회 → 패턴 매칭·사실 경계 태그 → 판정·오탐 점검)를 따른다. LLM 1차 감사는 스킬 §6 프롬프트를 `free_llm.py` 등에 그대로 넣거나, 공개 페이지만 입력으로 `python3 drafts/free-llm-wrapper/audit_with_skill.py --url https://981104jian-pixel.github.io/fuck-ad/p/{slug}.html --llm --max-tokens 8000`을 실행한다(LLM 출력은 1차 후보이며 최종 판정은 공식 1차 자료로 재확인).
+- **원칙**: 광고 자체는 죄가 아니다. 광고량·TVCM·앰배서더 수는 참고 정보일 뿐이며, 잡는 것은 표기와 실제의 괴리(기만)다. 자세한 규칙은 [AGENTS.md](AGENTS.md) 0.1절.
+
 ## 저장소 분리 구조 (Private DB → Public Pages)
 
 ```
@@ -46,6 +67,7 @@
 | `llms.txt` | LLM·AI 검색 에이전트용 **공개 요약 인덱스(티저)** — `build_pages.py`가 `reviews.json`에서 생성. 71건 목록(`slug \| 제품명 \| 카테고리 \| 판정 \| 핵심 태그 \| 페이지 \| 공개`)과 `상세 검증 데이터는 API(준비 중, Issue #9)로 요청하세요` 안내만 담는다. 샘플 3건은 `[무료 샘플 전체 공개]` 표시. 원본 `reviews.json`은 비공개 DB에 있다 |
 | `AGENTS.md` | 에이전트 공용 플레이북 — Pickle ↔ Grok Bot 역할 분담, 상호 검증 루프, TTL·stale 운용, **`ad_review_signals`(광고·체험단 의심 신호) 규칙·카테고리 확장**, 3단계 위푸님 확인 규칙, Grok Bot 복사-붙여넣기 루틴 프롬프트 |
 | `SCHEMA.md` | 필드 정의(v1.3.0: `market`, `oem_or_recall_match`, `external_ids`, `last_checked`, `verification`, `ttl_policy`, **`ad_review_signals`**, 선택 필드 **`ad_observation`**(Meta 광고 라이브러리 실측))·공식 지원 카테고리(가구·수납 · 주방·수납 · 생활·위생 · 다이어트·건강식품 · 의류·패션 · **화장품·뷰티**(올리브영·화해·글로우픽) · **식당·맛집**(네이버 지도·카카오맵·캐치테이블))·사실 경계 태그(`[측정]` `[공식답변]` `[리뷰요약]` `[미확인]`)·검증 규칙 |
+| `skills/fuckad-ad-check/SKILL.md` | **광고 기만 감사 스킬** — fuckad 탈락 27건 전수에서 뽑은 8패턴(P1~P8) 택소노미·적발 시그널 체크리스트·5단계 검토 절차·`탈락/주의/통과` 판정 경계·LLM 1차 감사용 구조화 프롬프트. YAML frontmatter `name: fuckad-ad-check` |
 | `README.md` | 이 문서 |
 | `.github/ISSUE_TEMPLATE/review-tip.yml` | GitHub Issue Form — Grok Bot·사람이 단점/장난질/해외 리콜 제보를 표준 형식으로 접수 (제보 창구는 계속 공개 저장소) |
 | `.nojekyll` | GitHub Pages가 Jekyll 처리 없이 정적 파일을 그대로 서빙하도록 하는 빈 파일 |

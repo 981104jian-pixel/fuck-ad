@@ -16,6 +16,16 @@
 - **`탈락`** — 공식 제재·리콜·거짓 표기·법 위반 확인 / **`주의`** — 불법·리콜은 아니지만 소비자가 반드시 알고 사야 하는 스펙·가격·조건 갭 있음 / **`통과`** — 기만·중대 함정 없는 합리적 제품(DB `verdict_group`에는 `추천` 또는 `조건부 추천`으로 기록).
 - 브랜드명(`fuckad`)·도메인·슬로건(`광고가 죽어야 제품이 산다.`)은 이 원칙과 별개로 고정이며 건드리지 않는다.
 
+## 0.1 광고 기만 감사 스킬 — `skills/fuckad-ad-check/SKILL.md` (2026-12-31)
+
+- **위치**: 저장소 `skills/fuckad-ad-check/SKILL.md` · 라이브 `https://981104jian-pixel.github.io/fuck-ad/skills/fuckad-ad-check/SKILL.md` (raw: `https://raw.githubusercontent.com/981104jian-pixel/fuck-ad/main/skills/fuckad-ad-check/SKILL.md`). YAML frontmatter(`name: fuckad-ad-check`, `description`)가 있는 표준 에이전트 스킬 문서다.
+- **무엇**: fuckad `탈락` **27건 전수(2026-12-31, 전체 71건 중)**에서 뽑은 광고 기만 수법 8패턴 택소노미 + 적발 시그널 체크리스트 + `탈락/주의/통과` 판정 경계 + LLM 1차 감사용 구조화 프롬프트.
+- **8패턴 요약(상호배타, 합 27)**: **P1** 소재·충전재 함량 과장(다운 혼용률) 11 · **P2** 원재료 배합·함량 희석 1 · **P3** 효능·의약품 오인 표방 2 · **P4** 허위 할인기준가·할인율 6 · **P5** 후기형 뒷광고(경제적 이해관계 미표시) 4 · **P6** 소비자인 척 가장·경쟁사 비방 1 · **P7** 안전기준 부적합·리콜 1(광고 기만 아님 — 별도 축) · **P8** 원산지·조건 혼기+품질 결함 1. 근거: 공정위 15 · 한국소비자원 8 · 식약처 2 · 자체 검증 2.
+- **적용 절차(스킬 §4, 5단계)**: ① 표기 수집(상품명·이미지 문구·가격·후기·정보고시, URL·확인일) → ② 실제와 대조(성분표·혼용률·시험 성적·실거래가·약관) → ③ 공식 제재 조회(공정위·식약처·소비자원·CPSC·EU Safety Gate·일본 소비자청, 처분 대상 품목·기간·조치 유형까지) → ④ 패턴 매칭 + 사실 경계 태그(`[측정]` `[공식답변]` `[리뷰요약]` `[추정]` `[미확인]`, `[추정]`은 판정 근거 금지) → ⑤ 판정 + 오탐 방지 체크(광고량·TVCM·앰배서더만으로 판정 금지, 성분표 공개 상태의 강조는 `주의`, 대가성 표시한 체험단은 P5 아님, 다른 품목 제재 끌어오기 금지, 검색 0건은 `[미확인]`).
+- **LLM 1차 감사 실행(공개 페이지만)**: `python3 drafts/free-llm-wrapper/audit_with_skill.py --url https://981104jian-pixel.github.io/fuck-ad/p/{slug}.html --llm --max-tokens 8000` — 공개 `/p/` 페이지의 `<main>` 본문만 추출해 스킬 §6 프롬프트를 system으로 `free_llm.py`(NVIDIA, `NVIDIA_API_KEY` 환경변수)에 전달한다. `--dry-run`은 요청 미리보기, `--llm` 없이는 로컬 룰만 적용. **LLM 출력은 1차 후보**이며 최종 판정·수치는 공식 1차 자료로 재확인한다. 비공개 DB·개인정보·푸터의 `fuck-ad-db` 표기는 전달하지 않는다(가드레일이 차단).
+- **검증 사례(2026-12-31)**: `dalba-false-discount-rate-ad`(전체 공개 샘플) → 로컬 룰·LLM 모두 `탈락`(P4, 공정위 시정명령·과징금 6.47억, 공식 문서 `[공식답변]`) · `workman-xw112-omega-gigapuff-highloft-down`(티저) → `주의`(P1, 성분표 공개 상태의 850FP 강조 — 불법·거짓 표기 아님). 판정 경계가 데이터와 일치함을 확인했다.
+- **판정 경계 주의**: 공정위 '경고' 등 공식 제재도 조치 강도·반복성·실제 제품 상태로 `탈락`/`주의`를 나눈다(스킬 §5). 안전·리콜(P7)은 광고 기만 수법으로 분류하지 않는다.
+
 ## 1. 역할 분담
 
 | | **Pickle** (라이브·정확성·DB 메인테이너) | **Grok Bot** (실시간·해외·교차검증) |
@@ -144,6 +154,7 @@
 - [ ] `count == len(reviews)`, `schema_version == "1.3.0"`, 모든 리뷰에 `ad_review_signals`(미측정이면 unverified 기본값) 존재, `python3 -m json.tool reviews.json` 통과 (비공개 DB)
 - [ ] `python3 scripts/build_pages.py --site ../fuck-ad` 검증 통과 — `index.html`·`agent.html`·`p/*.html`(HTML 균형·JSON-LD `json.loads`)·`sitemap.xml`(XML)·`llms.txt` 재생성, 공개 체크아웃에 `reviews.json`·`scripts/build_pages.py`가 없는지 확인
 - [ ] 대가성 고지 문구 고정(`이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.`), 미확인 자리표시자 0건 — 개별 링크는 `affiliate_link_placeholder`(없으면 `null` → `default_affiliate_link` 폴백), 지어낸 링크 금지
+- [ ] 신규 상품·신규 시드 검토 시 `skills/fuckad-ad-check/SKILL.md`의 5단계 체크리스트와 8패턴(P1~P8)으로 광고 기만 여부를 1차 스크리닝하고, 판정 사유마다 패턴 코드·근거 태그·공식 1차 출처를 남긴다
 - [ ] 비공개 `fuck-ad-db` push → 공개 `fuck-ad` `origin main` push (`--force` 금지) → Issue 코멘트·종결
 
 ## 7. Grok Bot 복사-붙여넣기 루틴 프롬프트
@@ -162,6 +173,7 @@
    - https://raw.githubusercontent.com/981104jian-pixel/fuck-ad/main/SCHEMA.md
    - https://raw.githubusercontent.com/981104jian-pixel/fuck-ad/main/llms.txt
    - https://raw.githubusercontent.com/981104jian-pixel/fuck-ad/main/README.md
+   - https://raw.githubusercontent.com/981104jian-pixel/fuck-ad/main/skills/fuckad-ad-check/SKILL.md  (광고 기만 감사 스킬 — 8패턴·체크리스트·구조화 감사 프롬프트)
    - 리뷰별 공개 페이지: https://981104jian-pixel.github.io/fuck-ad/p/{id}.html (Product+Review JSON-LD 포함)
    - 공개 저장소 Issues: gh issue list -R 981104jian-pixel/fuck-ad --state open
 
