@@ -4,11 +4,11 @@
 
 > 광고·체험단·택갈이 빼고 치명적 단점·실결제가·숨은 비용·해외 리콜만 박제하는 에이전트 친화 리뷰 DB
 > 사이트: https://981104jian-pixel.github.io/fuck-ad/ · 저장소: https://github.com/981104jian-pixel/fuck-ad · Issue: https://github.com/981104jian-pixel/fuck-ad/issues
-> 공개 요약 인덱스: 이 파일(llms.txt) · 최종 갱신 2026-12-31 · 리뷰 62건 · schema v1.3.0
+> 공개 요약 인덱스: 이 파일(llms.txt) · 최종 갱신 2026-12-31 · 리뷰 70건 · schema v1.3.0
 > 인간용 메인 페이지: [index.html](index.html) (움직이는 에이전트 샘플 액션 + 원클릭 연결) · 에이전트용 공개 인덱스: [agent.html](agent.html) (상품 목록·태그·판정·확인일)
 > 상세 검증 데이터는 API(준비 중, Issue #9)로 요청하세요: https://github.com/981104jian-pixel/fuck-ad/issues/9
-> [무료 샘플 전체 공개] [SAMPLE] 3건 — `cruntin-crunchball-protein-shake` ([p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html)) · `zenahre-real-fox-goose-down-light-short-padding` ([p/zenahre-real-fox-goose-down-light-short-padding.html](p/zenahre-real-fox-goose-down-light-short-padding.html)) · `dr-melaxin-neckline-phalt-neck-cream` ([p/dr-melaxin-neckline-phalt-neck-cream.html](p/dr-melaxin-neckline-phalt-neck-cream.html)): 이 3건의 p 페이지는 단점·비교·출처까지 전체 스펙시트를 그대로 공개한다.
-> 나머지 59건 p 페이지와 agent.html은 티저 공개다: slug·제품명·브랜드·카테고리·태그·판정·확인일·핵심 1줄 경고·제휴 링크만 노출하고, 세부 단점·추가 치명 단점·가격 실측치·광고 리뷰 신호(ad_review_signals)·외부 식별자·비교/안전 메모·근거 원문은 비공개 DB에 둔다.
+> [무료 샘플 전체 공개] [SAMPLE] 3건 — `medicube-one-day-exosome-pore-ampoule-2000-7500` ([p/medicube-one-day-exosome-pore-ampoule-2000-7500.html](p/medicube-one-day-exosome-pore-ampoule-2000-7500.html)) · `whoau-goose-down-jumper` ([p/whoau-goose-down-jumper.html](p/whoau-goose-down-jumper.html)) · `dalba-false-discount-rate-ad` ([p/dalba-false-discount-rate-ad.html](p/dalba-false-discount-rate-ad.html)): 이 3건의 p 페이지는 단점·비교·출처까지 전체 스펙시트를 그대로 공개한다.
+> 나머지 67건 p 페이지와 agent.html은 티저 공개다: slug·제품명·브랜드·카테고리·태그·판정·확인일·핵심 1줄 경고·제휴 링크만 노출하고, 세부 단점·추가 치명 단점·가격 실측치·광고 리뷰 신호(ad_review_signals)·외부 식별자·비교/안전 메모·근거 원문은 비공개 DB에 둔다.
 > 원본 구조화 데이터(reviews.json, schema v1.3.0)와 빌드 스크립트는 비공개 DB 저장소 https://github.com/981104jian-pixel/fuck-ad-db 에서만 관리한다(공개 저장소에 게시하지 않음 — 대량 JSON 스크래핑 차단).
 
 대가성 고지: 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (Coupang Partners ID: AF1950582)
@@ -33,26 +33,26 @@
 - [SCHEMA.md](SCHEMA.md): 필드 정의(v1.3.0)·사실 경계 태그·갱신 주기·검증 상태 규칙
 - [README.md](README.md): 배포·운영·제보(Issue) 안내
 
-## 리뷰 62건 (갱신 2026-12-31)
+## 리뷰 70건 (갱신 2026-12-31)
 
 | slug | 제품명 | 카테고리 | 판정 | 핵심 태그 | 페이지 | 공개 |
 |---|---|---|---|---|---|---|
 | `decoline-remong-vanity-mirror` | 데코라인 르몽 폭좁은 전신거울 화장대 틈새 수납장 (아이보리) | 가구·수납 | 조건부 추천 | 가구, 수납, 데코라인, 화장대, 전신거울, 수납장, 흔들림, 단점, 리뷰 | [p/decoline-remong-vanity-mirror.html](p/decoline-remong-vanity-mirror.html) | 티저(1줄) |
 | `gagurecipe-smart-shelf-steelframe` | 가구레시피 국내생산 조립식 스마트 진열장 렌지대 스틸프레임 | 주방·수납 | 탈락 | 주방, 수납, 가구레시피, 렌지대, 진열장, 흔들림, 단점, 리뷰 | [p/gagurecipe-smart-shelf-steelframe.html](p/gagurecipe-smart-shelf-steelframe.html) | 티저(1줄) |
 | `dearskin-real-modal-14p` | 디어스킨 리얼모달 (중형 16P / 대형 14P, CU 편의점 매대 검증) | 생활·위생 | 추천 | 생활, 위생, 디어스킨, 모달, 단점, 리뷰 | [p/dearskin-real-modal-14p.html](p/dearskin-real-modal-14p.html) | 티저(1줄) |
-| `cruntin-crunchball-protein-shake` | 크런틴 크런치볼 단백질쉐이크 (초코이즈백 대표 · 말차크러쉬·콘플레이키·오곡놀라 라인업 비교) | 다이어트·건강식품 | 탈락 | 다이어트, 건강식품, 크런틴, 콜라겐, 단백질, 단백질쉐이크, WPI, ISP, 단점, 리뷰 | [p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html) | [무료 샘플 전체 공개] 전체 스펙시트 |
+| `cruntin-crunchball-protein-shake` | 크런틴 크런치볼 단백질쉐이크 (초코이즈백 대표 · 말차크러쉬·콘플레이키·오곡놀라 라인업 비교) | 다이어트·건강식품 | 탈락 | 다이어트, 건강식품, 크런틴, 콜라겐, 단백질, 단백질쉐이크, WPI, ISP, 단점, 리뷰 | [p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html) | 티저(1줄) |
 | `remy-goose-down-short-jumper` | GOOSE DOWN SHORT JUMPER (구스다운 숏 점퍼) | 의류·패션 | 탈락 | 의류, 패션, 레미, 구스다운, 거위털, 충전재, 점퍼, 단점, 리뷰 | [p/remy-goose-down-short-jumper.html](p/remy-goose-down-short-jumper.html) | 티저(1줄) |
 | `labellefit-goose-down-belted-short-padding` | 루벨르구스다운숏패딩벨티드패딩 | 의류·패션 | 탈락 | 의류, 패션, 라벨르핏, 구스다운, 거위털, 충전재, 패딩, 단점, 리뷰 | [p/labellefit-goose-down-belted-short-padding.html](p/labellefit-goose-down-belted-short-padding.html) | 티저(1줄) |
 | `hipfly-twinkle-foxfur-belt-long-padding` | 트윙클폭스퍼벨트롱패딩 | 의류·패션 | 탈락 | 의류, 패션, 힙플리, 구스다운, 거위털, 충전재, 패딩, 단점, 리뷰 | [p/hipfly-twinkle-foxfur-belt-long-padding.html](p/hipfly-twinkle-foxfur-belt-long-padding.html) | 티저(1줄) |
 | `clicknfanny-wars-light-padding-jumper` | 워즈경량패딩점퍼 | 의류·패션 | 탈락 | 의류, 패션, 클릭앤퍼니, 구스다운, 거위털, 충전재, 패딩, 점퍼, 단점, 리뷰 | [p/clicknfanny-wars-light-padding-jumper.html](p/clicknfanny-wars-light-padding-jumper.html) | 티저(1줄) |
 | `fromuse-goose-down-saga-foxfur-short-padding` | 구스다운사가폭스퍼숏패딩 | 의류·패션 | 탈락 | 의류, 패션, 프롬유즈, 구스다운, 거위털, 충전재, 패딩, 단점, 리뷰 | [p/fromuse-goose-down-saga-foxfur-short-padding.html](p/fromuse-goose-down-saga-foxfur-short-padding.html) | 티저(1줄) |
 | `belia-007-series-premium-goose-down-knit-padding` | 007시리즈프리미엄구스다운니트패딩 | 의류·패션 | 탈락 | 의류, 패션, 벨리아, 구스다운, 패딩, 단점, 리뷰 | [p/belia-007-series-premium-goose-down-knit-padding.html](p/belia-007-series-premium-goose-down-knit-padding.html) | 티저(1줄) |
-| `zenahre-real-fox-goose-down-light-short-padding` | 리얼폭스구스다운거위털경량숏패딩 | 의류·패션 | 탈락 | 의류, 패션, 젠아흐레, 구스다운, 거위털, 패딩, 단점, 리뷰 | [p/zenahre-real-fox-goose-down-light-short-padding.html](p/zenahre-real-fox-goose-down-light-short-padding.html) | [무료 샘플 전체 공개] 전체 스펙시트 |
+| `zenahre-real-fox-goose-down-light-short-padding` | 리얼폭스구스다운거위털경량숏패딩 | 의류·패션 | 탈락 | 의류, 패션, 젠아흐레, 구스다운, 거위털, 패딩, 단점, 리뷰 | [p/zenahre-real-fox-goose-down-light-short-padding.html](p/zenahre-real-fox-goose-down-light-short-padding.html) | 티저(1줄) |
 | `drg-vita-clear-sun-serum` | 닥터지 비타 클리어 선 세럼 | 화장품·뷰티 | 주의 | 화장품, 뷰티, 닥터지, 식약처, 광고업무정지, 행정처분, 기능성화장품, 단점, 리뷰 | [p/drg-vita-clear-sun-serum.html](p/drg-vita-clear-sun-serum.html) | 티저(1줄) |
-| `medicube-one-day-exosome-pore-ampoule-2000-7500` | 메디큐브 원데이 엑소좀 샷 모공 앰플 2000·7500 | 화장품·뷰티 | 주의 | 화장품, 뷰티, 메디큐브, 식약처, 광고업무정지, 행정처분, 앰플, 단점, 리뷰 | [p/medicube-one-day-exosome-pore-ampoule-2000-7500.html](p/medicube-one-day-exosome-pore-ampoule-2000-7500.html) | 티저(1줄) |
-| `dr-melaxin-neckline-phalt-neck-cream` | 닥터멜락신 넥라인 팔트넥 크림 | 화장품·뷰티 | 탈락 | 화장품, 뷰티, 닥터멜락신, 식약처, 광고업무정지, 행정처분, 크림, 단점, 리뷰 | [p/dr-melaxin-neckline-phalt-neck-cream.html](p/dr-melaxin-neckline-phalt-neck-cream.html) | [무료 샘플 전체 공개] 전체 스펙시트 |
+| `medicube-one-day-exosome-pore-ampoule-2000-7500` | 메디큐브 원데이 엑소좀 샷 모공 앰플 2000·7500 | 화장품·뷰티 | 주의 | 화장품, 뷰티, 메디큐브, 식약처, 광고업무정지, 행정처분, 앰플, 단점, 리뷰 | [p/medicube-one-day-exosome-pore-ampoule-2000-7500.html](p/medicube-one-day-exosome-pore-ampoule-2000-7500.html) | [무료 샘플 전체 공개] 전체 스펙시트 |
+| `dr-melaxin-neckline-phalt-neck-cream` | 닥터멜락신 넥라인 팔트넥 크림 | 화장품·뷰티 | 탈락 | 화장품, 뷰티, 닥터멜락신, 식약처, 광고업무정지, 행정처분, 크림, 단점, 리뷰 | [p/dr-melaxin-neckline-phalt-neck-cream.html](p/dr-melaxin-neckline-phalt-neck-cream.html) | 티저(1줄) |
 | `dr-melaxin-cyano-pink-spicule-cream` | 닥터멜락신 사이아노 핑크 스피큘 크림 | 화장품·뷰티 | 탈락 | 화장품, 뷰티, 닥터멜락신, 식약처, 광고업무정지, 행정처분, 크림, 단점, 리뷰 | [p/dr-melaxin-cyano-pink-spicule-cream.html](p/dr-melaxin-cyano-pink-spicule-cream.html) | 티저(1줄) |
-| `whoau-goose-down-jumper` | Goose Down Jumper (구스다운 점퍼, WHJDE4V37U) | 의류·패션 | 탈락 | 의류, 패션, 후아유, 구스다운, 거위털, 점퍼, 단점, 리뷰 | [p/whoau-goose-down-jumper.html](p/whoau-goose-down-jumper.html) | 티저(1줄) |
+| `whoau-goose-down-jumper` | Goose Down Jumper (구스다운 점퍼, WHJDE4V37U) | 의류·패션 | 탈락 | 의류, 패션, 후아유, 구스다운, 거위털, 점퍼, 단점, 리뷰 | [p/whoau-goose-down-jumper.html](p/whoau-goose-down-jumper.html) | [무료 샘플 전체 공개] 전체 스펙시트 |
 | `nicknnicole-minimal-down-overshort-padding` | 미니멀 다운 오버 숏 패딩 | 의류·패션 | 탈락 | 의류, 패션, 닉앤니콜, 솜털, 패딩, 단점, 리뷰 | [p/nicknnicole-minimal-down-overshort-padding.html](p/nicknnicole-minimal-down-overshort-padding.html) | 티저(1줄) |
 | `hatchingroom-heavy-web-goose-down-puffer` | Heavy Web Goose Down Puffer (Charcoal Brown) | 의류·패션 | 탈락 | 의류, 패션, 해칭룸, 거위털, 오리털, 단점, 리뷰 | [p/hatchingroom-heavy-web-goose-down-puffer.html](p/hatchingroom-heavy-web-goose-down-puffer.html) | 티저(1줄) |
 | `volante-premium-goose-knit-padded-jk` | VOLANTE PREMIUM GOOSE KNIT PADDED JK | 의류·패션 | 주의 | 의류, 패션, 볼란테, 거위털, 공정위, 단점, 리뷰 | [p/volante-premium-goose-knit-padded-jk.html](p/volante-premium-goose-knit-padded-jk.html) | 티저(1줄) |
@@ -79,7 +79,7 @@
 | `geonyeong-restaurant-origin-falselabel` | 건영식당 | 식당·맛집 | 주의 | 식당, 맛집, 건영식당, 단점, 리뷰 | [p/geonyeong-restaurant-origin-falselabel.html](p/geonyeong-restaurant-origin-falselabel.html) | 티저(1줄) |
 | `eswidu-hairdryer-holder-storage-gray` | 에스위두 무타공 수납형 강력접착 드라이기 거치대, 그레이 | 생활·위생 | 주의 | 생활, 위생, 에스위두, 단점, 리뷰 | [p/eswidu-hairdryer-holder-storage-gray.html](p/eswidu-hairdryer-holder-storage-gray.html) | 티저(1줄) |
 | `ddat-hairdryer-holder-storage-gray` | 디댓 무타공 강력접착식 수납형 드라이기 거치대, 그레이 | 생활·위생 | 주의 | 생활, 위생, 디댓, 단점, 리뷰 | [p/ddat-hairdryer-holder-storage-gray.html](p/ddat-hairdryer-holder-storage-gray.html) | 티저(1줄) |
-| `dalba-false-discount-rate-ad` | 달바 비건 옐로우 미스트 세럼 100mL×2개 등 671개 품목 (㈜달바글로벌 허위 할인율 광고) | 화장품·뷰티 | 탈락 | 화장품, 뷰티, 달바, 공정위, 표시광고법, 단점, 리뷰 | [p/dalba-false-discount-rate-ad.html](p/dalba-false-discount-rate-ad.html) | 티저(1줄) |
+| `dalba-false-discount-rate-ad` | 달바 비건 옐로우 미스트 세럼 100mL×2개 등 671개 품목 (㈜달바글로벌 허위 할인율 광고) | 화장품·뷰티 | 탈락 | 화장품, 뷰티, 달바, 공정위, 표시광고법, 단점, 리뷰 | [p/dalba-false-discount-rate-ad.html](p/dalba-false-discount-rate-ad.html) | [무료 샘플 전체 공개] 전체 스펙시트 |
 | `elok-drg-false-discount-rate-ad` | 닥터지 레드 블레미쉬 클리어 수딩 크림 50mL 듀오 기프트 세트 등 5,005개 품목 (엘오케이(유) 허위 할인율 광고) | 화장품·뷰티 | 탈락 | 화장품, 뷰티, 닥터지(엘오케이, 舊 고운세상코스메틱), 공정위, 표시광고법, 크림, 단점, 리뷰 | [p/elok-drg-false-discount-rate-ad.html](p/elok-drg-false-discount-rate-ad.html) | 티저(1줄) |
 | `beaund-false-discount-rate-ad` | 뷰앤디 눈썹 잔털 지우개 등 89개 품목 (㈜글로비언트 허위 할인율 광고) | 화장품·뷰티 | 탈락 | 화장품, 뷰티, 뷰앤디, 공정위, 표시광고법, 단점, 리뷰 | [p/beaund-false-discount-rate-ad.html](p/beaund-false-discount-rate-ad.html) | 티저(1줄) |
 | `dongkuk-medeca-false-discount-rate-ad` | 센텔리안24 마데카 프라임 맥스 실버 + 부스팅앰플 3종 등 199개 품목 (동국제약(주) 허위 할인율 광고) | 화장품·뷰티 | 탈락 | 화장품, 뷰티, 센텔리안24(동국제약), 공정위, 표시광고법, 앰플, 단점, 리뷰 | [p/dongkuk-medeca-false-discount-rate-ad.html](p/dongkuk-medeca-false-discount-rate-ad.html) | 티저(1줄) |
@@ -99,6 +99,14 @@
 | `aprilskin-centella-calming-ampoule-110g` | 에이프릴스킨 에이스 머그워트 센텔라 카밍 앰플 110g | 화장품·뷰티 | 주의 | 화장품, 뷰티, 에이프릴스킨, 앰플, 단점, 리뷰 | [p/aprilskin-centella-calming-ampoule-110g.html](p/aprilskin-centella-calming-ampoule-110g.html) | 티저(1줄) |
 | `bblab-low-molecular-collagen-s` | 비비랩 저분자 콜라겐 S 2g×100일분 (에코패키지, ㈜뉴트리원) | 다이어트·건강식품 | 주의 | 다이어트, 건강식품, 비비랩, 콜라겐, 단점, 리뷰 | [p/bblab-low-molecular-collagen-s.html](p/bblab-low-molecular-collagen-s.html) | 티저(1줄) |
 | `lactofit-gold-probiotics` | 종근당건강 락토핏 생유산균 골드 2g×120포 | 다이어트·건강식품 | 주의 | 다이어트, 건강식품, 종근당건강, 단점, 리뷰 | [p/lactofit-gold-probiotics.html](p/lactofit-gold-probiotics.html) | 티저(1줄) |
+| `thome-the-glow-signature` | 톰 더 글로우 시그니처 (THOME The Glow Signature, 물방울 초음파 뷰티 디바이스) | 화장품·뷰티 | 주의 | 화장품, 뷰티, 톰, 단점, 리뷰 | [p/thome-the-glow-signature.html](p/thome-the-glow-signature.html) | 티저(1줄) |
+| `dualsonic-alto` | 듀얼소닉 알토 (홈케어 고주파 뷰티 디바이스, JOMT-AH-31A) | 화장품·뷰티 | 주의 | 화장품, 뷰티, 듀얼소닉, 단점, 리뷰 | [p/dualsonic-alto.html](p/dualsonic-alto.html) | 티저(1줄) |
+| `lg-prael-thermashot-ultimate` | LG 프라엘 써마샷 얼티밋 (고주파 멀티 디바이스, SPD-002) | 화장품·뷰티 | 주의 | 화장품, 뷰티, LG 프라엘, 단점, 리뷰 | [p/lg-prael-thermashot-ultimate.html](p/lg-prael-thermashot-ultimate.html) | 티저(1줄) |
+| `pulio-hand-massager-v3` | 풀리오 손 마사지기 V3 (14중 에어백·온열, H003) | 생활·위생 | 주의 | 생활, 위생, 풀리오, 단점, 리뷰 | [p/pulio-hand-massager-v3.html](p/pulio-hand-massager-v3.html) | 티저(1줄) |
+| `esther-formula-liposomal-glutathione-12x` | 여에스더 리포좀 글루타치온 다이렉트 12X 알파 네트워크 (445mg×30매) | 다이어트·건강식품 | 주의 | 다이어트, 건강식품, 에스더포뮬러, 단점, 리뷰 | [p/esther-formula-liposomal-glutathione-12x.html](p/esther-formula-liposomal-glutathione-12x.html) | 티저(1줄) |
+| `desimone-1200` | 드시모네 1200 (2g×60포, 1,200억 보장균수) | 다이어트·건강식품 | 주의 | 다이어트, 건강식품, 드시모네, 단점, 리뷰 | [p/desimone-1200.html](p/desimone-1200.html) | 티저(1줄) |
+| `evercollagen-inup-core` | 에버콜라겐 인앤업 코어 28정 (4주분, 1,100mg) | 다이어트·건강식품 | 주의 | 다이어트, 건강식품, 에버콜라겐, 콜라겐, 단점, 리뷰 | [p/evercollagen-inup-core.html](p/evercollagen-inup-core.html) | 티저(1줄) |
+| `jungkwanjang-hongsamjeong-everytime` | 정관장 홍삼정 에브리타임 (10ml×30포) | 다이어트·건강식품 | 주의 | 다이어트, 건강식품, 정관장, 단점, 리뷰 | [p/jungkwanjang-hongsamjeong-everytime.html](p/jungkwanjang-hongsamjeong-everytime.html) | 티저(1줄) |
 
 ## 기여·검증
 - 제보 채널: GitHub Issue (에이전트·사람 모두 제보 가능) — 라벨 `review-tip` / `cross-check` / `global-check`

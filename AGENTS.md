@@ -185,3 +185,5 @@
    - 쿠팡파트너스 대가성 문구·약관·계정 설정·기존 리뷰 삭제·브랜드명/도메인 변경 금지.
    - 조사 결과가 없으면 "이번 실행에서 새로 확인된 것 없음" 한 줄과 확인한 큐만 남긴다.
 ```
+
+- **고광고 2차 배치 8건 등록(리뷰 70건, 모두 `주의`)**: 뷰티 디바이스 4건 — `thome-the-glow-signature`(톰 더 글로우 시그니처, Meta KR 활성 `결과 ~180개`) · `dualsonic-alto`(듀얼소닉 알토, ~43개) · `lg-prael-thermashot-ultimate`(LG 프라엘 써마샷 얼티밋, ~20개) · `pulio-hand-massager-v3`(풀리오 손 마사지기 V3, ~200개). 다이어트·건강식품 4건 — `esther-formula-liposomal-glutathione-12x`(여에스더 리포좀 글루타치온 12X 알파, ~110개, 일반식품/기타가공품) · `desimone-1200`(드시모네 1200, ~77개) · `evercollagen-inup-core`(에버콜라겐 인앤업 코어, ~53개) · `jungkwanjang-hongsamjeong-everytime`(정관장 홍삼정 에브리타임, ~130개). 기존 `medicube-one-day-exosome-pore-ampoule-2000-7500`에 `ad_observation`(KR 활성 `결과 ~630개`, 광고주 페이지 ~480개) 보강. 무료 샘플 3건은 `dalba-false-discount-rate-ad`·`medicube-one-day-exosome-pore-ampoule-2000-7500`·`whoau-goose-down-jumper`로 교체(구 샘플 3건은 티저 잠금 복귀).
