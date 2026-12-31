@@ -71,6 +71,7 @@ fuckad의 1차 데이터 소스는 비공개 DB 저장소 `981104jian-pixel/fuck
 | `fact_tags` | object | 필드 그룹 → 태그 | 사실 경계 태그 매핑 (예: `"price_and_fees": "[측정]"`) |
 | `ad_review_signals` | object | `{level, sample_size, sampled_at, sources, sponsored_ratio, burst_detected, polarization_note, template_similarity_note, caveat}` | (v1.3.0) 광고·체험단 의심 신호. 관측된 샘플 신호 수준만 기록하며 "조작 확정" 같은 단정은 금지. 미측정 시 `{level: "unverified", sample_size: null, sampled_at: null, sources: [], caveat: "관측된 샘플 신호 기준이며, 리뷰 조작 여부를 단정하지 않습니다."}` 기본값 (아래 `ad_review_signals` 규칙 참조) |
 | `affiliate_link_placeholder` | string \| null | | 제휴 링크. 확인된 실제 쿠팡 파트너스 상품 링크가 있으면 그 URL, 확인된 개별 상품 링크가 없으면 `null`. `null`이라도 `external_ids.coupang_product_id`가 있는 리뷰는 UI에서 최상위 `default_affiliate_link`로 폴백하고 폴백 링크임을 표시한다. 파트너스 대상이 아닌 리뷰도 `null`(UI: 제휴 링크 없음) |
+| `ad_observation` | object \| null (선택) | `{platform, country, active_status, search_type, keyword, result_display, observed_at, url, note}` | Meta 광고 라이브러리 공개 조회 실측치(선택 필드, 2026-12-31 추가). 고광고 제품 배치에서만 채운다. 미관측 리뷰는 이 키가 없거나 `null`. 광고비·지출액은 기록하지 않고 화면 표기의 활성 광고 수·관측일·검색 URL만 남긴다 (아래 `ad_observation` 규칙 참조) |
 
 ### `market` 허용 값
 | 값 | 의미 |
@@ -121,6 +122,26 @@ fuckad의 1차 데이터 소스는 비공개 DB 저장소 `981104jian-pixel/fuck
 - 5가지 관측 신호: ① 대가성 표기 비율(`sponsored_ratio`) ② 짧은 기간 몰림(`burst_detected`) ③ 5점 몰빵 vs 1~2점 구체 불만 양극화(`polarization_note`) ④ 문체 반복·단점 0% 비율(`template_similarity_note`) ⑤ 샘플 규모·출처(`sample_size`·`sampled_at`·`sources`).
 - 법적 안전선: `"조작 확정"`, `"사기"` 등 명예훼손 위험 단정 표현은 쓰지 않는다. 공개 리뷰 원문을 그대로 복사하지 않고 집계·요약만 적는다.
 - 공개 페이지 표기: `p/{id}.html`의 `ad_review_signals` 키-값 블록과 `index.html` 테이블의 `AD_SIG` 열(`low`·`medium`·`high`·`unverified`), JSON-LD `additionalProperty.ad_review_signals`에 같은 값이 들어간다.
+
+### `ad_observation` 규칙 (선택 필드 — Meta 광고 라이브러리 활성 광고 실측)
+`sources.json`의 `ad_library_sources`(`meta_ad_library`, `facebook.com/ads/library`, 국가 `KR`, 비로그인 공개 조회)만 근거로 쓴다. **허용 출처는 Meta 광고 라이브러리 공개 조회 화면뿐이다.**
+
+| 키 | 타입 | 설명 |
+|---|---|---|
+| `platform` | string | `"meta_ad_library"` 고정 |
+| `country` | string | `"KR"` 고정 |
+| `active_status` | string | `"active"` 고정 (활성 광고만) |
+| `search_type` | enum | `keyword_unordered` \| `keyword_exact_phrase` \| `page` |
+| `keyword` | string | 검색창에 넣은 값(브랜드·제품명 원문) |
+| `result_display` | string | 화면에 표시된 결과 수 표기를 **그대로** 적는다(예: `"결과 ~86개"`). 추정·환산 금지 |
+| `observed_at` | string(YYYY-MM-DD) | 관측일 |
+| `url` | string(https) | 실제로 연 Meta 광고 라이브러리 검색 URL (`facebook.com/ads/library` 경로만) |
+| `note` | string \| null | 수치의 한계 메모(키워드 검색이라 브랜드·제3자 언급이 포함됨, 광고비가 아님 등) |
+
+- **금지**: 지출액·광고비 추정, 화면에 없는 정확한 개수 창작, 다른 국가·비활성 광고 수, "조작 확정" 같은 단정.
+- 키워드 검색(`keyword_unordered`) 결과는 브랜드 자체 광고와 제3자·크리에이터 광고가 섞이므로 "**키워드 일치 활성 광고 수**"로만 표기한다. 브랜드 페이지(`page`) 단위로 측정했으면 `search_type: "page"`로 남긴다.
+- 판정 그룹: 공식 기관(공정위·식약처·소비자원 등) 제재가 확인되면 그 범위를 명시해 `탈락` 또는 `주의`로 적고, 제재가 없으면 관측치만 담아 `주의`로 둔다. 광고 수가 많다는 이유만으로 `"사기"`·`"뒷광고"`로 단정하지 않는다.
+- 검증: `validate_db.py`가 `ad_observation`이 있으면 `platform`·`country`·`active_status`·`search_type`·`result_display`·`observed_at`·`url`(facebook.com/ads/library, https)을 검사한다.
 
 ### `external_ids` 규칙 (upsert·중복 병합 키)
 - 같은 상품이 오늘의집·다나와·쿠팡·아마존 등 여러 URL로 제보되어도 `external_ids`의 식별자(또는 `id`)가 하나라도 일치하면 **새 리뷰를 만들지 말고 기존 리뷰를 갱신(upsert)**한다. `source_url`은 중복 판별 기준이 아니다.

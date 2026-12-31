@@ -21,11 +21,11 @@
 
 ## 파일 구성 (공개 저장소)
 
-> **공개 표면 정책 (2026-12-30)**: 전체 상세 스펙시트는 `[무료 샘플 전체 공개]` 3건(`p/zenahre-real-fox-goose-down-light-short-padding.html`, `p/cruntin-crunchball-protein-shake.html`, `p/dr-melaxin-neckline-phalt-neck-cream.html` — 메인 데모 탭 3건과 동일)만 공개하고, 나머지 37건 `p/*.html`·`agent.html`·`llms.txt`·`index.html` JSON-LD는 **인덱스·태그·판정·핵심 1줄 경고 티저 전용**이다. 상세 데이터(세부 단점·실측치·시계열·출처 원본)는 비공개 DB / API 요청 대상(Issue #9).
+> **공개 표면 정책 (2026-12-30)**: 전체 상세 스펙시트는 `[무료 샘플 전체 공개]` 3건(`p/zenahre-real-fox-goose-down-light-short-padding.html`, `p/cruntin-crunchball-protein-shake.html`, `p/dr-melaxin-neckline-phalt-neck-cream.html` — 메인 데모 탭 3건과 동일)만 공개하고, 나머지 59건 `p/*.html`·`agent.html`·`llms.txt`·`index.html` JSON-LD는 **인덱스·태그·판정·핵심 1줄 경고 티저 전용**이다. 상세 데이터(세부 단점·실측치·시계열·출처 원본)는 비공개 DB / API 요청 대상(Issue #9).
 
 | 파일 | 용도 |
 |---|---|
-| `index.html` | **인간용 역동적 메인 (`/`)** — 배경 `#08090A`·표면 `#111214`·테두리 `#222428`·본문 `#F7F8F8`·보조 `#8A8F98`·유일한 강조색 `#FF3B30`, 산세리프(Pretendard·Inter) + 모노스페이스 마이크로 라벨. 1줄 선언문 `광고가 죽어야 제품이 산다`, 라이브 KPI 4개(박제·치명 단점·미끼 패턴·최대 숨은 비용, 0.5초 내 1회 카운트업, `prefers-reduced-motion` 존중), 실시간 검색 + 카테고리·판정 칩 + 정렬(최신 검증순·치명 단점 많은 순·가격 높은 순), 카드(`FIG 01`·판정 배지·카테고리·제품명·핵심 치명 단점 1줄·실결제/조사 구입가·광고 신호 배지·검증일) 클릭 시 `./p/{slug}.html`. 내장 JSON으로 150ms fade/translateY 리플로우, 자동 캐러셀·패럴렉스 없음. 상단 1줄 헤더(`fuckad` + 빨강 점 → 리뷰·에이전트(agent.html)·llms.txt·제보(Issues)), 최하단 `<footer>` 1줄 대가성 고지 + LICENSE·agent.html·llms.txt·sitemap.xml·SCHEMA.md. `ItemList` 55건·`<title>`·`og:title`·`twitter:title` = `fuckad: 광고가 죽어야 제품이 산다` |
+| `index.html` | **인간용 역동적 메인 (`/`)** — 배경 `#08090A`·표면 `#111214`·테두리 `#222428`·본문 `#F7F8F8`·보조 `#8A8F98`·유일한 강조색 `#FF3B30`, 산세리프(Pretendard·Inter) + 모노스페이스 마이크로 라벨. 1줄 선언문 `광고가 죽어야 제품이 산다`, 라이브 KPI 4개(박제·치명 단점·미끼 패턴·최대 숨은 비용, 0.5초 내 1회 카운트업, `prefers-reduced-motion` 존중), 실시간 검색 + 카테고리·판정 칩 + 정렬(최신 검증순·치명 단점 많은 순·가격 높은 순), 카드(`FIG 01`·판정 배지·카테고리·제품명·핵심 치명 단점 1줄·실결제/조사 구입가·광고 신호 배지·검증일) 클릭 시 `./p/{slug}.html`. 내장 JSON으로 150ms fade/translateY 리플로우, 자동 캐러셀·패럴렉스 없음. 상단 1줄 헤더(`fuckad` + 빨강 점 → 리뷰·에이전트(agent.html)·llms.txt·제보(Issues)), 최하단 `<footer>` 1줄 대가성 고지 + LICENSE·agent.html·llms.txt·sitemap.xml·SCHEMA.md. `ItemList` 62건·`<title>`·`og:title`·`twitter:title` = `fuckad: 광고가 죽어야 제품이 산다` |
 | `agent.html` | **에이전트용 공개 인덱스(티저)** — 1줄 슬림 헤더(`fuckad // v1.3.0 // N_ITEMS=29`, `human(/)` 링크) · 상단 1줄 안내 `상세 데이터(세부 단점·실측치·시계열·출처 원본)는 비공개 DB / API 요청 대상` + 제보/API 문의 링크 · `[무료 샘플 전체 공개]` 3건 링크 · 1줄 통계/필터(카테고리 칩 + `search:`) · 고밀도 테이블(`SLUG \| CAT \| BRAND/상품명 \| TAGS \| VERDICT \| 공개 \| CHECKED`, 샘플 3건만 배지 표시) · JSON-LD `ItemList`(티저 `Product` 기본 메타만) · 최하단 대가성 고지. `TOTAL_KRW`·`AD_SIG`·`OEM` 열과 상세 값은 노출하지 않는다 |
 | `p/decoline-remong-vanity-mirror.html` | 데코라인 르몽 화장대 **티저 페이지** — `<title>`/OG/description(판정+카테고리+키워드+핵심 1줄 경고)·태그 칩·판정 배지·핵심 1줄 경고(`fatal_cons[0]`)·제휴(폴백) 링크·API 안내 박스·JSON-LD `Product` 기본 메타. 세부 단점·가격 실측치·external_ids·근거 원문은 0바이트 노출 |
 | `p/gagurecipe-smart-shelf-steelframe.html` | 가구레시피 렌지대 spec-sheet 페이지 (개별 쿠팡 파트너스 직링크 `[aff:direct]`) |
@@ -36,9 +36,9 @@
 | `sitemap.xml` | 루트(`/`) + `agent.html` + 55개 `p/*.html` URL 목록 57개 (`lastmod` = `reviews.json`의 `updated`) |
 | `robots.txt` | 검색·인용 봇(Googlebot·Bingbot·Yeti·OAI-SearchBot·PerplexityBot·Claude-SearchBot·`*`) 허용, 대량 수집·학습 스크래퍼(Bytespider·CCBot·Diffbot·meta-externalagent) 거절, `Sitemap` 선언. GitHub Pages 정적 호스팅이라 **권고(advisory) 수준**임을 주석에 명시 |
 | `LICENSE` | 텍스트·DB 편집물 라이선스 **CC BY-NC-SA 4.0** (https://creativecommons.org/licenses/by-nc-sa/4.0/) · Copyright 2026 981104jian-pixel (fuckad) |
-| `llms.txt` | LLM·AI 검색 에이전트용 **공개 요약 인덱스(티저)** — `build_pages.py`가 `reviews.json`에서 생성. 55건 목록(`slug \| 제품명 \| 카테고리 \| 판정 \| 핵심 태그 \| 페이지 \| 공개`)과 `상세 검증 데이터는 API(준비 중, Issue #9)로 요청하세요` 안내만 담는다. 샘플 3건은 `[무료 샘플 전체 공개]` 표시. 원본 `reviews.json`은 비공개 DB에 있다 |
+| `llms.txt` | LLM·AI 검색 에이전트용 **공개 요약 인덱스(티저)** — `build_pages.py`가 `reviews.json`에서 생성. 62건 목록(`slug \| 제품명 \| 카테고리 \| 판정 \| 핵심 태그 \| 페이지 \| 공개`)과 `상세 검증 데이터는 API(준비 중, Issue #9)로 요청하세요` 안내만 담는다. 샘플 3건은 `[무료 샘플 전체 공개]` 표시. 원본 `reviews.json`은 비공개 DB에 있다 |
 | `AGENTS.md` | 에이전트 공용 플레이북 — Pickle ↔ Grok Bot 역할 분담, 상호 검증 루프, TTL·stale 운용, **`ad_review_signals`(광고·체험단 의심 신호) 규칙·카테고리 확장**, 3단계 위푸님 확인 규칙, Grok Bot 복사-붙여넣기 루틴 프롬프트 |
-| `SCHEMA.md` | 필드 정의(v1.3.0: `market`, `oem_or_recall_match`, `external_ids`, `last_checked`, `verification`, `ttl_policy`, **`ad_review_signals`**)·공식 지원 카테고리(가구·수납 · 주방·수납 · 생활·위생 · 다이어트·건강식품 · 의류·패션 · **화장품·뷰티**(올리브영·화해·글로우픽) · **식당·맛집**(네이버 지도·카카오맵·캐치테이블))·사실 경계 태그(`[측정]` `[공식답변]` `[리뷰요약]` `[미확인]`)·검증 규칙 |
+| `SCHEMA.md` | 필드 정의(v1.3.0: `market`, `oem_or_recall_match`, `external_ids`, `last_checked`, `verification`, `ttl_policy`, **`ad_review_signals`**, 선택 필드 **`ad_observation`**(Meta 광고 라이브러리 실측))·공식 지원 카테고리(가구·수납 · 주방·수납 · 생활·위생 · 다이어트·건강식품 · 의류·패션 · **화장품·뷰티**(올리브영·화해·글로우픽) · **식당·맛집**(네이버 지도·카카오맵·캐치테이블))·사실 경계 태그(`[측정]` `[공식답변]` `[리뷰요약]` `[미확인]`)·검증 규칙 |
 | `README.md` | 이 문서 |
 | `.github/ISSUE_TEMPLATE/review-tip.yml` | GitHub Issue Form — Grok Bot·사람이 단점/장난질/해외 리콜 제보를 표준 형식으로 접수 (제보 창구는 계속 공개 저장소) |
 | `.nojekyll` | GitHub Pages가 Jekyll 처리 없이 정적 파일을 그대로 서빙하도록 하는 빈 파일 |

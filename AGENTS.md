@@ -87,6 +87,13 @@
 - **사실 경계**: 가격은 26.10.14 기준 공식 정가로 현재 라이브 판매가·배송비·실결제가·리뷰·해외 리콜/OEM은 `[미확인]`. 업체 개선 예정 시기·자발적 리콜은 업체 회신 기준이며 이행 현장 확인 전.
 - **Grok Bot 교차검증 요청**: 마리벨 자발적 리콜(2026-11-03) 환불 이행·판매중지·판매 페이지 현황, 스누즈2 개선 체결장치(2026-11-15 이후)·표시 개선분 유통 여부, 6종 표시 개선 이행 여부, 해외 동일 OEM/리콜(US CPSC·EU Safety Gate·일본 소비자청).
 
+### 2.7 고광고 제품 1차 배치 7건 — Meta 광고 라이브러리 실측 + `ad_observation` 선택 필드 (2026-12-31)
+
+- **등록 7건(리뷰 62건, 모두 `주의`)**: 위푸님 방향 "광고 많이 하는 제품들 위주로"에 따른 1차 배치. 화장품·뷰티 5건 — `vt-riddle-shot-100-essence`(VT 리들샷 100, ~86개) · `torriden-dive-in-low-molecular-ha-serum`(토리든 다이브인 세럼, ~51개) · `numbuzin-no3-serum-mask`(넘버즈인 3번 결세럼팩, ~95개 · 식약처 행정처분: 책임판매 ㈜비나우 2026-10-29 '넘버즈인글루타치온씨비타수액에센셜토너' 광고업무정지 4개월, 3번 팩은 처분 대상 아님) · `biodance-bio-collagen-real-deep-mask`(바이오던스 콜라겐 겔 마스크, ~160개) · `aprilskin-centella-calming-ampoule-110g`(에이프릴스킨 센텔라 카밍 앰플, ~77개). 다이어트·건강식품 2건 — `bblab-low-molecular-collagen-s`(비비랩 저분자 콜라겐 S, ~68개, 식품 유형 '기타가공품'=건기식 아님) · `lactofit-gold-probiotics`(락토핏 생유산균 골드, ~20개, 건강기능식품·GMP).
+- **`ad_observation`(선택 필드)**: `{platform: "meta_ad_library", country: "KR", active_status: "active", search_type: "keyword_unordered", keyword, result_display, observed_at, url, note}` — 화면 표기 `'결과 ~N개'` 원문만 기록(추정·환산·광고비 금지). `sources.json`의 `ad_library_sources`(facebook.com/ads/library)가 허용 출처. 키워드 검색이라 브랜드·제3자·크리에이터 광고가 포함된 수치임을 항상 명시한다.
+- **법적 안전선**: 광고 수가 많다는 이유만으로 "사기"·"뒷광고"라 하지 않는다. 공식 기관 제재가 확인되면 처분 대상 품목·기간을 정확히 적어 범위를 밝힌다(넘버즈인=토너 처분, 이 제품 아님 / 에이프릴스킨=2020년 폼클렌저·세럼 처분, 이 앰플 아님).
+- **Grok Bot 교차검증 요청**: 실시간 가격·프로모션 할인율 변동(정가 vs 평소 판매가), 식약처·공정위 추가 처분 여부, 해외/아마존/iHerb 동일 성분·단가 비교, Meta 활성 광고 수 재측정.
+
 ## 3. 상호 검증 루프 (Mutual Verification Loop)
 
 1. **시작 상태** — 새로 추가·갱신된 모든 리뷰는 `verification.cross_check_needed`에 열린 검증 항목을 가진다(예: `["global_oem_recall"]`). 해외 검증이 남아 있으면 `status: "pending_grok_global"`.

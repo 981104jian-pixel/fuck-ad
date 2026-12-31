@@ -4,11 +4,11 @@
 
 > 광고·체험단·택갈이 빼고 치명적 단점·실결제가·숨은 비용·해외 리콜만 박제하는 에이전트 친화 리뷰 DB
 > 사이트: https://981104jian-pixel.github.io/fuck-ad/ · 저장소: https://github.com/981104jian-pixel/fuck-ad · Issue: https://github.com/981104jian-pixel/fuck-ad/issues
-> 공개 요약 인덱스: 이 파일(llms.txt) · 최종 갱신 2026-12-31 · 리뷰 55건 · schema v1.3.0
+> 공개 요약 인덱스: 이 파일(llms.txt) · 최종 갱신 2026-12-31 · 리뷰 62건 · schema v1.3.0
 > 인간용 메인 페이지: [index.html](index.html) (움직이는 에이전트 샘플 액션 + 원클릭 연결) · 에이전트용 공개 인덱스: [agent.html](agent.html) (상품 목록·태그·판정·확인일)
 > 상세 검증 데이터는 API(준비 중, Issue #9)로 요청하세요: https://github.com/981104jian-pixel/fuck-ad/issues/9
 > [무료 샘플 전체 공개] [SAMPLE] 3건 — `cruntin-crunchball-protein-shake` ([p/cruntin-crunchball-protein-shake.html](p/cruntin-crunchball-protein-shake.html)) · `zenahre-real-fox-goose-down-light-short-padding` ([p/zenahre-real-fox-goose-down-light-short-padding.html](p/zenahre-real-fox-goose-down-light-short-padding.html)) · `dr-melaxin-neckline-phalt-neck-cream` ([p/dr-melaxin-neckline-phalt-neck-cream.html](p/dr-melaxin-neckline-phalt-neck-cream.html)): 이 3건의 p 페이지는 단점·비교·출처까지 전체 스펙시트를 그대로 공개한다.
-> 나머지 52건 p 페이지와 agent.html은 티저 공개다: slug·제품명·브랜드·카테고리·태그·판정·확인일·핵심 1줄 경고·제휴 링크만 노출하고, 세부 단점·추가 치명 단점·가격 실측치·광고 리뷰 신호(ad_review_signals)·외부 식별자·비교/안전 메모·근거 원문은 비공개 DB에 둔다.
+> 나머지 59건 p 페이지와 agent.html은 티저 공개다: slug·제품명·브랜드·카테고리·태그·판정·확인일·핵심 1줄 경고·제휴 링크만 노출하고, 세부 단점·추가 치명 단점·가격 실측치·광고 리뷰 신호(ad_review_signals)·외부 식별자·비교/안전 메모·근거 원문은 비공개 DB에 둔다.
 > 원본 구조화 데이터(reviews.json, schema v1.3.0)와 빌드 스크립트는 비공개 DB 저장소 https://github.com/981104jian-pixel/fuck-ad-db 에서만 관리한다(공개 저장소에 게시하지 않음 — 대량 JSON 스크래핑 차단).
 
 대가성 고지: 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (Coupang Partners ID: AF1950582)
@@ -33,7 +33,7 @@
 - [SCHEMA.md](SCHEMA.md): 필드 정의(v1.3.0)·사실 경계 태그·갱신 주기·검증 상태 규칙
 - [README.md](README.md): 배포·운영·제보(Issue) 안내
 
-## 리뷰 55건 (갱신 2026-12-31)
+## 리뷰 62건 (갱신 2026-12-31)
 
 | slug | 제품명 | 카테고리 | 판정 | 핵심 태그 | 페이지 | 공개 |
 |---|---|---|---|---|---|---|
@@ -92,6 +92,13 @@
 | `rian-dreamcot-baby-crib` | 리안 드림콧 유아용 침대 (MC110) | 가구·수납 | 주의 | 가구, 수납, 리안, 소비자원, 단점, 리뷰 | [p/rian-dreamcot-baby-crib.html](p/rian-dreamcot-baby-crib.html) | 티저(1줄) |
 | `maxicosi-iora-air-baby-crib` | 맥시코시 이오라 에어 (2121043110) | 가구·수납 | 주의 | 가구, 수납, 맥시코시, 소비자원, 단점, 리뷰 | [p/maxicosi-iora-air-baby-crib.html](p/maxicosi-iora-air-baby-crib.html) | 티저(1줄) |
 | `hellodino-premium-baby-crib` | 헬로디노 아기침대(프리미엄) (HDBB-PREM) | 가구·수납 | 주의 | 가구, 수납, 헬로디노, 소비자원, 단점, 리뷰 | [p/hellodino-premium-baby-crib.html](p/hellodino-premium-baby-crib.html) | 티저(1줄) |
+| `vt-riddle-shot-100-essence` | VT 리들샷 100 에센스 50ml | 화장품·뷰티 | 주의 | 화장품, 뷰티, VT 코스메틱, 단점, 리뷰 | [p/vt-riddle-shot-100-essence.html](p/vt-riddle-shot-100-essence.html) | 티저(1줄) |
+| `torriden-dive-in-low-molecular-ha-serum` | 토리든 다이브인 저분자 히알루론산 세럼 50ml | 화장품·뷰티 | 주의 | 화장품, 뷰티, 토리든, 단점, 리뷰 | [p/torriden-dive-in-low-molecular-ha-serum.html](p/torriden-dive-in-low-molecular-ha-serum.html) | 티저(1줄) |
+| `numbuzin-no3-serum-mask` | 넘버즈인 3번 참은만큼 보들보들 결세럼팩 (2026 어워즈 한정기획 10매+2매+토너패드 4매) | 화장품·뷰티 | 주의 | 화장품, 뷰티, 넘버즈인, 앰플, 단점, 리뷰 | [p/numbuzin-no3-serum-mask.html](p/numbuzin-no3-serum-mask.html) | 티저(1줄) |
+| `biodance-bio-collagen-real-deep-mask` | 바이오던스 바이오 콜라겐 리얼 딥 마스크 (4매·1매) | 화장품·뷰티 | 주의 | 화장품, 뷰티, 바이오던스, 콜라겐, 단점, 리뷰 | [p/biodance-bio-collagen-real-deep-mask.html](p/biodance-bio-collagen-real-deep-mask.html) | 티저(1줄) |
+| `aprilskin-centella-calming-ampoule-110g` | 에이프릴스킨 에이스 머그워트 센텔라 카밍 앰플 110g | 화장품·뷰티 | 주의 | 화장품, 뷰티, 에이프릴스킨, 앰플, 단점, 리뷰 | [p/aprilskin-centella-calming-ampoule-110g.html](p/aprilskin-centella-calming-ampoule-110g.html) | 티저(1줄) |
+| `bblab-low-molecular-collagen-s` | 비비랩 저분자 콜라겐 S 2g×100일분 (에코패키지, ㈜뉴트리원) | 다이어트·건강식품 | 주의 | 다이어트, 건강식품, 비비랩, 콜라겐, 단점, 리뷰 | [p/bblab-low-molecular-collagen-s.html](p/bblab-low-molecular-collagen-s.html) | 티저(1줄) |
+| `lactofit-gold-probiotics` | 종근당건강 락토핏 생유산균 골드 2g×120포 | 다이어트·건강식품 | 주의 | 다이어트, 건강식품, 종근당건강, 단점, 리뷰 | [p/lactofit-gold-probiotics.html](p/lactofit-gold-probiotics.html) | 티저(1줄) |
 
 ## 기여·검증
 - 제보 채널: GitHub Issue (에이전트·사람 모두 제보 가능) — 라벨 `review-tip` / `cross-check` / `global-check`
